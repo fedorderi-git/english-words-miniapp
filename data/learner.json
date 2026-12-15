@@ -2,18 +2,33 @@
  "updated": "2026-12-15",
  "sources": {
   "wispr_title_patterns": [
-   "Федор English class",
+   "Describing Personalities in English",
+   "English Vocabulary Practice",
+   "auto-titled lessons: discover by Tue/Fri time slot, not by title",
+   "untitled lessons with Anya Wanders",
    "Федор English Class",
-   "untitled lessons with Anya Wanders"
+   "Федор English class"
   ],
   "notion": "https://anyawanders.notion.site/Fedor-1fcbe99be403808b88c9f067e03a22e6",
   "miro": "https://miro.com/app/board/uXjVI9q3arM=/?share_link_id=106882252416"
  },
  "processed_meetings": [
   {
+   "id": "c2f4b039-e692-46b2-8bb9-dd10d847a0e2",
+   "date": "2026-12-15",
+   "topic": "party of one · part 2 (revision of all 19 words: taboo, collocation boxes, lonely hearts fm)",
+   "title": "English Vocabulary Practice"
+  },
+  {
    "id": "b3312a8e-0ae2-4ead-a4c8-30b15d6daac0",
    "date": "2026-12-11",
    "topic": "party of one"
+  },
+  {
+   "id": "5322aab4-d7fb-4e97-a02e-31ed5427bffc",
+   "date": "2026-12-08",
+   "topic": "party of one · lesson 1 (personality words, alone vs lonely vs solitude)",
+   "title": "Describing Personalities in English"
   },
   {
    "id": "1bb30c4b-eb80-4114-a344-1ce01e509978",
@@ -70,7 +85,7 @@
   {
    "id": "59946b3f-ba28-45ff-9cf0-5d1d929cf9d4",
    "date": "2026-12-15",
-   "note": "transcript not finalized at time of analysis"
+   "note": "calendar stub «Федор English Class», no transcript (the real recording is c2f4b039 'English Vocabulary Practice'); drop if still empty after 7 days"
   }
  ],
  "error_patterns": [
@@ -86,7 +101,10 @@
     "interfere into → in",
     "passion about → for",
     "arrived to → in/at",
-    "reached me out → reached out to me"
+    "reached me out → reached out to me",
+    "relate it → relate to",
+    "handle with → handle",
+    "jealous to myself → jealous (of)"
    ],
    "card_ids": [
     "m-depends-on",
@@ -95,7 +113,9 @@
     "m-arrive",
     "m-reach-out-to",
     "m-yell-at",
-    "m-interfere-in"
+    "m-interfere-in",
+    "m-relate-to",
+    "m-handle"
    ]
   },
   {
@@ -109,11 +129,32 @@
     "I build",
     "show them",
     "fall in love",
-    "they was"
+    "they was",
+    "hang out (past) → hung out",
+    "I've never knew → known",
+    "trying to came → come"
    ],
    "card_ids": [
     "m-cost-led",
-    "m-was-were"
+    "m-was-were",
+    "m-hung-known",
+    "m-trying-to-come"
+   ]
+  },
+  {
+   "tag": "third-person-s",
+   "label": "third-person -s dropped in the present simple",
+   "frequency": "most lessons",
+   "examples": [
+    "he come across as arrogant",
+    "she project herself",
+    "this word describe",
+    "it help them",
+    "nobody see / know this person",
+    "the sun start hitting"
+   ],
+   "card_ids": [
+    "m-third-person-s"
    ]
   },
   {
@@ -155,7 +196,9 @@
     "I open to",
     "leaning towards to reject",
     "instead of to be",
-    "before to send"
+    "before to send",
+    "I jealous to myself",
+    "I'm just have to turn on the AC"
    ],
    "card_ids": [
     "m-be-missing",
@@ -173,7 +216,8 @@
     "not accident choose",
     "I have allergic",
     "no place for give and take",
-    "whether as filler"
+    "whether as filler",
+    "our living far away made… (gerund with possessive)"
    ],
    "card_ids": [
     "m-win-win-outcome",
@@ -182,7 +226,8 @@
     "m-calques",
     "m-whether",
     "m-provide",
-    "m-despite"
+    "m-despite",
+    "m-gerund-subject"
    ]
   },
   {
@@ -196,11 +241,14 @@
     "actionable",
     "vital (significant)",
     "conception",
-    "rational"
+    "rational",
+    "suggested (= supposed / assumed)",
+    "attend a doctor (= see)"
    ],
    "card_ids": [
     "m-false-friends",
-    "m-vital"
+    "m-vital",
+    "m-suppose-suggest"
    ]
   },
   {
@@ -224,11 +272,14 @@
    "examples": [
     "I was confident it's clean",
     "they told on the call",
-    "I answered her message"
+    "I answered her message",
+    "say him → tell him",
+    "advice him → advise him"
    ],
    "card_ids": [
     "m-confident-sure",
-    "m-tell-say"
+    "m-tell-say",
+    "m-say-him"
    ]
   },
   {
@@ -240,6 +291,24 @@
    ],
    "card_ids": [
     "m-would"
+   ]
+  },
+  {
+   "tag": "word-forms",
+   "label": "wrong word form: adjective↔noun, comparatives, endings",
+   "frequency": "sometimes",
+   "examples": [
+    "your modest (modesty)",
+    "more lonely / longless (lonelier)",
+    "stereotypic",
+    "intro people",
+    "cheaper four times"
+   ],
+   "card_ids": [
+    "m-modesty",
+    "m-lonelier",
+    "m-word-forms",
+    "m-times-cheaper"
    ]
   }
  ],
@@ -270,6 +339,14 @@
     "weed",
     "keep"
    ]
+  },
+  {
+   "issue": "verb vs noun stress",
+   "words": [
+    "proJECT (v) / PROject (n)",
+    "behaviour",
+    "introverted"
+   ]
   }
  ],
  "words_to_review": [
@@ -290,7 +367,15 @@
   "suppress",
   "reassuring",
   "genuine",
-  "reluctant"
+  "reluctant",
+  "deflect",
+  "inevitable",
+  "crave",
+  "resent",
+  "get-used-to",
+  "lonelier",
+  "acknowledge",
+  "modesty"
  ],
  "known_but_unused": [
   "properly",
@@ -329,13 +414,26 @@
   "cash rebate",
   "margin",
   "incentive",
-  "evidence-based"
+  "evidence-based",
+  "deep-seated",
+  "downplay",
+  "humble vs modest",
+  "withdraw",
+  "reach out",
+  "dwell on",
+  "get rid of",
+  "come across as",
+  "genuine",
+  "arrogant"
  ],
  "focus_next": [
   "listening: fast multi-accent group talk",
   "politeness softeners in negotiation (might, could I, would you mind)",
   "prepositions after verbs",
   "irregular past forms under pressure",
-  "pause instead of 'to, to, to' repetition"
- ]
+  "pause instead of 'to, to, to' repetition",
+  "third-person -s (he comes, it helps)",
+  "adjective → noun forms (modesty, loneliness)"
+ ],
+ "inbox_processed": []
 }

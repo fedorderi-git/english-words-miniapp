@@ -196,6 +196,16 @@
    "sources": [
     "wispr"
    ]
+  },
+  {
+   "id": "ego-quietly",
+   "title": "ego, quietly",
+   "emoji": "🪞",
+   "tag": "psychology · the loud ego everyone spots, and the quiet one nobody does",
+   "order": 15.5,
+   "sources": [
+    "miro"
+   ]
   }
  ],
  "texts": [
@@ -222,7 +232,7 @@
   {
    "topic": "party-of-one",
    "title": "new in town — three profiles",
-   "body": "tim, 29: hi! i do something boring in finance (okay, i run a team of twenty, but it sounds more exciting than it is). i just moved and know literally nobody. happy to join whatever you’re doing, even watching paint dry.\n\nlena, 31: moved here for a job most people would kill for. ex-founder, two exits, i run 10k before you wake up. looking for people who can keep up. if you’re still “figuring things out”, we probably won’t click.\n\nmax, 34: describe yourself in three words? nice try. ask me anything serious and i’ll answer with a meme. looking for a brunch crew, a padel partner and someone to tell me which cafés are a scam.\n\nwho downplays it, who shows off, who deflects? who comes across as humble, modest or arrogant?"
+   "body": "lena, 31: hi! i do something boring in finance (okay, i run a team of twenty, but it sounds more exciting than it is). i just moved and know literally nobody. happy to join whatever you’re doing, even watching paint dry.\n\nmax, 34: moved here for a job most people would kill for. ex-founder, two exits, i run 10k before you wake up. looking for people who can keep up. if you’re still “figuring things out”, we probably won’t click.\n\ntim, 29: describe yourself in three words? nice try. ask me anything serious and i’ll answer with a meme. looking for a brunch crew, a padel partner and someone to tell me which cafés are a scam.\n\nwho downplays it, who shows off, who deflects? who comes across as humble, modest or arrogant?"
   },
   {
    "topic": "friendship",
@@ -243,6 +253,16 @@
    "topic": "live-lessons",
    "title": "negotiation in one breath (phrases from the lessons)",
    "body": "i hear where you’re coming from, but could i lay out the case fully first? we might not have fully figured out the timeline, but the rest of the roadmap looks solid. seeing as we haven’t reached a compromise on that clause, let’s park it for now and come back with fresh eyes. if we were to commit to the highest annual target, what would it take for you to improve the rebate? that’s not to say we’ll accept every ask on the table — there has to be some give and take. not only did we do our homework on the market, but we also anticipated your concerns. should you have any questions after the call, feel free to reach out."
+  },
+  {
+   "topic": "ego-quietly",
+   "title": "dear psyche · reader mail (yellow flag or red flag?)",
+   "body": "@not_jealous_i_swear: i love her, but whenever i get good news she goes quiet and changes the subject. days later she says, all casual, that she could never be as lucky as me. somehow i end up comforting her about my own news.\n\n@two_years_gone: in two years he never once apologised, yet somehow i was always the one saying sorry. the sweetest man alive in public. at home, one small mistake and he went cold for days.\n\n@group_chat_admin: he acts like nothing ever touches him, zero drama. but forget to invite him to one dinner and he brings it up for months, always as a joke that isn’t really a joke.\n\nthe 90-second verdict: yellow or red flag, and why? what do they crave, what do they project? deflect, downplay or acknowledge? he resents…, but he’d never acknowledge it."
+  },
+  {
+   "topic": "party-of-one",
+   "title": "lonely hearts fm · 2 a.m. call",
+   "body": "caller: i moved here for work about three months ago. people at work are lovely — they say hi, they ask how my weekend was — but nobody ever actually invites me anywhere. i keep thinking maybe i should just reach out first, text someone, ‘hey, want to grab a coffee?’ but i’m really reluctant, because what if i come across as desperate? the new guy who’s trying way too hard.\n\nhost: i can relate to that. get rid of your modesty — people are open, they already project friendly behaviour, so don’t be reluctant: reach out first. you’ll meet some arrogant people too, that’s inevitable, but don’t let them destroy your belief. it’s fine to come across as humble, just don’t be shy. people love genuine people — no hidden intentions. be yourself."
   }
  ],
  "words": [
@@ -305,7 +325,7 @@
     "it’s been four months and i’m still reluctant to say yes to anything.",
     "i’m always reluctant to ask for help with…"
    ],
-   "note": "reluctant TO do smth",
+   "note": "reluctant TO do smth · it’s an adjective, not a verb: be reluctant to do smth = not want to do it",
    "by": "claude"
   },
   {
@@ -328,8 +348,11 @@
    "ex": [
     "he’s humble about it — you’d never guess he runs a team of twenty."
    ],
-   "note": "humble = how you see yourself vs others; modest = how you talk about yourself",
-   "ru": "скромный, без высокомерия"
+   "note": "humble = how you see yourself vs others; modest = how you talk about yourself · a humble person is usually modest too; a modest one isn’t necessarily humble. in my humble opinion = imho",
+   "ru": "скромный, без высокомерия",
+   "also": [
+    "ego-quietly"
+   ]
   },
   {
    "id": "modest",
@@ -339,7 +362,10 @@
    "ex": [
     "she’s too modest to mention the award herself."
    ],
-   "ru": "скромный (не хвастается)"
+   "ru": "скромный (не хвастается)",
+   "also": [
+    "ego-quietly"
+   ]
   },
   {
    "id": "arrogant",
@@ -349,7 +375,11 @@
    "ex": [
     "‘if you’re still figuring things out, we probably won’t click’ — that’s arrogant, not confident."
    ],
-   "ru": "высокомерный, заносчивый"
+   "ru": "высокомерный, заносчивый",
+   "also": [
+    "ego-quietly"
+   ],
+   "note": "= looks down on others (высокомерный); not necessarily loud"
   },
   {
    "id": "downplay",
@@ -359,7 +389,10 @@
    "ex": [
     "‘i do something boring in finance’ — she’s downplaying it; she runs a team of twenty."
    ],
-   "ru": "преуменьшать, принижать значение"
+   "ru": "преуменьшать, принижать значение",
+   "also": [
+    "ego-quietly"
+   ]
   },
   {
    "id": "come-across-as",
@@ -367,10 +400,14 @@
    "term": "come across / come off as",
    "def": "seems a certain way to people who meet them",
    "ex": [
-    "he comes across as arrogant, but he’s just nervous."
+    "he comes across as arrogant, but he’s just nervous.",
+    "withdrawing to recover energy can come across as unfriendly from the other side."
    ],
    "note": "come across AS + adjective / noun",
-   "ru": "производить впечатление, казаться (каким-то)"
+   "ru": "производить впечатление, казаться (каким-то)",
+   "also": [
+    "ego-quietly"
+   ]
   },
   {
    "id": "deflect",
@@ -380,7 +417,11 @@
    "ex": [
     "ask me anything serious and i’ll answer with a meme — classic deflecting."
    ],
-   "ru": "уходить от вопроса, отшучиваться"
+   "ru": "уходить от вопроса, отшучиваться",
+   "also": [
+    "ego-quietly"
+   ],
+   "note": "also physical: the ball deflects off the post — a change of direction"
   },
   {
    "id": "show-off",
@@ -390,7 +431,11 @@
    "ex": [
     "ex-founder, two exits, runs 10k before you wake up — he’s showing off."
    ],
-   "ru": "выпендриваться, рисоваться"
+   "ru": "выпендриваться, рисоваться",
+   "also": [
+    "ego-quietly"
+   ],
+   "note": "not the same as project: show off = выпендриваться; project = транслировать образ (see ‘project’)"
   },
   {
    "id": "be-a-burden",
@@ -444,7 +489,8 @@
    "ex": [
     "he’s not a slacker, he just needs a reason to care."
    ],
-   "ru": "лодырь / бездельник / лентяйка (ласково)"
+   "ru": "лодырь / бездельник / лентяйка (ласково)",
+   "note": "loafer = the british one"
   },
   {
    "id": "deceive",
@@ -466,7 +512,10 @@
     "i’ll admit it: i replay conversations in my head for days."
    ],
    "by": "claude",
-   "ru": "признавать (неохотно)"
+   "ru": "признавать (неохотно)",
+   "also": [
+    "ego-quietly"
+   ]
   },
   {
    "id": "firm-opinion",
@@ -477,7 +526,10 @@
     "he has a firm opinion on every app and has tried none of them."
    ],
    "by": "claude",
-   "ru": "твёрдое мнение"
+   "ru": "твёрдое мнение",
+   "also": [
+    "ego-quietly"
+   ]
   },
   {
    "id": "inevitable",
@@ -488,7 +540,10 @@
     "is that first lonely year in a new city inevitable, or do some people somehow skip it?"
    ],
    "by": "claude",
-   "ru": "неизбежный"
+   "ru": "неизбежный",
+   "also": [
+    "ego-quietly"
+   ]
   },
   {
    "id": "as-long-as",
@@ -499,7 +554,10 @@
     "happy to join whatever you’re doing, as long as i don’t have to talk about work."
    ],
    "by": "claude",
-   "ru": "при условии, что; пока"
+   "ru": "при условии, что; пока",
+   "also": [
+    "ego-quietly"
+   ]
   },
   {
    "id": "jam-packed",
@@ -511,7 +569,10 @@
    ],
    "note": "traffic jam = cars stuck; congestion = too much traffic in general",
    "by": "claude",
-   "ru": "битком набитый"
+   "ru": "битком набитый",
+   "also": [
+    "ego-quietly"
+   ]
   },
   {
    "id": "spur-on",
@@ -2623,7 +2684,7 @@
    "ex": [
     "once you get used to being on your own, can you ever get rid of that habit?"
    ],
-   "note": "get used to + noun / Ving",
+   "note": "get used to + noun / Ving · be used to doing = already have the habit; get used to doing = get a new habit. once you get used to it = как только привыкнешь",
    "by": "claude",
    "ru": "привыкнуть к"
   },
@@ -2919,12 +2980,16 @@
    "id": "get-rid-of",
    "topic": "culture-clashes",
    "also": [
-    "vocab-lab"
+    "vocab-lab",
+    "ego-quietly",
+    "party-of-one"
    ],
    "term": "get rid of",
    "def": "to remove or throw away",
    "ex": [
-    "we need to get rid of the old files."
+    "we need to get rid of the old files.",
+    "once you get used to being on your own, can you ever fully get rid of that habit?",
+    "get rid of old habits — but not ‘get rid of a mistake’, that sounds odd."
    ],
    "ru": "избавиться от"
   },
@@ -2988,7 +3053,8 @@
    "term": "homebody / party animal / social butterfly",
    "def": "homebody = prefers staying at home; party animal = loves parties; social butterfly = loves socialising and moves between groups",
    "ex": [
-    "she’s a social butterfly, he’s a homebody — somehow it works."
+    "she’s a social butterfly, he’s a homebody — somehow it works.",
+    "if you don’t miss being a social butterfly, you can just live in solitude mode — it’s a choice."
    ],
    "by": "claude",
    "ru": "домосед / тусовщик / душа компании"
@@ -3125,9 +3191,15 @@
    "term": "acknowledge",
    "def": "recognize or admit something",
    "ex": [
-    "he didn’t even acknowledge the team’s effort in his update."
+    "he didn’t even acknowledge the team’s effort in his update.",
+    "the criticism i find hardest to acknowledge is…",
+    "you can downplay a mistake or deflect it — but achievements you acknowledge."
    ],
-   "ru": "признавать, отмечать"
+   "ru": "признавать, отмечать",
+   "also": [
+    "ego-quietly"
+   ],
+   "note": "anya (ego, quietly): to admit or accept that something is true"
   },
   {
    "id": "accountable",
@@ -3274,7 +3346,10 @@
    "ex": [
     "a friend who never reaches out first might be anxious — or a covert narcissist."
    ],
-   "by": "claude"
+   "by": "claude",
+   "also": [
+    "ego-quietly"
+   ]
   },
   {
    "id": "go-silent",
@@ -3452,7 +3527,10 @@
     "an effective team lets people be vulnerable."
    ],
    "by": "claude",
-   "note": "vulnerability (noun)"
+   "note": "vulnerability (noun)",
+   "also": [
+    "ego-quietly"
+   ]
   },
   {
    "id": "flatter",
@@ -3873,12 +3951,13 @@
   {
    "id": "m-be-missing",
    "topic": "mistakes",
-   "term": "❌ I jealous; I open to that; I confident",
-   "def": "✅ I’M jealous; I’M open to that; I’M confident — the verb ‘be’ never drops",
+   "term": "❌ I jealous; I jealous to myself; I open to that; I confident",
+   "def": "✅ I’M jealous (of you); I’M open to that; I’M confident — the verb ‘be’ never drops; and we don’t say ‘jealous to myself’",
    "ru": "я ревную / открыт / уверен → I’m …",
    "ex": [
     "i’m a little jealous, honestly.",
-    "i’m open to discussing it."
+    "i’m open to discussing it.",
+    "i’m jealous — i’d go too if i could."
    ],
    "by": "claude"
   },
@@ -4110,6 +4189,511 @@
    "ex": [
     "i’m taking two days off next week.",
     "i flew business class again."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "crave",
+   "topic": "ego-quietly",
+   "term": "crave",
+   "def": "to want something so much it’s almost physical",
+   "ru": "страстно желать, жаждать (чего-то)",
+   "ex": [
+    "after a long week i’m craving silence so badly.",
+    "it sounds like she really craves recognition from her manager."
+   ],
+   "note": "crave + noun (crave chocolate / attention / silence); very often in the continuous: i’m craving… so badly"
+  },
+  {
+   "id": "project-verb",
+   "topic": "ego-quietly",
+   "term": "project (a version of yourself)",
+   "def": "to show people a version of yourself on purpose",
+   "ru": "транслировать образ, проецировать",
+   "ex": [
+    "he projects this ‘i’ve got it all figured out’ thing, but deep down he isn’t sure.",
+    "the image i try to project at work is calm and organised."
+   ],
+   "note": "verb stress: proJECT; the noun is PROject. project smth onto sb = приписывать другому своё"
+  },
+  {
+   "id": "deep-seated",
+   "topic": "ego-quietly",
+   "term": "deep-seated",
+   "def": "held for a long time and very hard to change",
+   "ru": "глубоко укоренившийся, застарелый",
+   "ex": [
+    "maybe it’s a deep-seated fear of failure.",
+    "coaches work with deep-seated patterns, not just surface behaviour."
+   ],
+   "note": "deep-seated fear / anger / trauma / patterns"
+  },
+  {
+   "id": "resent",
+   "topic": "ego-quietly",
+   "term": "resent",
+   "def": "to feel quiet, bitter anger towards someone",
+   "ru": "затаить обиду, негодовать (тихо и долго)",
+   "ex": [
+    "he resents the new process, but he’d never acknowledge it.",
+    "something i quietly resent is being cc’d on everything."
+   ],
+   "note": "resent smth / resent sb for doing smth; noun: resentment. anya: deep-seated anger, a grudge (обида)"
+  },
+  {
+   "id": "hold-a-grudge",
+   "topic": "ego-quietly",
+   "term": "hold a grudge",
+   "def": "to keep feeling angry at someone for something that happened long ago",
+   "ru": "держать обиду, затаить злобу",
+   "ex": [
+    "forget to invite him to one dinner and he holds a grudge for months.",
+    "she doesn’t hold grudges — she says it once and moves on."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "patterns",
+   "topic": "ego-quietly",
+   "term": "(deep-seated) patterns",
+   "def": "repeated ways of thinking or reacting that you don’t notice yourself (установки)",
+   "ru": "установки, паттерны поведения",
+   "ex": [
+    "it’s not enough to change the behaviour — you have to work with the deep-seated patterns.",
+    "i keep noticing the same pattern in how i react to feedback."
+   ],
+   "note": "how to say «установки»: patterns, not ‘installations’",
+   "by": "claude"
+  },
+  {
+   "id": "meet-people",
+   "topic": "party-of-one",
+   "term": "meet people / get to know others",
+   "def": "the natural way to say «познакомиться, завести знакомства» — not ‘get connections with people’",
+   "ru": "познакомиться с людьми / узнать людей поближе",
+   "ex": [
+    "some people meet people really fast in a new city and skip the lonely year.",
+    "the whole point of the app is to help newcomers get to know others."
+   ],
+   "note": "make friends = подружиться; ‘get connections’ sounds like networking (or wi-fi)",
+   "by": "claude"
+  },
+  {
+   "id": "relate-to",
+   "topic": "party-of-one",
+   "term": "relate to (sb / smth)",
+   "def": "to understand and feel the same as someone because you’ve been through something similar",
+   "ru": "понимать, узнавать себя в этом («мне это знакомо»)",
+   "ex": [
+    "i can really relate to that — my first year here was the same.",
+    "the story is relatable: everyone waits for someone else to text first."
+   ],
+   "note": "relate TO — never ‘relate it’; adjective: relatable",
+   "by": "claude"
+  },
+  {
+   "id": "treasure",
+   "topic": "party-of-one",
+   "term": "a treasure",
+   "def": "something (or someone) precious that you’re lucky to have",
+   "ru": "сокровище, большая ценность",
+   "ex": [
+    "two close friends you can call anytime — that’s a treasure.",
+    "a colleague who tells you the truth is a treasure, honestly."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "image-of",
+   "topic": "party-of-one",
+   "term": "the image of (smth / a person)",
+   "def": "the picture that comes to mind when you think of someone or something; how it is portrayed (образ)",
+   "ru": "образ",
+   "ex": [
+    "the modest one nobody notices is the classic image of loneliness in films.",
+    "the image he projects online is nothing like the real guy."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "from-the-outside",
+   "topic": "party-of-one",
+   "term": "from the outside",
+   "def": "as seen by an observer who isn’t involved (со стороны)",
+   "ru": "со стороны",
+   "ex": [
+    "from the outside it looks lonely, but she’s actually enjoying her solitude.",
+    "looking at the team from the outside, you’d never guess how much is going on."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "once-as-soon-as",
+   "topic": "party-of-one",
+   "term": "once (= as soon as)",
+   "def": "once + clause = as soon as / when something has already happened",
+   "ru": "как только, стоит только…",
+   "ex": [
+    "once you get used to being on your own, can you ever get rid of that habit?",
+    "once the client signs off, we launch."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "lonelier",
+   "topic": "party-of-one",
+   "term": "lonely → lonelier → loneliness",
+   "def": "lonelier = more lonely (two-syllable adjectives in -y take -ier); loneliness = the noun",
+   "ru": "более одинокий / одиночество",
+   "ex": [
+    "which is lonelier: lots of friends, or two close ones far away?",
+    "remote work can create a kind of loneliness you’ve never known before."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "would-kill-for",
+   "topic": "party-of-one",
+   "term": "would kill for",
+   "def": "to want something so badly you’d do almost anything for it",
+   "ru": "душу продать за…",
+   "ex": [
+    "he moved here for a job most people would kill for.",
+    "a meeting with that client is something our competitors would kill for."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "sounds-more-exciting",
+   "topic": "party-of-one",
+   "term": "it sounds more exciting than it is",
+   "def": "a modest way to talk about your job or achievements: it’s not as impressive as it sounds",
+   "ru": "звучит интереснее, чем есть на самом деле",
+   "ex": [
+    "i run a team of twenty, but it sounds more exciting than it is.",
+    "‘head of platform partnerships’ — it sounds more exciting than it is."
+   ],
+   "note": "classic downplaying — anya: ‘you can learn this phrase for dates’",
+   "by": "claude"
+  },
+  {
+   "id": "stereotypical",
+   "topic": "party-of-one",
+   "term": "stereotypical",
+   "def": "typical of a fixed, oversimplified idea of a type of person",
+   "ru": "стереотипный",
+   "ex": [
+    "brunch, padel and a meme for every question — stereotypical, isn’t it?"
+   ],
+   "note": "stereotypical, not ‘stereotypic’; a stereotype = the noun",
+   "by": "claude"
+  },
+  {
+   "id": "trait",
+   "topic": "party-of-one",
+   "term": "trait (a personality trait)",
+   "def": "a particular quality in someone’s character",
+   "ru": "черта характера",
+   "ex": [
+    "being genuine is the most vital trait in a close friend.",
+    "which trait do you value most in a colleague?"
+   ],
+   "note": "trait, not ‘characteristic’, when you mean a person’s character",
+   "by": "claude"
+  },
+  {
+   "id": "modesty",
+   "topic": "party-of-one",
+   "term": "modesty (noun of modest)",
+   "def": "the quality of not talking up your own wins; humble → humility (rare in everyday talk — people just say ‘he’s humble’)",
+   "ru": "скромность",
+   "ex": [
+    "get rid of your modesty and reach out first.",
+    "false modesty is still showing off."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "hidden-intentions",
+   "topic": "party-of-one",
+   "term": "hidden intentions / a hidden agenda",
+   "def": "secret motives behind what someone says or does",
+   "ru": "скрытые намерения / скрытый мотив",
+   "ex": [
+    "people love genuine people — no hidden intentions.",
+    "every ‘quick question’ from him has a hidden agenda."
+   ],
+   "note": "not ‘hidden feelings’",
+   "by": "claude"
+  },
+  {
+   "id": "fir-pine",
+   "topic": "party-of-one",
+   "term": "fir (tree) / pine",
+   "def": "fir = ель (the classic new year tree, smells of childhood); pine = сосна (cheaper, keeps its needles longer)",
+   "ru": "ель / сосна",
+   "ex": [
+    "a pine is five times cheaper than a norwegian fir and lasts longer.",
+    "for my parents it has to be a fir — it’s all about the smell."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "timber-thief",
+   "topic": "party-of-one",
+   "term": "timber thief (not poacher)",
+   "def": "someone who cuts down trees illegally; a poacher hunts animals or fish illegally (браконьер)",
+   "ru": "незаконный лесоруб / браконьер (только о животных и рыбе)",
+   "ex": [
+    "poacher is only for animals and fish — for trees it’s a timber thief.",
+    "a new year tree straight from the forest? that’s a timber thief move."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "niece-nephew",
+   "topic": "live-lessons",
+   "term": "niece / nephew",
+   "def": "niece = your brother’s or sister’s daughter; nephew = their son",
+   "ru": "племянница / племянник",
+   "ex": [
+    "my niece had a long layover here, so we hung out for a day.",
+    "he’s the cool uncle — his nephews love him."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "layover",
+   "topic": "live-lessons",
+   "term": "layover",
+   "def": "a stop between two flights on the way somewhere",
+   "ru": "пересадка (между рейсами)",
+   "ex": [
+    "it wasn’t really a visit — just a long layover between flights.",
+    "a four-hour layover is enough to get out and see the city."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "exit-startup",
+   "topic": "live-lessons",
+   "term": "an exit (startup talk)",
+   "def": "selling your company or your share in it; ‘two exits’ = built and sold two companies",
+   "ru": "выход из бизнеса, продажа компании",
+   "ex": [
+    "ex-founder, two exits — and he never lets you forget it.",
+    "most founders dream of an exit; few get one."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "set-expression",
+   "topic": "live-lessons",
+   "term": "a set expression / an idiom / a collocation",
+   "def": "set expression = a fixed phrase (устойчивое выражение); idiom = a fixed phrase whose meaning isn’t literal; collocation = words that naturally go together",
+   "ru": "устойчивое выражение / идиома / словосочетание",
+   "ex": [
+    "‘only death is inevitable’ — in russian it’s a set expression.",
+    "‘deep-seated fear’ is a collocation: the words just go together."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "low-high-maintenance",
+   "topic": "live-lessons",
+   "term": "low maintenance / high maintenance",
+   "def": "low maintenance = happy with little, needs little care or attention; high maintenance = needs a lot of attention, money or effort (people, pets, clients, relationships)",
+   "ru": "неприхотливый / требовательный, капризный",
+   "ex": [
+    "my parents are super low maintenance — a tree that smells is enough.",
+    "this client is high maintenance: three calls a day and a report every evening."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "family-relatives",
+   "topic": "live-lessons",
+   "term": "family vs relatives",
+   "def": "family = parents, siblings, your closest circle; relatives = aunts, nieces, cousins — the wider circle",
+   "ru": "семья / родственники",
+   "ex": [
+    "i’m spending new year with my family — my parents and my sister.",
+    "relatives are your aunt, your niece and so on."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "danish-dutch",
+   "topic": "live-lessons",
+   "term": "Danish vs Dutch",
+   "def": "Danish = from Denmark (датский); Dutch = from the Netherlands (голландский, нидерландский)",
+   "ru": "датский / голландский",
+   "ex": [
+    "a danish fir, not a dutch one — dutch is the netherlands.",
+    "the dutch client wants the deck in english, not in dutch."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "dog-parent",
+   "topic": "live-lessons",
+   "term": "dog parent / dog mom / dog dad",
+   "def": "what people say now instead of dog owner — the times have changed",
+   "ru": "хозяин собаки (по-современному — «родитель»)",
+   "ex": [
+    "the dog parents organised a secret santa for the dogs.",
+    "she’s a proud dog mom — her feed is 90% golden retriever."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "layout",
+   "topic": "live-lessons",
+   "term": "layout",
+   "def": "the way rooms or spaces in a building are arranged (планировка)",
+   "ru": "планировка",
+   "ex": [
+    "the museum has an unusual layout — you never know what’s around the corner.",
+    "the office layout makes it hard to focus."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-third-person-s",
+   "topic": "mistakes",
+   "term": "❌ he come across as arrogant; she project herself; this word describe…; it help them",
+   "def": "✅ he comeS across; she projectS; this word describeS; it helpS — he / she / it in the present always takes -s",
+   "ru": "3-е лицо ед. числа: всегда -s",
+   "ex": [
+    "he comes across as arrogant, but he’s just direct.",
+    "nobody notices her, nobody knows her — that’s the image of loneliness."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-hung-known",
+   "topic": "mistakes",
+   "term": "❌ we hang out together last weekend; I’ve never knew this feeling",
+   "def": "✅ we HUNG out; I’ve never KNOWN this feeling — hang–hung–hung, know–knew–known; after have / has comes the third form",
+   "ru": "hang out в прошедшем — hung out; have + третья форма",
+   "ex": [
+    "we hung out for a day while she waited for her flight.",
+    "i’ve never known a feeling like that before."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-lonelier",
+   "topic": "mistakes",
+   "term": "❌ more lonely; this one is ‘longless’",
+   "def": "✅ lonelier / the loneliest — two-syllable adjectives in -y take -ier; the noun is loneliness",
+   "ru": "более одинокий → lonelier; одиночество → loneliness",
+   "ex": [
+    "staying home alone can be lonelier than a loud party — or not."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-relate-to",
+   "topic": "mistakes",
+   "term": "❌ I can relate it; I really relate",
+   "def": "✅ I can relate TO that; I relate TO you — relate always takes TO",
+   "ru": "мне это знакомо → I can relate to that",
+   "ex": [
+    "i can relate to that — my first year here was the same."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-gerund-subject",
+   "topic": "mistakes",
+   "term": "❌ our living far away made our conversations deeper",
+   "def": "✅ living far away from each other made our conversations deeper — no ‘our / my’ before a gerund subject",
+   "ru": "то, что мы живём далеко, … → living far away…",
+   "ex": [
+    "working remotely has made the team more careful with words."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-times-cheaper",
+   "topic": "mistakes",
+   "term": "❌ it’s cheaper four times; five times more cheaper",
+   "def": "✅ it’s four times cheaper / five times more expensive — the number goes first, then the comparative",
+   "ru": "в четыре раза дешевле → four times cheaper",
+   "ex": [
+    "a pine is five times cheaper than a fir.",
+    "the new vendor is three times faster."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-suppose-suggest",
+   "topic": "mistakes",
+   "term": "❌ you suggested that I was wrong (= предположила)",
+   "def": "✅ you SUPPOSED / ASSUMED that… — suggest = предлагать (‘let’s…’); suppose / assume = предполагать",
+   "ru": "предположить → suppose / assume; предложить → suggest",
+   "ex": [
+    "i assumed the brief was final — it wasn’t.",
+    "she suggested we park it for now."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-trying-to-come",
+   "topic": "mistakes",
+   "term": "❌ I’m trying to came up with a definition",
+   "def": "✅ trying to COME up with — after ‘to’ always the base form, never the past",
+   "ru": "после to — начальная форма глагола",
+   "ex": [
+    "i’m trying to come up with a definition without using the taboo words."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-modesty",
+   "topic": "mistakes",
+   "term": "❌ get rid of your modest / your humble",
+   "def": "✅ get rid of your MODESTY — adjective → noun: modest → modesty, humble → humility, arrogant → arrogance",
+   "ru": "скромность → modesty",
+   "ex": [
+    "his modesty sometimes comes across as shyness."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-handle",
+   "topic": "mistakes",
+   "term": "❌ handle with this challenge; attend a doctor",
+   "def": "✅ HANDLE this challenge (no preposition) / DEAL WITH it; SEE a doctor / a specialist — attend = a meeting, a lesson, an event",
+   "ru": "справиться с → handle smth / deal with smth; сходить к врачу → see a doctor",
+   "ex": [
+    "we can handle this ourselves.",
+    "he should see a specialist about it."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-say-him",
+   "topic": "mistakes",
+   "term": "❌ say him that…; advice him to…",
+   "def": "✅ TELL him that…; ADVISE him to… — say takes no person (say that…); advise = the verb, advice = the noun",
+   "ru": "скажи ему → tell him; посоветуй ему → advise him",
+   "ex": [
+    "tell him the deadline moved.",
+    "i’d advise him to reach out first."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-word-forms",
+   "topic": "mistakes",
+   "term": "❌ stereotypic; intro people; unuseless",
+   "def": "✅ stereotypical; introverted people; useless — watch the word endings",
+   "ru": "стереотипный / интроверты / бесполезный",
+   "ex": [
+    "brunch and padel — so stereotypical.",
+    "introverted people need a pause to recover their energy."
    ],
    "by": "claude"
   }
