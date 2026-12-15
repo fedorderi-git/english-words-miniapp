@@ -46,17 +46,25 @@ main{flex:1;padding:8px 16px 16px;overflow:auto;-webkit-overflow-scrolling:touch
 .empty{color:var(--hint);text-align:center;padding:48px 16px;font-size:15px}
 /* cards */
 .scene{perspective:1200px;margin:6px 0 14px}
-.card{position:relative;width:100%;min-height:300px;transform-style:preserve-3d;transition:transform .45s cubic-bezier(.2,.8,.2,1);cursor:pointer}
+.swipe{position:relative;touch-action:pan-y;will-change:transform;user-select:none;-webkit-user-select:none}
+.card{position:relative;width:100%;min-height:330px;transform-style:preserve-3d;transition:transform .45s cubic-bezier(.2,.8,.2,1);cursor:pointer}
 .card.flip{transform:rotateY(180deg)}
-.face{position:absolute;inset:0;background:var(--bg2);border-radius:var(--radius);padding:24px 22px;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column;box-shadow:0 8px 30px rgba(0,0,0,.08);overflow:auto}
+.face{position:absolute;inset:0;background:var(--bg2);border-radius:var(--radius);padding:20px 22px 22px;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column;box-shadow:0 8px 30px rgba(0,0,0,.08);overflow:auto}
 .face.back{transform:rotateY(180deg)}
-.face .tag{font-size:12px;color:var(--hint);display:flex;justify-content:space-between}
-.face .term{font-size:28px;font-weight:700;letter-spacing:-.02em;line-height:1.15;margin:auto 0;text-align:center;padding:12px 0}
-.face .def{font-size:19px;font-weight:600;line-height:1.3;margin:14px 0 10px}
-.face .ru{font-size:14px;color:var(--hint);margin-bottom:8px}
+.face .tag{font-size:12px;color:var(--hint);display:flex;justify-content:space-between;align-items:center;min-height:30px}
+.face .term{font-size:28px;font-weight:700;letter-spacing:-.02em;line-height:1.15;margin:auto 0;text-align:center;padding:12px 0 28px}
+.face .def{font-size:19px;font-weight:600;line-height:1.3;margin:10px 0 10px}
+.face .ru{font-size:14.5px;color:var(--hint);margin:2px 0 10px;display:none}
+.face .ru.show{display:block}
 .face .ex{font-size:15px;color:var(--fg);opacity:.85;margin:4px 0;padding-left:12px;border-left:3px solid rgba(128,128,128,.25)}
 .face .note{font-size:13px;color:var(--hint);margin-top:10px}
-.face .hintflip{margin-top:auto;font-size:12px;color:var(--hint);text-align:center;padding-top:10px}
+.spk{width:34px;height:34px;border-radius:50%;background:rgba(128,128,128,.12);display:inline-flex;align-items:center;justify-content:center;font-size:17px;flex:0 0 auto;touch-action:manipulation}
+.spk:active{background:rgba(128,128,128,.28)}
+.rubtn{font-size:12.5px;color:var(--link);padding:4px 10px;border-radius:999px;background:rgba(128,128,128,.1);align-self:flex-start;margin:0 0 8px;touch-action:manipulation}
+.badge{position:absolute;top:16px;padding:6px 12px;border-radius:10px;font-weight:800;font-size:15px;letter-spacing:.05em;text-transform:uppercase;opacity:0;border:2.5px solid;z-index:3;pointer-events:none;background:var(--bg2)}
+.badge.r{right:16px;color:var(--ok);border-color:var(--ok);transform:rotate(8deg)}
+.badge.l{left:16px;color:var(--bad);border-color:var(--bad);transform:rotate(-8deg)}
+.swipehint{display:flex;justify-content:space-between;font-size:12px;color:var(--hint);padding:0 6px 8px}
 .row{display:flex;gap:10px}
 .btn{flex:1;padding:14px;border-radius:14px;font-weight:600;font-size:16px;text-align:center;background:var(--bg2);color:var(--fg)}
 .btn.primary{background:var(--btn);color:var(--btnfg)}
@@ -219,10 +227,65 @@ function renderNav(){
   document.querySelectorAll('.nav button').forEach(b => b.onclick = () => { S.mode = b.dataset.m; haptic(); render(); });
 }
 
+/* ---------- speech (American English via the device's own voices) ---------- */
+let VOICES = [];
+const synth = 'speechSynthesis' in window ? window.speechSynthesis : null;
+function loadVoices(){ try { VOICES = synth.getVoices() || []; } catch(e){} }
+if (synth) { loadVoices(); try { synth.onvoiceschanged = loadVoices; } catch(e){} }
+function pickVoice(){
+  if (!VOICES.length) loadVoices();
+  const us = VOICES.filter(v => /^en[-_]US$/i.test(v.lang));
+  const pref = /Samantha|Ava|Allison|Nicky|Joelle|Google US English|Aria|Jenny|Zira|Guy|Evan/i;
+  return us.find(v => pref.test(v.name) && !/compact/i.test(v.name)) || us.find(v => !/compact/i.test(v.name)) || us[0] || VOICES.find(v => /^en/i.test(v.lang)) || null;
+}
+function speakable(t){
+  return t.replace(/\(.*?\)/g, ' ').replace(/…/g, '').replace(/\bsb’s\b/gi, "somebody's").replace(/\bsb\b|\bsmb\b/gi, 'somebody').replace(/\bsmth\b|\bsth\b/gi, 'something')
+    .replace(/\bving\b/gi, '').replace(/\s*(?:\/|–|—|=)\s*/g, ', ').replace(/\s+/g, ' ').replace(/^,\s*|,\s*$/g, '').trim();
+}
+function speak(text){
+  if (!synth) { haptic('bad'); return; }
+  try {
+    synth.cancel();
+    const u = new SpeechSynthesisUtterance(speakable(text));
+    u.lang = 'en-US'; u.rate = 0.92; u.pitch = 1;
+    const v = pickVoice(); if (v) u.voice = v;
+    synth.speak(u); haptic();
+  } catch(e){}
+}
+const spkBtn = (text, cls = '') => `<button class="spk ${cls}" data-say="${esc(text)}" aria-label="pronounce">🔊</button>`;
+function bindSpeakers(root){ (root || document).querySelectorAll('.spk').forEach(b => { b.onclick = e => { e.stopPropagation(); speak(b.dataset.say); }; }); }
+
 /* ---------- cards ---------- */
 function startSession(){
   const ws = pickOrder(scopeWords()).slice(0, 20);
-  S.session = { queue: ws, i: 0, done: 0, total: ws.length, flipped: false, good: 0 };
+  S.session = { queue: ws, i: 0, done: 0, total: ws.length, flipped: false, good: 0, ru: {} };
+}
+function attachSwipe(wrap, { onLeft, onRight, onTap }){
+  let x0 = 0, y0 = 0, dx = 0, dy = 0, active = false, moved = false, done = false;
+  const W = wrap.clientWidth || 320, TH = Math.min(110, W * 0.3);
+  const bl = wrap.querySelector('.badge.l'), br = wrap.querySelector('.badge.r');
+  const set = (tx, rot, anim) => { wrap.style.transition = anim ? 'transform .28s cubic-bezier(.2,.8,.2,1)' : 'none'; wrap.style.transform = `translateX(${tx}px) rotate(${rot}deg)`; };
+  const badges = (d) => { const p = Math.min(1, Math.abs(d) / TH); br.style.opacity = d > 0 ? p : 0; bl.style.opacity = d < 0 ? p : 0; };
+  wrap.addEventListener('pointerdown', e => {
+    if (done || e.button || e.target.closest('button')) return;
+    active = true; moved = false; x0 = e.clientX; y0 = e.clientY; dx = dy = 0;
+    try { wrap.setPointerCapture(e.pointerId); } catch(err){}
+  });
+  wrap.addEventListener('pointermove', e => {
+    if (!active) return;
+    dx = e.clientX - x0; dy = e.clientY - y0;
+    if (!moved) { if (Math.abs(dx) < 8 && Math.abs(dy) < 8) return; if (Math.abs(dy) > Math.abs(dx) * 1.2) { active = false; return; } moved = true; }
+    set(dx, dx / 16, false); badges(dx);
+  });
+  const end = e => {
+    if (!active) return; active = false;
+    if (!moved) { onTap(); return; }
+    if (dx > TH) { done = true; set(W * 1.4, 18, true); br.style.opacity = 1; setTimeout(onRight, 230); }
+    else if (dx < -TH) { done = true; set(-W * 1.4, -18, true); bl.style.opacity = 1; setTimeout(onLeft, 230); }
+    else { set(0, 0, true); badges(0); }
+  };
+  wrap.addEventListener('pointerup', end);
+  wrap.addEventListener('pointercancel', () => { if (!active) return; active = false; set(0, 0, true); badges(0); });
 }
 function renderCards(main){
   if (!S.session) startSession();
@@ -233,18 +296,24 @@ function renderCards(main){
     document.getElementById('again').onclick = () => { S.session = null; render(); };
     return;
   }
-  const w = s.queue[s.i], p = getP(w.id);
+  const w = s.queue[s.i], p = getP(w.id), showRu = !!s.ru[w.id];
   main.innerHTML = `
     <div class="prog"><i style="width:${(s.done / s.total) * 100}%"></i></div>
     <div class="sub"><span>${s.done + 1} / ${s.total}</span><span>${esc(topicTitle(w.topic))} · box ${p[0]}</span></div>
-    <div class="scene"><div class="card ${s.flipped ? 'flip' : ''}" id="card">
-      <div class="face front"><div class="tag"><span>${isNew(w.id) ? 'new' : isDue(w.id) ? 'review' : ''}</span><span>${w.by === 'claude' ? '' : 'tutor’s note'}</span></div><div class="term">${esc(w.term)}</div><div class="hintflip">tap to flip</div></div>
-      <div class="face back"><div class="tag"><span>${esc(w.term)}</span></div><div class="def">${esc(w.def)}</div>${w.ru ? `<div class="ru">${esc(w.ru)}</div>` : ''}${(w.ex || []).map(e => `<div class="ex">${esc(e)}</div>`).join('')}${w.note ? `<div class="note">→ ${esc(w.note)}</div>` : ''}</div>
-    </div></div>
-    <div class="row"><button class="btn bad" id="bAgain" ${s.flipped ? '' : 'disabled'}>again</button><button class="btn ok" id="bGood" ${s.flipped ? '' : 'disabled'}>got it</button></div>`;
-  document.getElementById('card').onclick = () => { s.flipped = !s.flipped; haptic(); renderCards(main); };
-  document.getElementById('bGood').onclick = () => { mark(w.id, true); if (!s._missed || !s._missed[w.id]) s.good++; s.i++; s.done++; s.flipped = false; renderCards(main); renderChips(); };
-  document.getElementById('bAgain').onclick = () => { mark(w.id, false); s._missed = s._missed || {}; s._missed[w.id] = 1; s.queue.splice(Math.min(s.i + 3, s.queue.length), 0, w); s.i++; s.done++; s.total++; s.flipped = false; renderCards(main); renderChips(); };
+    <div class="scene"><div class="swipe" id="swipe"><div class="badge l">again</div><div class="badge r">got it</div><div class="card ${s.flipped ? 'flip' : ''}" id="card">
+      <div class="face front"><div class="tag"><span>${isNew(w.id) ? 'new' : isDue(w.id) ? 'review' : ''}</span>${spkBtn(w.term)}</div><div class="term">${esc(w.term)}</div></div>
+      <div class="face back"><div class="tag"><span>${esc(w.term)}${w.by === 'claude' ? '' : ' · tutor’s note'}</span>${spkBtn(w.term)}</div><div class="def">${esc(w.def)}</div>${w.ru ? `<button class="rubtn" id="rubtn">${showRu ? 'скрыть перевод' : 'перевод'}</button><div class="ru ${showRu ? 'show' : ''}">${esc(w.ru)}</div>` : ''}${(w.ex || []).map(e => `<div class="ex">${esc(e)}</div>`).join('')}${w.note ? `<div class="note">→ ${esc(w.note)}</div>` : ''}</div>
+    </div></div></div>
+    <div class="swipehint"><span>← swipe left: again</span><span>swipe right: got it →</span></div>
+    <div class="row"><button class="btn bad" id="bAgain">again</button><button class="btn ok" id="bGood">got it</button></div>`;
+  const good = () => { mark(w.id, true); if (!s._missed || !s._missed[w.id]) s.good++; s.i++; s.done++; s.flipped = false; renderCards(main); renderChips(); };
+  const again = () => { mark(w.id, false); s._missed = s._missed || {}; s._missed[w.id] = 1; s.queue.splice(Math.min(s.i + 3, s.queue.length), 0, w); s.i++; s.done++; s.total++; s.flipped = false; renderCards(main); renderChips(); };
+  attachSwipe(document.getElementById('swipe'), { onRight: good, onLeft: again, onTap: () => { s.flipped = !s.flipped; haptic(); document.getElementById('card').classList.toggle('flip', s.flipped); } });
+  document.getElementById('bGood').onclick = good;
+  document.getElementById('bAgain').onclick = again;
+  const rb = document.getElementById('rubtn');
+  if (rb) rb.onclick = e => { e.stopPropagation(); s.ru[w.id] = !s.ru[w.id]; const ru = main.querySelector('.face.back .ru'); ru.classList.toggle('show', s.ru[w.id]); rb.textContent = s.ru[w.id] ? 'скрыть перевод' : 'перевод'; haptic(); };
+  bindSpeakers(main);
 }
 
 /* ---------- quiz ---------- */
@@ -378,8 +447,8 @@ function renderRead(main){
 function openSheet(w){
   if (!w) return; haptic();
   const sh = document.getElementById('sheet');
-  sh.innerHTML = `<div class="term">${esc(w.term)}</div><div class="def">${esc(w.def)}</div>${w.ru ? `<div class="ex">${esc(w.ru)}</div>` : ''}${(w.ex || []).map(e => `<div class="ex">· ${esc(e)}</div>`).join('')}${w.note ? `<div class="ex">→ ${esc(w.note)}</div>` : ''}<div class="row" style="margin-top:14px"><button class="btn bad" id="shBad">still shaky</button><button class="btn ok" id="shOk">i know it</button></div>`;
-  sh.classList.add('open'); document.getElementById('backdrop').classList.add('open');
+  sh.innerHTML = `<div class="term" style="display:flex;justify-content:space-between;align-items:center;gap:10px"><span>${esc(w.term)}</span>${spkBtn(w.term)}</div><div class="def">${esc(w.def)}</div>${w.ru ? `<div class="ex">${esc(w.ru)}</div>` : ''}${(w.ex || []).map(e => `<div class="ex">· ${esc(e)}</div>`).join('')}${w.note ? `<div class="ex">→ ${esc(w.note)}</div>` : ''}<div class="row" style="margin-top:14px"><button class="btn bad" id="shBad">still shaky</button><button class="btn ok" id="shOk">i know it</button></div>`;
+  sh.classList.add('open'); document.getElementById('backdrop').classList.add('open'); bindSpeakers(sh);
   const close = () => { sh.classList.remove('open'); document.getElementById('backdrop').classList.remove('open'); };
   document.getElementById('shOk').onclick = () => { mark(w.id, true); close(); render(); };
   document.getElementById('shBad').onclick = () => { mark(w.id, false); close(); render(); };
@@ -392,11 +461,12 @@ function renderList(main){
   const q = S.q.trim().toLowerCase();
   const rows = ws.filter(w => !q || w.term.toLowerCase().includes(q) || w.def.toLowerCase().includes(q) || (w.ru || '').toLowerCase().includes(q));
   main.innerHTML = `<input class="search" id="search" placeholder="search ${ws.length} words…" value="${esc(S.q)}">` +
-    (rows.length ? rows.map(w => { const p = getP(w.id); return `<div class="item" data-id="${w.id}"><div class="t"><b>${esc(w.term)}${w.by === 'claude' ? '' : '<span class="pill">tutor</span>'}</b><span class="dots">${[1,2,3,4,5].map(i => `<i class="${p[0] >= i ? 'on' : ''}"></i>`).join('')}</span></div><div class="d">${esc(w.def)}</div><div class="more">${w.ru ? `<div style="color:var(--hint)">${esc(w.ru)}</div>` : ''}${(w.ex || []).map(e => `<div class="ex">${esc(e)}</div>`).join('')}${w.note ? `<div style="color:var(--hint);margin-top:4px">→ ${esc(w.note)}</div>` : ''}<div style="color:var(--hint);margin-top:6px;font-size:12px">${esc(topicTitle(w.topic))}${(w.also || []).length ? ' · also in ' + w.also.map(topicTitle).map(esc).join(', ') : ''}${p[2] ? ` · seen ${p[2]}× · box ${p[0]}` : ' · not practised yet'}</div></div></div>`; }).join('') : `<div class="empty">nothing matches</div>`) +
+    (rows.length ? rows.map(w => { const p = getP(w.id); return `<div class="item" data-id="${w.id}"><div class="t"><b>${esc(w.term)}${w.by === 'claude' ? '' : '<span class="pill">tutor</span>'}</b><span style="display:inline-flex;align-items:center;gap:10px"><span class="dots">${[1,2,3,4,5].map(i => `<i class="${p[0] >= i ? 'on' : ''}"></i>`).join('')}</span>${spkBtn(w.term)}</span></div><div class="d">${esc(w.def)}</div><div class="more">${w.ru ? `<div style="color:var(--hint)">${esc(w.ru)}</div>` : ''}${(w.ex || []).map(e => `<div class="ex">${esc(e)}</div>`).join('')}${w.note ? `<div style="color:var(--hint);margin-top:4px">→ ${esc(w.note)}</div>` : ''}<div style="color:var(--hint);margin-top:6px;font-size:12px">${esc(topicTitle(w.topic))}${(w.also || []).length ? ' · also in ' + w.also.map(topicTitle).map(esc).join(', ') : ''}${p[2] ? ` · seen ${p[2]}× · box ${p[0]}` : ' · not practised yet'}</div></div></div>`; }).join('') : `<div class="empty">nothing matches</div>`) +
     `<div class="footer">${WORDS.length} words · ${TOPICS.length} topics · sources: notion + miro · updated ${DATA.updated}</div>`;
   const inp = document.getElementById('search');
   inp.oninput = () => { S.q = inp.value; const pos = inp.selectionStart; renderList(main); const el = document.getElementById('search'); el.focus(); el.setSelectionRange(pos, pos); };
   document.querySelectorAll('.item').forEach(el => el.onclick = () => el.classList.toggle('open'));
+  bindSpeakers(main);
 }
 
 /* ---------- render ---------- */
