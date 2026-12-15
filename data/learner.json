@@ -1,0 +1,341 @@
+{
+ "updated": "2026-12-15",
+ "sources": {
+  "wispr_title_patterns": [
+   "Федор English class",
+   "Федор English Class",
+   "untitled lessons with Anya Wanders"
+  ],
+  "notion": "https://anyawanders.notion.site/Fedor-1fcbe99be403808b88c9f067e03a22e6",
+  "miro": "https://miro.com/app/board/uXjVI9q3arM=/?share_link_id=106882252416"
+ },
+ "processed_meetings": [
+  {
+   "id": "b3312a8e-0ae2-4ead-a4c8-30b15d6daac0",
+   "date": "2026-12-11",
+   "topic": "party of one"
+  },
+  {
+   "id": "1bb30c4b-eb80-4114-a344-1ce01e509978",
+   "date": "2026-11-17",
+   "topic": "Dublin debrief + friendship quiz"
+  },
+  {
+   "id": "26559fbc-c6a6-4539-8b19-167d3948db2b",
+   "date": "2026-11-06",
+   "topic": "arrive in/at, friendship"
+  },
+  {
+   "id": "260d4421-92dd-4849-a27e-af01b5b1b92d",
+   "date": "2026-10-23",
+   "topic": "ideal friend video"
+  },
+  {
+   "id": "091bcb63-ae5b-4bbc-903c-e2ac4ceb5b56",
+   "date": "2026-10-20",
+   "topic": "sure vs confident, friendship stickies"
+  },
+  {
+   "id": "4b6eadc0-64fd-4da4-a127-50020b3cc178",
+   "date": "2026-10-06",
+   "topic": "negotiation frames"
+  },
+  {
+   "id": "f0f76641-d4d9-48e2-af9f-7b6e87a89768",
+   "date": "2026-09-29",
+   "topic": "flat negotiation story"
+  },
+  {
+   "id": "7b2041a1-e67f-466d-8cc7-de96fd2b5636",
+   "date": "2026-09-22",
+   "topic": "negotiation phrase functions"
+  },
+  {
+   "id": "d44e9acb-54b8-4826-b8ab-04c8269f9c13",
+   "date": "2026-08-14",
+   "topic": "translation drills"
+  },
+  {
+   "id": "6f95c002-8c9b-41f7-b811-9818cdb6f612",
+   "date": "2026-08-11",
+   "topic": "lean towards / cut corners"
+  },
+  {
+   "id": "0e097a1e-b671-415d-aa8a-b9899c9c84e0",
+   "date": "2026-08-07",
+   "topic": "honking norms, dilemmas"
+  }
+ ],
+ "pending_meetings": [
+  {
+   "id": "59946b3f-ba28-45ff-9cf0-5d1d929cf9d4",
+   "date": "2026-12-15",
+   "note": "transcript not finalized at time of analysis"
+  }
+ ],
+ "error_patterns": [
+  {
+   "tag": "prep-after-verb",
+   "label": "preposition after verb (Russian calque)",
+   "frequency": "every lesson",
+   "examples": [
+    "depends from/of → on",
+    "impacts on → impacts",
+    "rely to → on",
+    "yelling on → at",
+    "interfere into → in",
+    "passion about → for",
+    "arrived to → in/at",
+    "reached me out → reached out to me"
+   ],
+   "card_ids": [
+    "m-depends-on",
+    "m-impact",
+    "m-passion-for",
+    "m-arrive",
+    "m-reach-out-to",
+    "m-yell-at",
+    "m-interfere-in"
+   ]
+  },
+  {
+   "tag": "irregular-past",
+   "label": "irregular past simple forms",
+   "frequency": "every lesson",
+   "examples": [
+    "costed",
+    "leaded",
+    "I win",
+    "I build",
+    "show them",
+    "fall in love",
+    "they was"
+   ],
+   "card_ids": [
+    "m-cost-led",
+    "m-was-were"
+   ]
+  },
+  {
+   "tag": "articles",
+   "label": "articles",
+   "frequency": "every lesson",
+   "examples": [
+    "whole team",
+    "the reason of",
+    "take highest one",
+    "on a call (specific)"
+   ],
+   "card_ids": [
+    "m-articles"
+   ]
+  },
+  {
+   "tag": "perfect-continuous",
+   "label": "present perfect / past continuous for periods and processes",
+   "frequency": "most lessons",
+   "examples": [
+    "I don't hear from her for five years",
+    "whole day we fought",
+    "I haven't been feeling better",
+    "it is a hard week"
+   ],
+   "card_ids": [
+    "m-present-perfect",
+    "m-past-continuous",
+    "m-get"
+   ]
+  },
+  {
+   "tag": "missing-be-and-ing",
+   "label": "dropped 'be' / -ing after prepositions",
+   "frequency": "most lessons",
+   "examples": [
+    "I jealous",
+    "I open to",
+    "leaning towards to reject",
+    "instead of to be",
+    "before to send"
+   ],
+   "card_ids": [
+    "m-be-missing",
+    "m-ving-after-prep"
+   ]
+  },
+  {
+   "tag": "calques",
+   "label": "whole-phrase Russian calques",
+   "frequency": "often",
+   "examples": [
+    "win-win setup",
+    "more detailed",
+    "in the most cases",
+    "not accident choose",
+    "I have allergic",
+    "no place for give and take",
+    "whether as filler"
+   ],
+   "card_ids": [
+    "m-win-win-outcome",
+    "m-more-detail",
+    "m-in-most-cases",
+    "m-calques",
+    "m-whether",
+    "m-provide",
+    "m-despite"
+   ]
+  },
+  {
+   "tag": "false-friends",
+   "label": "false friends and near-forms",
+   "frequency": "often",
+   "examples": [
+    "replicas",
+    "consequent",
+    "suggestion (assumption)",
+    "actionable",
+    "vital (significant)",
+    "conception",
+    "rational"
+   ],
+   "card_ids": [
+    "m-false-friends",
+    "m-vital"
+   ]
+  },
+  {
+   "tag": "quantifiers",
+   "label": "everybody/anybody, fewer/less, many/much",
+   "frequency": "sometimes",
+   "examples": [
+    "withdraw from anybody",
+    "less risks",
+    "too much things"
+   ],
+   "card_ids": [
+    "m-everybody",
+    "m-fewer-many"
+   ]
+  },
+  {
+   "tag": "word-pairs",
+   "label": "confident/sure, tell/say, answer/reply",
+   "frequency": "sometimes",
+   "examples": [
+    "I was confident it's clean",
+    "they told on the call",
+    "I answered her message"
+   ],
+   "card_ids": [
+    "m-confident-sure",
+    "m-tell-say"
+   ]
+  },
+  {
+   "tag": "second-conditional",
+   "label": "would for hypotheticals",
+   "frequency": "sometimes",
+   "examples": [
+    "I will make my choice (imagined)"
+   ],
+   "card_ids": [
+    "m-would"
+   ]
+  }
+ ],
+ "pronunciation": [
+  {
+   "issue": "/ɜː/ vowel",
+   "words": [
+    "spur",
+    "burger",
+    "work"
+   ]
+  },
+  {
+   "issue": "stress",
+   "words": [
+    "negotiate",
+    "genuine",
+    "colleague",
+    "crisis",
+    "etc."
+   ]
+  },
+  {
+   "issue": "/æ/ vs /ɑː/ vs /ʌ/",
+   "words": [
+    "taxes",
+    "floods",
+    "weed",
+    "keep"
+   ]
+  }
+ ],
+ "words_to_review": [
+  "remain",
+  "eventually",
+  "incompatible",
+  "insignificant",
+  "sincerity",
+  "steer-clear-of",
+  "off-the-top-of-my-head",
+  "be-in-two-minds",
+  "thrive-on",
+  "budge-on",
+  "properly",
+  "confident-vs-sure",
+  "tell-x-from-y",
+  "withhold",
+  "suppress",
+  "reassuring",
+  "genuine",
+  "reluctant"
+ ],
+ "known_but_unused": [
+  "properly",
+  "eventually",
+  "remain",
+  "get + adj",
+  "might (politeness)",
+  "could I / would you mind",
+  "it turns out",
+  "not even once",
+  "I'm sick of it"
+ ],
+ "strong_vocab": [
+  "rely on",
+  "relatable",
+  "leverage",
+  "handover",
+  "assumption",
+  "rationale",
+  "advocate for",
+  "lean towards",
+  "in two minds",
+  "gut feeling",
+  "pin it down",
+  "withhold",
+  "undermine",
+  "give and take",
+  "lay out the case",
+  "walk away from the table",
+  "make your ask",
+  "anticipate",
+  "put myself in her shoes",
+  "red flag",
+  "toxic",
+  "take advantage of",
+  "cash rebate",
+  "margin",
+  "incentive",
+  "evidence-based"
+ ],
+ "focus_next": [
+  "listening: fast multi-accent group talk",
+  "politeness softeners in negotiation (might, could I, would you mind)",
+  "prepositions after verbs",
+  "irregular past forms under pressure",
+  "pause instead of 'to, to, to' repetition"
+ ]
+}

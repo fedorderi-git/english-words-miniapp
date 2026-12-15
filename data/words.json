@@ -176,6 +176,26 @@
     "notion",
     "miro"
    ]
+  },
+  {
+   "id": "live-lessons",
+   "title": "live lessons",
+   "emoji": "🎙️",
+   "tag": "from lesson transcripts, aug–dec",
+   "order": 0.5,
+   "sources": [
+    "wispr"
+   ]
+  },
+  {
+   "id": "mistakes",
+   "title": "my mistakes",
+   "emoji": "🩹",
+   "tag": "how I said it → how it should be",
+   "order": 0.2,
+   "sources": [
+    "wispr"
+   ]
   }
  ],
  "texts": [
@@ -218,6 +238,11 @@
    "topic": "small-talk",
    "title": "openers that work",
    "body": "is it your first time here? — i don’t think we’ve met. i’m mon. — hi, are you from around here? — no, we’re not, we’re just here on holiday. — is it ok if i sit here? — no problem! grab a seat. — so, how do you know mia? — we used to work together. — sorry to bother you, but would you mind helping me? — sure! what do you need? — i love your jacket! where did you get it? — how did you get into juggling? — hi! sorry, but i have to go now. it was nice to meet you, though."
+  },
+  {
+   "topic": "live-lessons",
+   "title": "negotiation in one breath (phrases from the lessons)",
+   "body": "i hear where you’re coming from, but could i lay out the case fully first? we might not have fully figured out the timeline, but the rest of the roadmap looks solid. seeing as we haven’t reached a compromise on that clause, let’s park it for now and come back with fresh eyes. if we were to commit to the highest annual target, what would it take for you to improve the rebate? that’s not to say we’ll accept every ask on the table — there has to be some give and take. not only did we do our homework on the market, but we also anticipated your concerns. should you have any questions after the call, feel free to reach out."
   }
  ],
  "words": [
@@ -3205,6 +3230,888 @@
    ],
    "by": "claude",
    "ru": "прижиться / сойти на нет"
+  },
+  {
+   "id": "fire-off",
+   "topic": "live-lessons",
+   "term": "fire off (a message)",
+   "def": "to write and send a message very quickly, in a hurry (slangy phrasal verb)",
+   "ru": "выстрелить сообщением, быстро отправить",
+   "ex": [
+    "you fire off three voice notes and spur her on to negotiate for more money."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "ditch",
+   "topic": "live-lessons",
+   "term": "ditch",
+   "def": "to say no to, give up or abandon something or someone",
+   "ru": "забить, отказаться, бросить",
+   "ex": [
+    "i used to ditch all invitations to any party.",
+    "ditch the man cave and bring back the study."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "man-cave",
+   "topic": "live-lessons",
+   "term": "man cave",
+   "def": "a guy’s own space to withdraw to when he has a rough week (beer, TV, nobody around) — a meme in english",
+   "ru": "мужская берлога",
+   "ex": [
+    "when a guy feels bad or has a rough week, he needs a man cave."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "covert-narcissist",
+   "topic": "live-lessons",
+   "term": "covert narcissist",
+   "def": "a narcissist who looks shy or anxious on the outside but is still all about themselves",
+   "ru": "скрытый нарцисс",
+   "ex": [
+    "a friend who never reaches out first might be anxious — or a covert narcissist."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "go-silent",
+   "topic": "live-lessons",
+   "term": "go + adjective (go silent, go quiet)",
+   "def": "to start acting a certain way; the room went quiet = everyone shut up",
+   "ru": "замолчать, затихнуть; ‘go’ = начать вести себя как-то",
+   "ex": [
+    "a colleague who withdraws and goes silent in a crisis.",
+    "he said the wrong word and the whole room went quiet."
+   ],
+   "by": "claude",
+   "note": "also: go weird, go cold, go viral"
+  },
+  {
+   "id": "sick-of-it",
+   "topic": "live-lessons",
+   "term": "i’m sick of it / allergic to it",
+   "def": "i can’t stand it anymore — a natural way to say вызывает аллергию without sounding dramatic",
+   "ru": "меня тошнит от этого, аллергия на это",
+   "ex": [
+    "i’m sick of this type of behavior.",
+    "i’m allergic to anything pretentious."
+   ],
+   "by": "claude",
+   "note": "‘it hurts me’ sounds too dramatic for this"
+  },
+  {
+   "id": "bullshit-into",
+   "topic": "live-lessons",
+   "term": "bullshit sb into doing smth",
+   "def": "to use sneaky, dishonest pressure to make someone do what you want; formal version: deceive",
+   "ru": "качнуть, развести на что-то",
+   "ex": [
+    "the agent tried to bullshit me into paying before anything was fixed.",
+    "in a formal email: they tried to deceive us."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "scumbag-jerk",
+   "topic": "live-lessons",
+   "term": "scumbag / jerk / asshole",
+   "def": "words for a nasty person; dickhead = more ‘stupid’ than nasty",
+   "ru": "паршивец / козёл / мудак",
+   "ex": [
+    "i’m not sure she’s an asshole, it’s just the process that’s a scam."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "split-payment",
+   "topic": "live-lessons",
+   "term": "split (a payment) into",
+   "def": "to divide an amount into several payments",
+   "ru": "разбить (платёж) на части",
+   "ex": [
+    "i asked to split the rent into four cheques instead of two."
+   ],
+   "by": "claude",
+   "note": "not ‘divide the amount to’"
+  },
+  {
+   "id": "red-tape",
+   "topic": "live-lessons",
+   "term": "red tape",
+   "def": "bureaucracy: forms, registrations, permissions that slow everything down",
+   "ru": "бюрократия, волокита",
+   "ex": [
+    "after the contract there’s a little red tape before you can move in."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "fines-speeding",
+   "topic": "live-lessons",
+   "term": "fines / speeding",
+   "def": "a fine = money you pay as a punishment; speeding = driving over the limit",
+   "ru": "штрафы / превышение скорости",
+   "ex": [
+    "we got five or six fines for speeding on the trip.",
+    "if you go 20 km over the limit it costs 500 rubles."
+   ],
+   "by": "claude",
+   "note": "stay WITHIN the speed limit; exceed the limit"
+  },
+  {
+   "id": "high-beam",
+   "topic": "live-lessons",
+   "term": "high beam",
+   "def": "the bright headlights you flash to tell someone to move over",
+   "ru": "дальний свет",
+   "ex": [
+    "if you don’t move over, they flash their high beams at you."
+   ],
+   "by": "claude",
+   "note": "not ‘far light’"
+  },
+  {
+   "id": "overtake-honk",
+   "topic": "live-lessons",
+   "term": "overtake / honk",
+   "def": "overtake = pass another car; honk = use the horn",
+   "ru": "обгонять / сигналить",
+   "ex": [
+    "in dubai you honk at cyclists before you overtake them; in germany nobody honks."
+   ],
+   "by": "claude",
+   "note": "not ‘speed over’; ‘i’ve never honked at anyone’"
+  },
+  {
+   "id": "account-client",
+   "topic": "live-lessons",
+   "term": "account (= a client)",
+   "def": "in agency talk an account is a client company, not an accountant or a bank account",
+   "ru": "клиент (аккаунт) в агентстве",
+   "ex": [
+    "say no, and you risk the account.",
+    "she’s the account manager for e-commerce clients."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "contradict",
+   "topic": "live-lessons",
+   "term": "contradict",
+   "def": "to say or do the opposite of something; your actions contradict your words",
+   "ru": "противоречить",
+   "ex": [
+    "the campaign quietly contradicts everything the brand has publicly claimed to believe."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "seemingly",
+   "topic": "live-lessons",
+   "term": "seemingly",
+   "def": "it looks like it is, but maybe it isn’t (from ‘seem’)",
+   "ru": "казалось бы, на первый взгляд",
+   "ex": [
+    "what’s a seemingly harmless habit that turns into a slippery slope?"
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "corrective-feedback",
+   "topic": "live-lessons",
+   "term": "corrective feedback",
+   "def": "feedback that tells someone what to fix",
+   "ru": "корректирующая обратная связь",
+   "ex": [
+    "sometimes i give corrective feedback, sometimes i let people get their own experience."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "free-spirited",
+   "topic": "live-lessons",
+   "term": "free-spirited / independent-minded",
+   "def": "free-spirited = you don’t like being told what to do; independent-minded = you think for yourself",
+   "ru": "свободолюбивый / независимый в суждениях",
+   "ex": [
+    "i’m free-spirited — i’m allergic to pretentious company cultures."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "vulnerable",
+   "topic": "live-lessons",
+   "term": "vulnerable",
+   "def": "open to being hurt — and allowing it; showing weakness to people you trust",
+   "ru": "уязвимый, открытый",
+   "ex": [
+    "don’t be afraid to be vulnerable with those closest to you.",
+    "an effective team lets people be vulnerable."
+   ],
+   "by": "claude",
+   "note": "vulnerability (noun)"
+  },
+  {
+   "id": "flatter",
+   "topic": "live-lessons",
+   "term": "flatter",
+   "def": "to say nice things you don’t mean, to please someone",
+   "ru": "льстить",
+   "ex": [
+    "good friends don’t just flatter you — they reassure you."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "judgmental",
+   "topic": "live-lessons",
+   "term": "judgmental / non-judgmental",
+   "def": "quick to criticise people / accepting, not judging",
+   "ru": "осуждающий / без осуждения",
+   "ex": [
+    "a good friend isn’t judgmental: they don’t come down harshly on your weaknesses."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "mesmerizing",
+   "topic": "live-lessons",
+   "term": "mesmerizing",
+   "def": "so fascinating that it puts you in a kind of trance",
+   "ru": "завораживающий, гипнотический",
+   "ex": [
+    "his voice is mesmerizing — like ASMR, but with content."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "not-even-once",
+   "topic": "live-lessons",
+   "term": "not even once",
+   "def": "never, not a single time",
+   "ru": "ни разу",
+   "ex": [
+    "i’ve never honked at anyone — not even once."
+   ],
+   "by": "claude",
+   "note": "not ‘no one time’"
+  },
+  {
+   "id": "it-has-been",
+   "topic": "live-lessons",
+   "term": "it has been a hard week",
+   "def": "present perfect for a period that isn’t over yet",
+   "ru": "неделя выдалась тяжёлой (и ещё идёт)",
+   "ex": [
+    "it has been a really tough week.",
+    "the second half of the week has been better."
+   ],
+   "by": "claude",
+   "note": "not ‘it is a hard week’ when it’s still going"
+  },
+  {
+   "id": "properly",
+   "topic": "live-lessons",
+   "term": "properly",
+   "def": "the way it should be done; нормально in the sense of ‘as it’s supposed to be’",
+   "ru": "нормально, как положено",
+   "ex": [
+    "nobody here can do their job properly.",
+    "speak properly, don’t swallow your words."
+   ],
+   "by": "claude",
+   "note": "anya: ‘i never hear you use it, but it’s universal’"
+  },
+  {
+   "id": "remain",
+   "topic": "live-lessons",
+   "term": "remain",
+   "def": "to stay the same, stay in the same position",
+   "ru": "оставаться (неизменным)",
+   "ex": [
+    "does he remain my friend?",
+    "sales remained flat for three years."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "get-adj",
+   "topic": "live-lessons",
+   "term": "get + adjective (it’s getting late)",
+   "def": "get = become; for any change of state",
+   "ru": "становиться",
+   "ex": [
+    "i wasn’t getting any better for two weeks.",
+    "it’s getting dark, let’s go."
+   ],
+   "by": "claude",
+   "note": "past continuous for a process: wasn’t getting"
+  },
+  {
+   "id": "might-not-have-but",
+   "topic": "live-lessons",
+   "term": "might not have… but…",
+   "def": "admit a small thing while emphasising the bigger picture — polite and calm",
+   "ru": "возможно, мы и не…, но…",
+   "ex": [
+    "we might not have fully figured out the timeline, but the rest of the roadmap looks solid."
+   ],
+   "by": "claude",
+   "note": "‘might’ is the basic tool of sounding polite"
+  },
+  {
+   "id": "if-we-were-to",
+   "topic": "live-lessons",
+   "term": "if we were to…",
+   "def": "float a hypothetical offer",
+   "ru": "если бы мы, скажем,…",
+   "ex": [
+    "if we were to extend the contract to 24 months, would there be any room on price?"
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "seeing-as",
+   "topic": "live-lessons",
+   "term": "seeing as…",
+   "def": "introduce a known fact as the basis for what you say next",
+   "ru": "учитывая, что; раз уж",
+   "ex": [
+    "seeing as we haven’t fully anticipated the scaling concerns, we should address that before the call."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "should-you",
+   "topic": "live-lessons",
+   "term": "should you have any questions…",
+   "def": "= if you have any questions; next level of politeness, mostly in emails",
+   "ru": "если у вас возникнут вопросы",
+   "ex": [
+    "should you have any doubts, don’t hesitate to ask."
+   ],
+   "by": "claude",
+   "note": "written, rarely spoken"
+  },
+  {
+   "id": "not-only-but-also",
+   "topic": "live-lessons",
+   "term": "not only did we…, but we also…",
+   "def": "inversion for emphasis",
+   "ru": "мы не только…, но и…",
+   "ex": [
+    "not only did you use the third conditional, but you also used passive voice inside it."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "park-it",
+   "topic": "live-lessons",
+   "term": "let’s park that (for now)",
+   "def": "leave a topic aside and come back to it later with fresh eyes",
+   "ru": "отложим это, вернёмся позже",
+   "ex": [
+    "let’s park that clause for now and get through the rest of the contract."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "what-would-it-take",
+   "topic": "live-lessons",
+   "term": "what would it take for…?",
+   "def": "ask what conditions would make the other side agree",
+   "ru": "что нужно, чтобы…?",
+   "ex": [
+    "what would it take for you to sign this quarter?"
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "could-i-first",
+   "topic": "live-lessons",
+   "term": "could i… first? / would you mind if i…?",
+   "def": "soft ways to ask for the floor instead of ‘let me’",
+   "ru": "можно я сначала…? / вы не против, если…",
+   "ex": [
+    "i hear where you’re coming from, but could i lay out the case fully first?"
+   ],
+   "by": "claude",
+   "note": "‘let me finish’ sounds rude in a negotiation"
+  },
+  {
+   "id": "i-hear-where",
+   "topic": "live-lessons",
+   "term": "i hear where you’re coming from",
+   "def": "i understand your position (before you disagree)",
+   "ru": "я понимаю вашу позицию",
+   "ex": [
+    "i hear where you’re coming from, but i’d rather not let one number undermine everything this partnership stands for."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "heated",
+   "topic": "live-lessons",
+   "term": "heated (argument)",
+   "def": "angry and emotional",
+   "ru": "жаркий, на повышенных тонах",
+   "ex": [
+    "it wasn’t yelling, but it got pretty heated."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "staying-at",
+   "topic": "live-lessons",
+   "term": "i’m staying at my friend’s",
+   "def": "at + possessive = at someone’s place",
+   "ru": "я живу у друга",
+   "ex": [
+    "i just arrived and i’m staying at my friend’s."
+   ],
+   "by": "claude",
+   "note": "not ‘with my friend’ (that’s together, not at his place)"
+  },
+  {
+   "id": "take-advantage",
+   "topic": "live-lessons",
+   "term": "take advantage of",
+   "def": "to use a situation or a person unfairly for your own benefit",
+   "ru": "пользоваться (ситуацией, человеком)",
+   "ex": [
+    "they take advantage of people who are in distress and need a flat fast."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "in-sbs-shoes",
+   "topic": "live-lessons",
+   "term": "put yourself in sb’s shoes",
+   "def": "imagine the situation from the other person’s side",
+   "ru": "поставить себя на место кого-то",
+   "ex": [
+    "i tried to put myself in her shoes to anticipate her next steps."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "build-rationale",
+   "topic": "live-lessons",
+   "term": "build a solid rationale",
+   "def": "prepare strong, structured reasons for a decision",
+   "ru": "подготовить обоснование",
+   "ex": [
+    "i built a solid rationale for the highest target and convinced the team and the founder."
+   ],
+   "by": "claude",
+   "note": "rationale already means argumentation — no ‘solid explanation’ needed"
+  },
+  {
+   "id": "despite-ving",
+   "topic": "live-lessons",
+   "term": "despite + noun / despite me not doing…",
+   "def": "несмотря на — never ‘despite i am…’",
+   "ru": "несмотря на",
+   "ex": [
+    "despite my laziness, we did a great job.",
+    "despite me never doing my homework, i improved a lot."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "memory-lane",
+   "topic": "live-lessons",
+   "term": "go down memory lane",
+   "def": "to remember the past with pleasure",
+   "ru": "предаться воспоминаниям",
+   "ex": [
+    "during the power cut i opened the map and went down memory lane."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "days-off",
+   "topic": "live-lessons",
+   "term": "days off / a day off",
+   "def": "not ‘day offs’",
+   "ru": "выходные (взятые)",
+   "ex": [
+    "i’m taking two days off, thursday and friday."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-depends-on",
+   "topic": "mistakes",
+   "term": "❌ it depends from / of the situation",
+   "def": "✅ it depends ON the situation. depend, rely, count, insist → always ON",
+   "ru": "зависит ОТ → depends ON",
+   "ex": [
+    "it depends on the type of crisis.",
+    "i can’t rely on people who act like this."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-impact",
+   "topic": "mistakes",
+   "term": "❌ it impacts on reality",
+   "def": "✅ it impacts reality / it has an impact on reality. the verb takes no preposition",
+   "ru": "влиять НА → impact (без on) или have an impact on",
+   "ex": [
+    "your focus impacts reality.",
+    "it had a huge impact on my confidence."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-passion-for",
+   "topic": "mistakes",
+   "term": "❌ my passion about driving",
+   "def": "✅ my passion FOR driving",
+   "ru": "страсть К → passion FOR",
+   "ex": [
+    "my passion for driving is a little unhealthy."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-arrive",
+   "topic": "mistakes",
+   "term": "❌ he arrived to the city",
+   "def": "✅ arrive IN a city / country; arrive AT a station, hotel, office",
+   "ru": "приехать В → arrive IN (большое) / AT (маленькое)",
+   "ex": [
+    "he arrived in dubai at night and arrived at the hotel by midnight."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-reach-out-to",
+   "topic": "mistakes",
+   "term": "❌ he reached me out",
+   "def": "✅ he reached out TO me",
+   "ru": "связаться с кем-то → reach out TO sb",
+   "ex": [
+    "an old friend reached out to me after five years."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-yell-at",
+   "topic": "mistakes",
+   "term": "❌ she was yelling on me",
+   "def": "✅ yelling AT me; also: angry AT / WITH me",
+   "ru": "кричать НА → yell AT",
+   "ex": [
+    "he yelled at me in front of the whole team."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-interfere-in",
+   "topic": "mistakes",
+   "term": "❌ interfere into their relationship",
+   "def": "✅ interfere IN their relationship",
+   "ru": "вмешиваться В → interfere IN",
+   "ex": [
+    "i don’t interfere in the relationship of two adults."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-cost-led",
+   "topic": "mistakes",
+   "term": "❌ it costed; he leaded; I win; I build; I show them",
+   "def": "✅ it cost; he led; I won; I built; I showed them — irregular past forms",
+   "ru": "неправильные глаголы в прошедшем",
+   "ex": [
+    "it cost a fortune.",
+    "he led all the meetings last year.",
+    "i showed them the risks were lower than they thought."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-was-were",
+   "topic": "mistakes",
+   "term": "❌ they was interrupting; we was yelling",
+   "def": "✅ they WERE; we WERE",
+   "ru": "были → were (they / we / you)",
+   "ex": [
+    "they were interrupting each other all the time."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-present-perfect",
+   "topic": "mistakes",
+   "term": "❌ I don’t hear anything about her for five years",
+   "def": "✅ I HAVEN’T HEARD from her for five years — a period up to now = present perfect",
+   "ru": "не слышал о ней пять лет → haven’t heard … for",
+   "ex": [
+    "i haven’t heard from him since 2021.",
+    "it has been a tough week."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-past-continuous",
+   "topic": "mistakes",
+   "term": "❌ whole day we fought; I haven’t been feeling better",
+   "def": "✅ we were fighting all day; I wasn’t getting any better — a process in the past = past continuous",
+   "ru": "весь день ругались → were fighting all day",
+   "ex": [
+    "we were fighting about the clause all day and finally agreed.",
+    "for two weeks the numbers weren’t getting any better."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-be-missing",
+   "topic": "mistakes",
+   "term": "❌ I jealous; I open to that; I confident",
+   "def": "✅ I’M jealous; I’M open to that; I’M confident — the verb ‘be’ never drops",
+   "ru": "я ревную / открыт / уверен → I’m …",
+   "ex": [
+    "i’m a little jealous, honestly.",
+    "i’m open to discussing it."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-ving-after-prep",
+   "topic": "mistakes",
+   "term": "❌ leaning towards to reject; instead of to be; before to send; style of do",
+   "def": "✅ leaning towards rejectING; instead of beING; before sendING; style of doING — after a preposition only -ing",
+   "ru": "после предлога только -ing",
+   "ex": [
+    "i’m leaning towards rejecting the offer.",
+    "i discussed it with a friend before sending anything."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-articles",
+   "topic": "mistakes",
+   "term": "❌ whole team; the reason of; take highest one; on a call (конкретный)",
+   "def": "✅ THE whole team; the reason FOR; take THE highest one; on THE call",
+   "ru": "артикли: the перед whole, superlatives и конкретными вещами",
+   "ex": [
+    "i convinced the whole team.",
+    "the reason for the delay was the paperwork."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-everybody",
+   "topic": "mistakes",
+   "term": "❌ I withdraw from anybody",
+   "def": "✅ I withdraw from EVERYBODY. anybody = in questions and negatives",
+   "ru": "от всех → everybody; anybody — в вопросах и отрицаниях",
+   "ex": [
+    "when work gets bad i withdraw from everybody.",
+    "i don’t want to see anybody."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-fewer-many",
+   "topic": "mistakes",
+   "term": "❌ less risks; too much things",
+   "def": "✅ FEWER risks; too MANY things — countable nouns take fewer / many",
+   "ru": "меньше рисков → fewer; много вещей → many",
+   "ex": [
+    "we would have taken fewer risks and made less money."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-in-most-cases",
+   "topic": "mistakes",
+   "term": "❌ in the most cases",
+   "def": "✅ in most cases",
+   "ru": "в большинстве случаев → in most cases (без the)",
+   "ex": [
+    "in most cases i don’t interfere."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-win-win-outcome",
+   "topic": "mistakes",
+   "term": "❌ a win-win setup",
+   "def": "✅ a win-win OUTCOME / result. setup = how something is arranged (hybrid setup, home office setup)",
+   "ru": "сетап ≠ результат",
+   "ex": [
+    "i’m sure we can reach a win-win outcome.",
+    "let’s agree on a setup where your team reviews creatives before they go live."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-more-detail",
+   "topic": "mistakes",
+   "term": "❌ let me lay out the case more detailed",
+   "def": "✅ in more detail / in detail",
+   "ru": "подробнее → in more detail",
+   "ex": [
+    "could i lay out our case in more detail first?"
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-confident-sure",
+   "topic": "mistakes",
+   "term": "❌ I was confident that the AC was clean",
+   "def": "✅ I was SURE it was clean. sure = certain a fact is true; confident = belief in yourself or a positive outcome",
+   "ru": "уверен (факт) → sure; уверен (в себе / исходе) → confident",
+   "ex": [
+    "i’m sure the keys are in my bag.",
+    "i’m confident i’ll pass the exam."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-tell-say",
+   "topic": "mistakes",
+   "term": "❌ they told on the call; I answered her message",
+   "def": "✅ they SAID on the call (tell needs a person: told me); I REPLIED to her message (answer = a question)",
+   "ru": "сказали → said; ответил на сообщение → replied",
+   "ex": [
+    "he told me he would come. he said he would come.",
+    "i finally replied and stopped dwelling on it."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-would",
+   "topic": "mistakes",
+   "term": "❌ if I saw that, I will make my choice",
+   "def": "✅ I WOULD make my choice — hypothetical, imagined situation = second conditional",
+   "ru": "гипотетически → would",
+   "ex": [
+    "if a friend’s partner seemed controlling, i would talk to my friend first."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-get",
+   "topic": "mistakes",
+   "term": "❌ it became late; I haven’t been feeling better",
+   "def": "✅ it’s GETTING late; I wasn’t GETTING any better — get = become for changing states",
+   "ru": "становится → get",
+   "ex": [
+    "it’s getting dark.",
+    "i’m getting used to the new routine."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-calques",
+   "topic": "mistakes",
+   "term": "❌ it’s not accident choose; I have allergic; no place for give and take; makes sense, not makes sense",
+   "def": "✅ not an accidental choice; I’m allergic to; no ROOM for give and take; it doesn’t make sense",
+   "ru": "кальки с русского",
+   "ex": [
+    "there was no room for give and take.",
+    "that doesn’t make sense to me."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-false-friends",
+   "topic": "mistakes",
+   "term": "❌ replicas; consequent; suggestion; actionable; conception; rational",
+   "def": "✅ phrases / remarks; consistent; assumption; actions; idea; rationale",
+   "ru": "ложные друзья: реплики, последовательный, предположение, действенный, концепция",
+   "ex": [
+    "i had an assumption that the ac was the reason.",
+    "the brief wasn’t consistent with what they said on the call."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-vital",
+   "topic": "mistakes",
+   "term": "❌ atmosphere is vital; the picture is not really vital",
+   "def": "✅ atmosphere is IMPORTANT / crucial; not that significant. vital = life-or-death",
+   "ru": "vital только о жизненно важном",
+   "ex": [
+    "atmosphere is crucial for me.",
+    "it’s not that significant."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-whether",
+   "topic": "mistakes",
+   "term": "❌ whether it became better (как «ли»)",
+   "def": "✅ whether only in indirect questions: I figured out whether the market was on my side; otherwise just say it: it has become better",
+   "ru": "whether ≠ «ли» как слово-паразит",
+   "ex": [
+    "i checked whether there was any room for negotiation."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-provide",
+   "topic": "mistakes",
+   "term": "❌ provide to him options",
+   "def": "✅ provide him WITH options / provide options TO him",
+   "ru": "предоставить кому-то → provide sb with",
+   "ex": [
+    "we had to provide the founder with two options."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-despite",
+   "topic": "mistakes",
+   "term": "❌ despite I am lazy",
+   "def": "✅ despite my laziness / despite me not doing my homework / despite being lazy",
+   "ru": "несмотря на то, что → despite + noun / Ving",
+   "ex": [
+    "despite me never doing my homework, we did a great job."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-staying-at",
+   "topic": "mistakes",
+   "term": "❌ I’m staying with my friend (= у друга)",
+   "def": "✅ I’m staying AT my friend’s",
+   "ru": "живу у друга → at my friend’s",
+   "ex": [
+    "i’m staying at my friend’s until the flat is ready."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-not-even-once",
+   "topic": "mistakes",
+   "term": "❌ I never used it, no one time",
+   "def": "✅ I’ve never used it — not even once",
+   "ru": "ни разу → not even once",
+   "ex": [
+    "i’ve never honked at anyone, not even once."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-days-off",
+   "topic": "mistakes",
+   "term": "❌ two day offs; I’m doing business class",
+   "def": "✅ two DAYS off; I FLEW business class",
+   "ru": "выходные → days off; летел → flew",
+   "ex": [
+    "i’m taking two days off next week.",
+    "i flew business class again."
+   ],
+   "by": "claude"
   }
  ]
 }

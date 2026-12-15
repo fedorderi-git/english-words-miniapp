@@ -321,7 +321,7 @@ function makeQuiz(){
   const ws = scopeWords(); const pool = ws.length >= 4 ? ws : WORDS;
   const qs = pickOrder(ws).slice(0, 10).map(w => {
     const distract = shuffle(pool.filter(x => x.id !== w.id)).slice(0, 3);
-    const termToDef = Math.random() < 0.5;
+    const termToDef = w.topic === 'mistakes' ? true : Math.random() < 0.5;
     return { w, termToDef, opts: shuffle([w, ...distract]) };
   });
   S.quiz = { qs, i: 0, score: 0, answered: null, missed: [] };
@@ -389,7 +389,7 @@ function findGap(w){
 }
 function makeGaps(){
   const ws = scopeWords(); const pool = ws.length >= 4 ? ws : WORDS;
-  const items = pickOrder(ws).map(w => ({ w, gap: findGap(w) })).filter(x => x.gap).slice(0, 10)
+  const items = pickOrder(ws.filter(w => w.topic !== 'mistakes')).map(w => ({ w, gap: findGap(w) })).filter(x => x.gap).slice(0, 10)
     .map(x => ({ ...x, opts: shuffle([x.w, ...shuffle(pool.filter(o => o.id !== x.w.id)).slice(0, 3)]) }));
   S.gaps = { items, i: 0, score: 0, answered: null, missed: [] };
 }
