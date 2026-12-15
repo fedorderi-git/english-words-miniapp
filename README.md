@@ -17,3 +17,13 @@ Personal English vocabulary trainer — a Telegram Mini App built from lesson ma
 1. Edit `data/words.json` (add words under the right topic; new topic → add to `topics` with the next `order`).
 2. `python3 build.py`
 3. commit + push. Pages redeploys automatically.
+
+## Sources and automation
+
+- **Lessons** — tutor's Notion pages, the Miro board and lesson transcripts (Wispr Flow) are pulled
+  twice a week by a scheduled Claude task, which adds new words/mistake cards here, rebuilds and pushes.
+- **Inbox** — anything sent to the personal Telegram bot is logged by a Zapier workflow into a private
+  Google Sheet (status `new`); the same scheduled task turns those messages into cards in the `inbox`
+  topic, marks the rows `done` and replies in Telegram with what was added. Voice notes are not
+  transcribed yet — send text.
+- `data/learner.json` — processed lesson ids, recurring error patterns, words to review, processed inbox ids.
