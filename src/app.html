@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>words · fedor</title>
+<meta name="color-scheme" content="light dark">
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+:root{
+  --bg: var(--tg-theme-bg-color, #f4f4f6);
+  --bg2: var(--tg-theme-secondary-bg-color, #ffffff);
+  --fg: var(--tg-theme-text-color, #141414);
+  --hint: var(--tg-theme-hint-color, #8a8a90);
+  --link: var(--tg-theme-link-color, #2a7bd5);
+  --btn: var(--tg-theme-button-color, #2a7bd5);
+  --btnfg: var(--tg-theme-button-text-color, #ffffff);
+  --ok: #2fa36b; --bad: #d9534f; --warn: #e8a33d;
+  --radius: 18px;
+  --safe-b: env(safe-area-inset-bottom, 0px);
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg: var(--tg-theme-bg-color,#17181c); --bg2: var(--tg-theme-secondary-bg-color,#23252b); --fg: var(--tg-theme-text-color,#f1f1f3); --hint: var(--tg-theme-hint-color,#8d8f98); }
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--fg);font:16px/1.4 -apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,Roboto,"Segoe UI",system-ui,sans-serif;height:100%}
+body{display:flex;flex-direction:column;min-height:100dvh}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+input{font:inherit}
+.hdr{padding:14px 16px 8px}
+.brand{display:flex;align-items:baseline;justify-content:space-between}
+.brand h1{font-size:17px;margin:0;font-weight:700;letter-spacing:-.01em}
+.brand .meta{font-size:12px;color:var(--hint)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:10px 16px 6px;scrollbar-width:none;-ms-overflow-style:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;padding:7px 12px;border-radius:999px;background:var(--bg2);font-size:13.5px;white-space:nowrap;border:1px solid transparent;color:var(--fg)}
+.chip.on{background:var(--btn);color:var(--btnfg)}
+.chip .n{opacity:.6;font-size:12px;margin-left:4px}
+.stats{display:flex;gap:8px;padding:4px 16px 8px;font-size:12.5px;color:var(--hint)}
+.stats b{color:var(--fg);font-weight:600}
+main{flex:1;padding:8px 16px 16px;overflow:auto;-webkit-overflow-scrolling:touch}
+.nav{display:flex;justify-content:space-around;padding:6px 8px calc(8px + var(--safe-b));background:var(--bg2);border-top:1px solid rgba(128,128,128,.15);position:sticky;bottom:0}
+.nav button{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 0;font-size:11.5px;color:var(--hint);border-radius:12px}
+.nav button.on{color:var(--btn)}
+.nav .ic{font-size:19px;line-height:1}
+.empty{color:var(--hint);text-align:center;padding:48px 16px;font-size:15px}
+/* cards */
+.scene{perspective:1200px;margin:6px 0 14px}
+.card{position:relative;width:100%;min-height:300px;transform-style:preserve-3d;transition:transform .45s cubic-bezier(.2,.8,.2,1);cursor:pointer}
+.card.flip{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;background:var(--bg2);border-radius:var(--radius);padding:24px 22px;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column;box-shadow:0 8px 30px rgba(0,0,0,.08);overflow:auto}
+.face.back{transform:rotateY(180deg)}
+.face .tag{font-size:12px;color:var(--hint);display:flex;justify-content:space-between}
+.face .term{font-size:28px;font-weight:700;letter-spacing:-.02em;line-height:1.15;margin:auto 0;text-align:center;padding:12px 0}
+.face .def{font-size:19px;font-weight:600;line-height:1.3;margin:14px 0 10px}
+.face .ru{font-size:14px;color:var(--hint);margin-bottom:8px}
+.face .ex{font-size:15px;color:var(--fg);opacity:.85;margin:4px 0;padding-left:12px;border-left:3px solid rgba(128,128,128,.25)}
+.face .note{font-size:13px;color:var(--hint);margin-top:10px}
+.face .hintflip{margin-top:auto;font-size:12px;color:var(--hint);text-align:center;padding-top:10px}
+.row{display:flex;gap:10px}
+.btn{flex:1;padding:14px;border-radius:14px;font-weight:600;font-size:16px;text-align:center;background:var(--bg2);color:var(--fg)}
+.btn.primary{background:var(--btn);color:var(--btnfg)}
+.btn.bad{background:rgba(217,83,79,.12);color:var(--bad)}
+.btn.ok{background:rgba(47,163,107,.14);color:var(--ok)}
+.btn:disabled{opacity:.45}
+.prog{height:4px;background:rgba(128,128,128,.18);border-radius:4px;overflow:hidden;margin:0 0 10px}
+.prog i{display:block;height:100%;background:var(--btn);width:0;transition:width .3s}
+.sub{font-size:13px;color:var(--hint);margin-bottom:8px;display:flex;justify-content:space-between}
+/* quiz */
+.q{background:var(--bg2);border-radius:var(--radius);padding:20px;margin-bottom:12px}
+.q .kind{font-size:12px;color:var(--hint);margin-bottom:6px}
+.q .prompt{font-size:20px;font-weight:650;line-height:1.3}
+.q .prompt.small{font-size:17px;font-weight:600}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{text-align:left;padding:13px 14px;border-radius:14px;background:var(--bg2);font-size:15.5px;line-height:1.3;border:1.5px solid transparent}
+.opt.right{border-color:var(--ok);background:rgba(47,163,107,.12)}
+.opt.wrong{border-color:var(--bad);background:rgba(217,83,79,.12)}
+.opt:disabled{cursor:default}
+.gapline{font-size:19px;line-height:1.45;font-weight:500}
+.gapline .blank{display:inline-block;min-width:84px;border-bottom:2px solid var(--btn);text-align:center;color:var(--btn);font-weight:700;padding:0 4px}
+.result{background:var(--bg2);border-radius:var(--radius);padding:22px;text-align:center}
+.result .big{font-size:40px;font-weight:800;letter-spacing:-.03em}
+.result ul{text-align:left;padding-left:18px;color:var(--hint);font-size:14px}
+.result ul b{color:var(--fg)}
+/* read */
+.text{background:var(--bg2);border-radius:var(--radius);padding:20px;margin-bottom:12px;font-size:17px;line-height:1.55}
+.text h3{margin:0 0 10px;font-size:13px;color:var(--hint);font-weight:600;text-transform:lowercase}
+.text p{margin:0 0 10px;white-space:pre-wrap}
+.hl{background:rgba(42,123,213,.14);border-bottom:1.5px solid var(--btn);border-radius:3px;padding:0 2px;cursor:pointer}
+.hl.known{background:rgba(47,163,107,.14);border-color:var(--ok)}
+.sheet{position:fixed;left:0;right:0;bottom:0;background:var(--bg2);border-radius:20px 20px 0 0;padding:18px 20px calc(22px + var(--safe-b));box-shadow:0 -10px 40px rgba(0,0,0,.18);transform:translateY(105%);transition:transform .25s;z-index:20;max-height:70dvh;overflow:auto}
+.sheet.open{transform:none}
+.sheet .term{font-size:22px;font-weight:700;margin-bottom:6px}
+.sheet .def{font-size:16px;margin-bottom:8px}
+.sheet .ex{font-size:14px;color:var(--hint);margin:3px 0}
+.backdrop{position:fixed;inset:0;background:rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:opacity .25s;z-index:19}
+.backdrop.open{opacity:1;pointer-events:auto}
+/* list */
+.search{width:100%;padding:11px 14px;border-radius:12px;border:0;background:var(--bg2);color:var(--fg);margin-bottom:10px;outline:none}
+.item{background:var(--bg2);border-radius:14px;padding:12px 14px;margin-bottom:8px}
+.item .t{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.item .t b{font-weight:650;font-size:15.5px}
+.item .d{font-size:14px;color:var(--hint);margin-top:3px}
+.item .more{display:none;margin-top:8px;font-size:14px}
+.item.open .more{display:block}
+.item .ex{opacity:.8;padding-left:10px;border-left:2px solid rgba(128,128,128,.25);margin:4px 0}
+.dots{display:inline-flex;gap:3px;flex:0 0 auto}
+.dots i{width:7px;height:7px;border-radius:50%;background:rgba(128,128,128,.25)}
+.dots i.on{background:var(--ok)}
+.pill{font-size:11px;color:var(--hint);border:1px solid rgba(128,128,128,.3);border-radius:999px;padding:1px 7px;margin-left:6px;vertical-align:middle}
+.footer{font-size:11.5px;color:var(--hint);text-align:center;padding:14px 0 4px}
+</style>
+</head>
+<body>
+<div class="hdr">
+  <div class="brand"><h1 id="title">words · fedor</h1><div class="meta" id="meta"></div></div>
+</div>
+<div class="chips" id="chips"></div>
+<div class="stats" id="stats"></div>
+<main id="main"></main>
+<nav class="nav" id="nav"></nav>
+<div class="backdrop" id="backdrop"></div>
+<div class="sheet" id="sheet"></div>
+
+<script>
+const DATA = __DATA__;
+const tg = window.Telegram && window.Telegram.WebApp && window.Telegram.WebApp.initData !== undefined ? window.Telegram.WebApp : null;
+try { if (tg) { tg.ready(); tg.expand(); if (tg.setHeaderColor) tg.setHeaderColor('secondary_bg_color'); } } catch(e){}
+const haptic = (t) => { try { tg && tg.HapticFeedback && (t === 'ok' || t === 'bad' ? tg.HapticFeedback.notificationOccurred(t === 'ok' ? 'success' : 'error') : tg.HapticFeedback.impactOccurred('light')); } catch(e){} };
+
+/* ---------- data ---------- */
+const TOPICS = [...DATA.topics].sort((a,b) => b.order - a.order);
+const LATEST = TOPICS[0];
+const WORDS = DATA.words;
+const byId = Object.fromEntries(WORDS.map(w => [w.id, w]));
+const TEXTS = DATA.texts || [];
+const topicTitle = id => (TOPICS.find(t => t.id === id) || {}).title || id;
+
+/* ---------- progress (SRS, Leitner boxes) ---------- */
+const DAY = 86400000, today = () => Math.floor(Date.now() / DAY);
+const INTERVALS = [0, 1, 3, 7, 21, 60];           // days until next review per box
+let P = {};                                        // id -> [box, dueDay, seen, wrong]
+const getP = id => P[id] || [0, 0, 0, 0];
+const isDue = id => { const p = P[id]; return !!p && p[2] > 0 && p[1] <= today(); };
+const isNew = id => !P[id] || P[id][2] === 0;
+const isLearned = id => getP(id)[0] >= 3;
+function mark(id, good) {
+  const p = getP(id).slice();
+  p[2]++;
+  if (good) { p[0] = Math.min(p[0] + 1, 5); } else { p[0] = 0; p[3]++; }
+  p[1] = today() + INTERVALS[p[0]];
+  P[id] = p; saveSoon(); haptic(good ? 'ok' : 'bad');
+}
+const useCloud = !!(tg && tg.CloudStorage && tg.isVersionAtLeast && tg.isVersionAtLeast('6.9'));
+const LS = 'words_progress_v1';
+function localLoad(){ try { return JSON.parse(localStorage.getItem(LS) || '{}'); } catch(e){ return {}; } }
+function loadProgress(){
+  return new Promise(res => {
+    if (!useCloud) return res(localLoad());
+    const done = v => res(v);
+    try {
+      tg.CloudStorage.getKeys((e, keys) => {
+        if (e || !keys) return done(localLoad());
+        const pk = keys.filter(k => /^p\d+$/.test(k)).sort((a,b) => +a.slice(1) - +b.slice(1));
+        if (!pk.length) return done(localLoad());
+        tg.CloudStorage.getItems(pk, (e2, items) => {
+          if (e2 || !items) return done(localLoad());
+          try { done(JSON.parse(pk.map(k => items[k] || '').join(''))); } catch(err){ done(localLoad()); }
+        });
+      });
+    } catch(err){ done(localLoad()); }
+  });
+}
+let saveTimer = null;
+function saveSoon(){ clearTimeout(saveTimer); saveTimer = setTimeout(saveNow, 600); }
+function saveNow(){
+  const s = JSON.stringify(P);
+  try { localStorage.setItem(LS, s); } catch(e){}
+  if (!useCloud) return;
+  const chunks = []; for (let i = 0; i < s.length; i += 3800) chunks.push(s.slice(i, i + 3800));
+  try {
+    chunks.forEach((c, i) => tg.CloudStorage.setItem('p' + i, c, () => {}));
+    tg.CloudStorage.getKeys((e, keys) => { if (e || !keys) return; const stale = keys.filter(k => /^p\d+$/.test(k) && +k.slice(1) >= chunks.length); if (stale.length) tg.CloudStorage.removeItems(stale, () => {}); });
+  } catch(e){}
+}
+
+/* ---------- scope ---------- */
+const S = { topic: 'latest', mode: 'cards', session: null, quiz: null, gaps: null, q: '' };
+function scopeWords(){
+  if (S.topic === 'due') return WORDS.filter(w => isDue(w.id));
+  const id = S.topic === 'latest' ? LATEST.id : S.topic;
+  if (S.topic === 'all') return WORDS;
+  return WORDS.filter(w => w.topic === id || (w.also || []).includes(id));
+}
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pickOrder = ws => [...shuffle(ws.filter(w => isDue(w.id))), ...shuffle(ws.filter(w => isNew(w.id))), ...shuffle(ws.filter(w => !isDue(w.id) && !isNew(w.id)))];
+
+/* ---------- header ---------- */
+function renderChips(){
+  const dueN = WORDS.filter(w => isDue(w.id)).length;
+  const chips = [
+    { id: 'latest', label: `${LATEST.emoji} latest`, n: '' },
+    { id: 'due', label: '⏰ due', n: dueN },
+    { id: 'all', label: 'all', n: WORDS.length },
+    ...TOPICS.map(t => ({ id: t.id, label: `${t.emoji} ${t.title}`, n: WORDS.filter(w => w.topic === t.id || (w.also || []).includes(t.id)).length }))
+  ];
+  document.getElementById('chips').innerHTML = chips.map(c => `<button class="chip ${S.topic === c.id ? 'on' : ''}" data-id="${c.id}">${esc(c.label)}${c.n !== '' ? `<span class="n">${c.n}</span>` : ''}</button>`).join('');
+  document.querySelectorAll('.chip').forEach(b => b.onclick = () => { S.topic = b.dataset.id; S.session = S.quiz = S.gaps = null; haptic(); render(); const el = document.querySelector('.chip.on'); try { el && el.scrollIntoView && el.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' }); } catch(e){} });
+  const ws = scopeWords();
+  const learned = ws.filter(w => isLearned(w.id)).length, due = ws.filter(w => isDue(w.id)).length, fresh = ws.filter(w => isNew(w.id)).length;
+  const tname = S.topic === 'latest' ? `${LATEST.title}${LATEST.tag ? ' · ' + LATEST.tag : ''}` : S.topic === 'due' ? 'due for review' : S.topic === 'all' ? 'all topics' : (() => { const t = TOPICS.find(x => x.id === S.topic); return t.title + (t.tag ? ' · ' + t.tag : ''); })();
+  document.getElementById('stats').innerHTML = `<span><b>${tname}</b></span><span>·</span><span><b>${ws.length}</b> words</span><span><b>${fresh}</b> new</span><span><b>${due}</b> due</span><span><b>${learned}</b> learned</span>`;
+  document.getElementById('meta').textContent = `updated ${DATA.updated}`;
+}
+const MODES = [['cards','🃏','cards'],['quiz','✅','quiz'],['gaps','✍️','gaps'],['read','📖','read'],['list','📚','list']];
+function renderNav(){
+  document.getElementById('nav').innerHTML = MODES.map(m => `<button class="${S.mode === m[0] ? 'on' : ''}" data-m="${m[0]}"><span class="ic">${m[1]}</span>${m[2]}</button>`).join('');
+  document.querySelectorAll('.nav button').forEach(b => b.onclick = () => { S.mode = b.dataset.m; haptic(); render(); });
+}
+
+/* ---------- cards ---------- */
+function startSession(){
+  const ws = pickOrder(scopeWords()).slice(0, 20);
+  S.session = { queue: ws, i: 0, done: 0, total: ws.length, flipped: false, good: 0 };
+}
+function renderCards(main){
+  if (!S.session) startSession();
+  const s = S.session;
+  if (!s.queue.length) { main.innerHTML = `<div class="empty">${S.topic === 'due' ? 'nothing due right now 🎉<br><small>come back tomorrow, or pick a topic</small>' : 'no words here yet'}</div>`; return; }
+  if (s.i >= s.queue.length) {
+    main.innerHTML = `<div class="result"><div class="big">${s.good}/${s.total}</div><div style="color:var(--hint);margin:6px 0 16px">cards you knew on the first try</div><button class="btn primary" id="again">another round</button></div>`;
+    document.getElementById('again').onclick = () => { S.session = null; render(); };
+    return;
+  }
+  const w = s.queue[s.i], p = getP(w.id);
+  main.innerHTML = `
+    <div class="prog"><i style="width:${(s.done / s.total) * 100}%"></i></div>
+    <div class="sub"><span>${s.done + 1} / ${s.total}</span><span>${esc(topicTitle(w.topic))} · box ${p[0]}</span></div>
+    <div class="scene"><div class="card ${s.flipped ? 'flip' : ''}" id="card">
+      <div class="face front"><div class="tag"><span>${isNew(w.id) ? 'new' : isDue(w.id) ? 'review' : ''}</span><span>${w.by === 'claude' ? '' : 'tutor’s note'}</span></div><div class="term">${esc(w.term)}</div><div class="hintflip">tap to flip</div></div>
+      <div class="face back"><div class="tag"><span>${esc(w.term)}</span></div><div class="def">${esc(w.def)}</div>${w.ru ? `<div class="ru">${esc(w.ru)}</div>` : ''}${(w.ex || []).map(e => `<div class="ex">${esc(e)}</div>`).join('')}${w.note ? `<div class="note">→ ${esc(w.note)}</div>` : ''}</div>
+    </div></div>
+    <div class="row"><button class="btn bad" id="bAgain" ${s.flipped ? '' : 'disabled'}>again</button><button class="btn ok" id="bGood" ${s.flipped ? '' : 'disabled'}>got it</button></div>`;
+  document.getElementById('card').onclick = () => { s.flipped = !s.flipped; haptic(); renderCards(main); };
+  document.getElementById('bGood').onclick = () => { mark(w.id, true); if (!s._missed || !s._missed[w.id]) s.good++; s.i++; s.done++; s.flipped = false; renderCards(main); renderChips(); };
+  document.getElementById('bAgain').onclick = () => { mark(w.id, false); s._missed = s._missed || {}; s._missed[w.id] = 1; s.queue.splice(Math.min(s.i + 3, s.queue.length), 0, w); s.i++; s.done++; s.total++; s.flipped = false; renderCards(main); renderChips(); };
+}
+
+/* ---------- quiz ---------- */
+function makeQuiz(){
+  const ws = scopeWords(); const pool = ws.length >= 4 ? ws : WORDS;
+  const qs = pickOrder(ws).slice(0, 10).map(w => {
+    const distract = shuffle(pool.filter(x => x.id !== w.id)).slice(0, 3);
+    const termToDef = Math.random() < 0.5;
+    return { w, termToDef, opts: shuffle([w, ...distract]) };
+  });
+  S.quiz = { qs, i: 0, score: 0, answered: null, missed: [] };
+}
+function renderQuiz(main){
+  if (!S.quiz) makeQuiz();
+  const q = S.quiz;
+  if (!q.qs.length) { main.innerHTML = `<div class="empty">no words to quiz here</div>`; return; }
+  if (q.i >= q.qs.length) {
+    main.innerHTML = `<div class="result"><div class="big">${q.score}/${q.qs.length}</div><div style="color:var(--hint);margin:6px 0 12px">${q.score === q.qs.length ? 'flawless 🔥' : q.score >= q.qs.length * 0.7 ? 'solid' : 'these need another look'}</div>${q.missed.length ? `<ul>${q.missed.map(w => `<li><b>${esc(w.term)}</b> — ${esc(w.def)}</li>`).join('')}</ul>` : ''}<button class="btn primary" id="again">new quiz</button></div>`;
+    document.getElementById('again').onclick = () => { S.quiz = null; render(); };
+    return;
+  }
+  const cur = q.qs[q.i], w = cur.w;
+  const prompt = cur.termToDef ? esc(w.term) : esc(w.def);
+  main.innerHTML = `
+    <div class="prog"><i style="width:${(q.i / q.qs.length) * 100}%"></i></div>
+    <div class="sub"><span>${q.i + 1} / ${q.qs.length}</span><span>score ${q.score}</span></div>
+    <div class="q"><div class="kind">${cur.termToDef ? 'what does it mean?' : 'which word is it?'}</div><div class="prompt ${cur.termToDef ? '' : 'small'}">${prompt}</div></div>
+    <div class="opts">${cur.opts.map((o, k) => `<button class="opt" data-k="${k}">${cur.termToDef ? esc(o.def) : esc(o.term)}</button>`).join('')}</div>
+    <div style="height:12px"></div><button class="btn primary" id="next" style="display:${q.answered === null ? 'none' : 'block'}">next</button>`;
+  const opts = [...document.querySelectorAll('.opt')];
+  const reveal = (k) => {
+    opts.forEach((b, j) => { b.disabled = true; if (cur.opts[j].id === w.id) b.classList.add('right'); else if (j === k) b.classList.add('wrong'); });
+    document.getElementById('next').style.display = 'block';
+  };
+  opts.forEach(b => b.onclick = () => {
+    if (q.answered !== null) return;
+    const k = +b.dataset.k, good = cur.opts[k].id === w.id;
+    q.answered = k; if (good) q.score++; else q.missed.push(w);
+    mark(w.id, good); reveal(k); renderChips();
+  });
+  if (q.answered !== null) reveal(q.answered);
+  document.getElementById('next').onclick = () => { q.i++; q.answered = null; renderQuiz(main); };
+}
+
+/* ---------- gaps (fill in the blank) ---------- */
+const STOP = new Set(['to','the','a','an','sb','smb','smth','sth','someone','something','somebody','of','on','with','for','it','your','be','in','at','vs','from','as','up','out','down','off','into','is','are','one','you','i','me','my','and','or','that','do','doing','did','ving','v','adj','n','not','no','own','get','go','make','have','has','take','like','by','about','over','under','back','its','their','them','he','she','his','her','if','so','than','very']);
+function termTokens(term){ return term.toLowerCase().replace(/\(.*?\)/g, ' ').split(/[^a-z’'-]+/).filter(t => t.length >= 3 && !STOP.has(t.replace(/[’']/g, ''))); }
+function tokenRegex(tok){
+  const base = tok.replace(/[’']/g, "[’']").replace(/-/g, '-');
+  const noE = tok.endsWith('e') ? base.slice(0, -1) : null;
+  const alt = noE ? `(?:${base}|${noE})` : base;
+  return new RegExp(`\\b${alt}(?:e?s|e?d|ing|er|ers|ies|ied|ly)?\\b`, 'i');
+}
+function findGap(w){
+  for (const e of (w.ex || [])) for (const t of termTokens(w.term)) { const m = e.match(tokenRegex(t)); if (m) return { sentence: e, match: m[0], index: m.index }; }
+  return null;
+}
+function makeGaps(){
+  const ws = scopeWords(); const pool = ws.length >= 4 ? ws : WORDS;
+  const items = pickOrder(ws).map(w => ({ w, gap: findGap(w) })).filter(x => x.gap).slice(0, 10)
+    .map(x => ({ ...x, opts: shuffle([x.w, ...shuffle(pool.filter(o => o.id !== x.w.id)).slice(0, 3)]) }));
+  S.gaps = { items, i: 0, score: 0, answered: null, missed: [] };
+}
+function renderGaps(main){
+  if (!S.gaps) makeGaps();
+  const g = S.gaps;
+  if (!g.items.length) { main.innerHTML = `<div class="empty">no example sentences to blank out here yet</div>`; return; }
+  if (g.i >= g.items.length) {
+    main.innerHTML = `<div class="result"><div class="big">${g.score}/${g.items.length}</div><div style="color:var(--hint);margin:6px 0 12px">gaps filled</div>${g.missed.length ? `<ul>${g.missed.map(w => `<li><b>${esc(w.term)}</b> — ${esc(w.def)}</li>`).join('')}</ul>` : ''}<button class="btn primary" id="again">more gaps</button></div>`;
+    document.getElementById('again').onclick = () => { S.gaps = null; render(); };
+    return;
+  }
+  const it = g.items[g.i], w = it.w, s = it.gap.sentence;
+  const before = s.slice(0, it.gap.index), after = s.slice(it.gap.index + it.gap.match.length);
+  const blank = g.answered === null ? '______' : esc(it.gap.match);
+  main.innerHTML = `
+    <div class="prog"><i style="width:${(g.i / g.items.length) * 100}%"></i></div>
+    <div class="sub"><span>${g.i + 1} / ${g.items.length}</span><span>score ${g.score}</span></div>
+    <div class="q"><div class="kind">fill the gap</div><div class="gapline">${esc(before)}<span class="blank">${blank}</span>${esc(after)}</div>${g.answered !== null ? `<div style="margin-top:10px;color:var(--hint);font-size:14px">${esc(w.term)} — ${esc(w.def)}</div>` : ''}</div>
+    <div class="opts">${it.opts.map((o, k) => `<button class="opt" data-k="${k}">${esc(o.term)}</button>`).join('')}</div>
+    <div style="height:12px"></div><button class="btn primary" id="next" style="display:${g.answered === null ? 'none' : 'block'}">next</button>`;
+  const opts = [...document.querySelectorAll('.opt')];
+  const reveal = k => { opts.forEach((b, j) => { b.disabled = true; if (it.opts[j].id === w.id) b.classList.add('right'); else if (j === k) b.classList.add('wrong'); }); };
+  opts.forEach(b => b.onclick = () => {
+    if (g.answered !== null) return;
+    const k = +b.dataset.k, good = it.opts[k].id === w.id;
+    g.answered = k; if (good) g.score++; else g.missed.push(w);
+    mark(w.id, good); renderGaps(main); renderChips();
+  });
+  if (g.answered !== null) reveal(g.answered);
+  document.getElementById('next').onclick = () => { g.i++; g.answered = null; renderGaps(main); };
+}
+
+/* ---------- read ---------- */
+function highlight(body, ws){
+  // find first occurrence of each word's token; mark non-overlapping spans
+  const spans = [];
+  for (const w of ws) for (const t of termTokens(w.term)) { const re = new RegExp(tokenRegex(t).source, 'gi'); let m; while ((m = re.exec(body))) spans.push({ a: m.index, b: m.index + m[0].length, id: w.id }); }
+  spans.sort((x, y) => x.a - y.a || (y.b - y.a) - (x.b - x.a));
+  let out = '', pos = 0;
+  for (const s of spans) { if (s.a < pos) continue; out += esc(body.slice(pos, s.a)) + `<span class="hl ${isLearned(s.id) ? 'known' : ''}" data-id="${s.id}">${esc(body.slice(s.a, s.b))}</span>`; pos = s.b; }
+  return out + esc(body.slice(pos));
+}
+function renderRead(main){
+  const ws = scopeWords();
+  const topicIds = S.topic === 'latest' ? [LATEST.id] : S.topic === 'all' || S.topic === 'due' ? TOPICS.map(t => t.id) : [S.topic];
+  let texts = TEXTS.filter(t => topicIds.includes(t.topic));
+  if (!texts.length) {
+    const sample = shuffle(ws.filter(w => (w.ex || []).length)).slice(0, 12);
+    texts = [{ title: 'examples digest · ' + (S.topic === 'due' ? 'due words' : topicTitle(topicIds[0])), body: sample.map(w => w.ex[0]).join(' ') }];
+  }
+  main.innerHTML = `<div class="sub"><span>tap a highlighted word</span><span>${ws.length} words in scope</span></div>` + texts.map(t => `<div class="text"><h3>${esc(t.title)}</h3><p>${highlight(t.body, S.topic === 'all' || S.topic === 'due' ? WORDS : ws)}</p></div>`).join('');
+  document.querySelectorAll('.hl').forEach(el => el.onclick = () => openSheet(byId[el.dataset.id]));
+}
+function openSheet(w){
+  if (!w) return; haptic();
+  const sh = document.getElementById('sheet');
+  sh.innerHTML = `<div class="term">${esc(w.term)}</div><div class="def">${esc(w.def)}</div>${w.ru ? `<div class="ex">${esc(w.ru)}</div>` : ''}${(w.ex || []).map(e => `<div class="ex">· ${esc(e)}</div>`).join('')}${w.note ? `<div class="ex">→ ${esc(w.note)}</div>` : ''}<div class="row" style="margin-top:14px"><button class="btn bad" id="shBad">still shaky</button><button class="btn ok" id="shOk">i know it</button></div>`;
+  sh.classList.add('open'); document.getElementById('backdrop').classList.add('open');
+  const close = () => { sh.classList.remove('open'); document.getElementById('backdrop').classList.remove('open'); };
+  document.getElementById('shOk').onclick = () => { mark(w.id, true); close(); render(); };
+  document.getElementById('shBad').onclick = () => { mark(w.id, false); close(); render(); };
+  document.getElementById('backdrop').onclick = close;
+}
+
+/* ---------- list ---------- */
+function renderList(main){
+  const ws = scopeWords();
+  const q = S.q.trim().toLowerCase();
+  const rows = ws.filter(w => !q || w.term.toLowerCase().includes(q) || w.def.toLowerCase().includes(q) || (w.ru || '').toLowerCase().includes(q));
+  main.innerHTML = `<input class="search" id="search" placeholder="search ${ws.length} words…" value="${esc(S.q)}">` +
+    (rows.length ? rows.map(w => { const p = getP(w.id); return `<div class="item" data-id="${w.id}"><div class="t"><b>${esc(w.term)}${w.by === 'claude' ? '' : '<span class="pill">tutor</span>'}</b><span class="dots">${[1,2,3,4,5].map(i => `<i class="${p[0] >= i ? 'on' : ''}"></i>`).join('')}</span></div><div class="d">${esc(w.def)}</div><div class="more">${w.ru ? `<div style="color:var(--hint)">${esc(w.ru)}</div>` : ''}${(w.ex || []).map(e => `<div class="ex">${esc(e)}</div>`).join('')}${w.note ? `<div style="color:var(--hint);margin-top:4px">→ ${esc(w.note)}</div>` : ''}<div style="color:var(--hint);margin-top:6px;font-size:12px">${esc(topicTitle(w.topic))}${(w.also || []).length ? ' · also in ' + w.also.map(topicTitle).map(esc).join(', ') : ''}${p[2] ? ` · seen ${p[2]}× · box ${p[0]}` : ' · not practised yet'}</div></div></div>`; }).join('') : `<div class="empty">nothing matches</div>`) +
+    `<div class="footer">${WORDS.length} words · ${TOPICS.length} topics · sources: notion + miro · updated ${DATA.updated}</div>`;
+  const inp = document.getElementById('search');
+  inp.oninput = () => { S.q = inp.value; const pos = inp.selectionStart; renderList(main); const el = document.getElementById('search'); el.focus(); el.setSelectionRange(pos, pos); };
+  document.querySelectorAll('.item').forEach(el => el.onclick = () => el.classList.toggle('open'));
+}
+
+/* ---------- render ---------- */
+function render(){
+  renderChips(); renderNav();
+  const main = document.getElementById('main');
+  ({ cards: renderCards, quiz: renderQuiz, gaps: renderGaps, read: renderRead, list: renderList })[S.mode](main);
+  main.scrollTop = 0;
+}
+document.addEventListener('keydown', e => { if (S.mode !== 'cards' || !S.session) return; if (e.key === ' ' || e.key === 'ArrowUp') { document.getElementById('card') && document.getElementById('card').click(); e.preventDefault(); } if (e.key === 'ArrowRight') document.getElementById('bGood') && document.getElementById('bGood').click(); if (e.key === 'ArrowLeft') document.getElementById('bAgain') && document.getElementById('bAgain').click(); });
+loadProgress().then(p => { P = p && typeof p === 'object' ? p : {}; render(); });
+</script>
+</body>
+</html>
