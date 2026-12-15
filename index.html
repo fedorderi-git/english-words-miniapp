@@ -291,15 +291,31 @@ function renderQuiz(main){
 
 /* ---------- gaps (fill in the blank) ---------- */
 const STOP = new Set(['to','the','a','an','sb','smb','smth','sth','someone','something','somebody','of','on','with','for','it','your','be','in','at','vs','from','as','up','out','down','off','into','is','are','one','you','i','me','my','and','or','that','do','doing','did','ving','v','adj','n','not','no','own','get','go','make','have','has','take','like','by','about','over','under','back','its','their','them','he','she','his','her','if','so','than','very']);
-function termTokens(term){ return term.toLowerCase().replace(/\(.*?\)/g, ' ').split(/[^a-z’'-]+/).filter(t => t.length >= 3 && !STOP.has(t.replace(/[’']/g, ''))); }
-function tokenRegex(tok){
-  const base = tok.replace(/[’']/g, "[’']").replace(/-/g, '-');
-  const noE = tok.endsWith('e') ? base.slice(0, -1) : null;
-  const alt = noE ? `(?:${base}|${noE})` : base;
-  return new RegExp(`\\b${alt}(?:e?s|e?d|ing|er|ers|ies|ied|ly)?\\b`, 'i');
+const PLACE = new Set(['sb','smb','smth','sth','someone','something','somebody','x','y','ving','ones','one’s','sb’s','adj','n','v']);
+function inflect(tok){
+  let base = tok.replace(/[’']/g, "[’']");
+  if (/[^y]y$/.test(tok)) base = base.slice(0, -1) + '(?:y|ies|ied)';
+  const alt = tok.endsWith('e') ? `(?:${base}|${base.slice(0, -1)})` : base;
+  return `${alt}(?:e?s|e?d|ing|er|ers|ly)?`;
+}
+// a term like "come across / come off as" or "spur someone on" -> list of regexes (longest phrases first)
+function termRegexes(term){
+  const variants = term.toLowerCase().replace(/\(.*?\)/g, ' ').replace(/…/g, ' ').split(/\s*(?:\/|\bvs\.?\s|–|—|=)\s*/).map(s => s.trim()).filter(Boolean);
+  const out = [];
+  for (const v of variants) {
+    const toks = v.split(/[^a-z’'-]+/).filter(Boolean);
+    while (toks.length && PLACE.has(toks[toks.length - 1].replace(/[’']/g, ''))) toks.pop();
+    const real = toks.filter(t => !PLACE.has(t.replace(/[’']/g, '')));
+    if (!real.length || (real.length === 1 && (STOP.has(real[0]) || real[0].length < 3))) continue;
+    const pieces = toks.map(t => PLACE.has(t.replace(/[’']/g, '')) ? '(?:\\S+\\s+){0,2}' : inflect(t) + '\\s+');
+    let pat = pieces.join('').replace(/\\s\+$/, '').replace(/\(\?:\\S\+\\s\+\)\{0,2\}$/, '').replace(/\\s\+$/, '');
+    out.push({ re: new RegExp(`\\b${pat}\\b`, 'i'), len: toks.length });
+  }
+  return out.sort((a, b) => b.len - a.len);
 }
 function findGap(w){
-  for (const e of (w.ex || [])) for (const t of termTokens(w.term)) { const m = e.match(tokenRegex(t)); if (m) return { sentence: e, match: m[0], index: m.index }; }
+  const res = termRegexes(w.term);
+  for (const e of (w.ex || [])) for (const r of res) { const m = e.match(r.re); if (m && m[0].length) return { sentence: e, match: m[0], index: m.index }; }
   return null;
 }
 function makeGaps(){
@@ -342,7 +358,7 @@ function renderGaps(main){
 function highlight(body, ws){
   // find first occurrence of each word's token; mark non-overlapping spans
   const spans = [];
-  for (const w of ws) for (const t of termTokens(w.term)) { const re = new RegExp(tokenRegex(t).source, 'gi'); let m; while ((m = re.exec(body))) spans.push({ a: m.index, b: m.index + m[0].length, id: w.id }); }
+  for (const w of ws) for (const r of termRegexes(w.term)) { const re = new RegExp(r.re.source, 'gi'); let m; while ((m = re.exec(body))) { if (!m[0].length) { re.lastIndex++; continue; } spans.push({ a: m.index, b: m.index + m[0].length, id: w.id }); } }
   spans.sort((x, y) => x.a - y.a || (y.b - y.a) - (x.b - x.a));
   let out = '', pos = 0;
   for (const s of spans) { if (s.a < pos) continue; out += esc(body.slice(pos, s.a)) + `<span class="hl ${isLearned(s.id) ? 'known' : ''}" data-id="${s.id}">${esc(body.slice(s.a, s.b))}</span>`; pos = s.b; }
