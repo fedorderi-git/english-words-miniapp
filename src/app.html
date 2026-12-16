@@ -117,6 +117,68 @@ main{flex:1;padding:8px 16px 16px;overflow:auto;-webkit-overflow-scrolling:touch
 .dots i.on{background:var(--ok)}
 .pill{font-size:11px;color:var(--hint);border:1px solid rgba(128,128,128,.3);border-radius:999px;padding:1px 7px;margin-left:6px;vertical-align:middle}
 .footer{font-size:11.5px;color:var(--hint);text-align:center;padding:14px 0 4px}
+/* today */
+.home{display:flex;flex-direction:column;gap:12px}
+.panel{background:var(--bg2);border-radius:var(--radius);padding:16px 18px}
+.hero{display:flex;align-items:center;gap:14px}
+.ring{position:relative;width:74px;height:74px;flex:0 0 auto}
+.ring svg{transform:rotate(-90deg)}
+.ring .rv{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:800;font-size:17px;line-height:1}
+.ring .rv small{font-size:10.5px;color:var(--hint);font-weight:600;margin-top:3px}
+.hero .info{flex:1;min-width:0}
+.streak{font-size:22px;font-weight:800;letter-spacing:-.02em}
+.streak small{font-size:13px;color:var(--hint);font-weight:600;margin-left:4px}
+.lvl{font-size:13px;color:var(--hint);margin-top:4px;display:flex;justify-content:space-between}
+.lvl b{color:var(--fg)}
+.xpbar{height:6px;background:rgba(128,128,128,.18);border-radius:6px;overflow:hidden;margin-top:6px}
+.xpbar i{display:block;height:100%;background:linear-gradient(90deg,#f5a623,#f2711c);border-radius:6px}
+.week{display:flex;justify-content:space-between;margin-top:14px}
+.week div{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:11px;color:var(--hint);flex:1}
+.week span{width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;background:rgba(128,128,128,.12)}
+.week .met span{background:rgba(242,113,28,.18)}
+.week .frz span{background:rgba(42,123,213,.16)}
+.week .now span{outline:2px solid var(--btn)}
+.start{display:block;width:100%;padding:17px;border-radius:16px;background:var(--btn);color:var(--btnfg);font-weight:700;font-size:17px;text-align:center}
+.start small{display:block;font-weight:500;font-size:13px;opacity:.85;margin-top:2px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tile{background:var(--bg2);border-radius:16px;padding:14px;text-align:left;display:flex;flex-direction:column;gap:3px}
+.tile b{font-size:15px}
+.tile span{font-size:12.5px;color:var(--hint)}
+.h2{font-size:13px;color:var(--hint);font-weight:600;margin:4px 2px 0;display:flex;justify-content:space-between}
+.ach{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.ach div{background:var(--bg2);border-radius:14px;padding:10px 4px;text-align:center;font-size:10.5px;color:var(--hint);line-height:1.2}
+.ach div i{display:block;font-style:normal;font-size:24px;margin-bottom:4px}
+.ach div.off i{filter:grayscale(1);opacity:.3}
+.ach div.on{color:var(--fg)}
+.seg{display:flex;background:rgba(128,128,128,.12);border-radius:12px;padding:3px;gap:3px}
+.seg button{flex:1;padding:8px 4px;border-radius:9px;font-size:13px;color:var(--hint)}
+.seg button.on{background:var(--bg2);color:var(--fg);font-weight:600;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.kpis{display:flex;justify-content:space-between;text-align:center}
+.kpis div{flex:1}
+.kpis b{display:block;font-size:20px;font-weight:800}
+.kpis span{font-size:11.5px;color:var(--hint)}
+.star{font-size:19px;line-height:1;padding:4px 6px;color:var(--hint)}
+.star.on{color:#f5a623}
+.tagr{display:inline-flex;align-items:center;gap:4px}
+.face .term.ruq{font-size:22px;font-weight:650}
+.face .hintline{font-size:13px;color:var(--hint);text-align:center;margin-top:-18px}
+/* typing */
+.typ{width:100%;padding:13px 14px;border-radius:14px;border:1.5px solid rgba(128,128,128,.25);background:var(--bg2);color:var(--fg);font-size:17px;outline:none}
+.typ:focus{border-color:var(--btn)}
+.typ.right{border-color:var(--ok)}
+.typ.wrong{border-color:var(--bad)}
+.linkbtn{font-size:13.5px;color:var(--link);padding:8px 0}
+/* sprint */
+.timer{height:8px;background:rgba(128,128,128,.18);border-radius:8px;overflow:hidden;margin-bottom:12px}
+.timer i{display:block;height:100%;background:var(--warn);transition:width .25s linear}
+.sbig{font-size:34px;font-weight:800;text-align:center;letter-spacing:-.02em;padding:18px 0 14px}
+/* toast + confetti */
+.toast{position:fixed;left:50%;top:14px;transform:translate(-50%,-140%);background:var(--fg);color:var(--bg);padding:10px 16px;border-radius:14px;font-weight:650;font-size:14.5px;z-index:40;transition:transform .3s cubic-bezier(.2,.8,.2,1);max-width:90vw;text-align:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.toast.show{transform:translate(-50%,0)}
+.cf{position:fixed;top:-12px;width:9px;height:14px;border-radius:2px;z-index:39;pointer-events:none;animation:cf 1.6s cubic-bezier(.25,.6,.4,1) forwards}
+@keyframes cf{to{transform:translate(var(--dx),105vh) rotate(var(--r));opacity:.9}}
+.topicrow{display:flex;justify-content:space-between;align-items:center;padding:12px 2px;border-bottom:1px solid rgba(128,128,128,.12);width:100%;text-align:left}
+.topicrow span{color:var(--hint);font-size:13px}
 </style>
 </head>
 <body>
@@ -129,102 +191,251 @@ main{flex:1;padding:8px 16px 16px;overflow:auto;-webkit-overflow-scrolling:touch
 <nav class="nav" id="nav"></nav>
 <div class="backdrop" id="backdrop"></div>
 <div class="sheet" id="sheet"></div>
+<div class="toast" id="toast"></div>
 
 <script>
 const DATA = __DATA__;
 const tg = window.Telegram && window.Telegram.WebApp && window.Telegram.WebApp.initData !== undefined ? window.Telegram.WebApp : null;
 try { if (tg) { tg.ready(); tg.expand(); if (tg.setHeaderColor) tg.setHeaderColor('secondary_bg_color'); } } catch(e){}
-const haptic = (t) => { try { tg && tg.HapticFeedback && (t === 'ok' || t === 'bad' ? tg.HapticFeedback.notificationOccurred(t === 'ok' ? 'success' : 'error') : tg.HapticFeedback.impactOccurred('light')); } catch(e){} };
+const haptic = (t) => { try { tg && tg.HapticFeedback && (t === 'ok' || t === 'bad' ? tg.HapticFeedback.notificationOccurred(t === 'ok' ? 'success' : 'error') : tg.HapticFeedback.impactOccurred(t === 'heavy' ? 'heavy' : 'light')); } catch(e){} };
 
 /* ---------- data ---------- */
 const TOPICS = [...DATA.topics].sort((a,b) => b.order - a.order);
-const LATEST = TOPICS[0];
+const LATEST = TOPICS.find(t => t.id !== 'mistakes' && t.id !== 'live-lessons' && t.id !== 'inbox') || TOPICS[0];
+const ALWAYS_FRESH = new Set(['mistakes', 'live-lessons', 'inbox']);   // updated after every lesson
 const WORDS = DATA.words;
 const byId = Object.fromEntries(WORDS.map(w => [w.id, w]));
 const TEXTS = DATA.texts || [];
-const topicTitle = id => (TOPICS.find(t => t.id === id) || {}).title || id;
+const topicOf = id => TOPICS.find(t => t.id === id);
+const topicTitle = id => (topicOf(id) || {}).title || id;
+const inTopic = (w, id) => w.topic === id || (w.also || []).includes(id);
+const isMistake = w => w.topic === 'mistakes';
+const recency = w => ALWAYS_FRESH.has(w.topic) ? LATEST.order : (topicOf(w.topic) || {}).order || 0;
+
+/* ---------- time (local day numbers) ---------- */
+const DAY = 86400000;
+const dayOf = ms => Math.floor((ms - new Date(ms).getTimezoneOffset() * 60000) / DAY);
+const today = () => dayOf(Date.now());
+const wk = d => Math.floor((d + 3) / 7);                 // monday-based week number
+const dayName = d => ['mo','tu','we','th','fr','sa','su'][((d + 3) % 7 + 7) % 7];
 
 /* ---------- progress (SRS, Leitner boxes) ---------- */
-const DAY = 86400000, today = () => Math.floor(Date.now() / DAY);
 const INTERVALS = [0, 1, 3, 7, 21, 60];           // days until next review per box
 let P = {};                                        // id -> [box, dueDay, seen, wrong]
 const getP = id => P[id] || [0, 0, 0, 0];
 const isDue = id => { const p = P[id]; return !!p && p[2] > 0 && p[1] <= today(); };
 const isNew = id => !P[id] || P[id][2] === 0;
 const isLearned = id => getP(id)[0] >= 3;
+
+/* ---------- game state ---------- */
+const GOAL_OPTS = [10, 20, 40];
+const NEW_PER_DAY = 10;
+let G = {};
+function normG(g){
+  g = g && typeof g === 'object' ? g : {};
+  return { xp: g.xp || 0, days: g.days || {}, ach: g.ach || {}, star: g.star || {}, best: g.best || {}, dir: g.dir || 'mix', goal: g.goal || 20 };
+}
+const dayRec = d => G.days[d] || (G.days[d] = { n: 0, r: 0, nw: 0 });
+const dayMet = d => !!G.days[d] && G.days[d].n >= G.goal;
+const LEVELS = [[0,'newcomer'],[150,'small talker'],[500,'coffee chatter'],[1000,'meeting survivor'],[1800,'presenter'],[3000,'facilitator'],[4500,'negotiator'],[6500,'storyteller'],[9000,'idiom hunter'],[13000,'native-ish']];
+function levelInfo(){
+  let i = 0; while (i + 1 < LEVELS.length && G.xp >= LEVELS[i + 1][0]) i++;
+  const cur = LEVELS[i], nxt = LEVELS[i + 1];
+  return { n: i + 1, name: cur[1], next: nxt ? nxt[1] : null, pct: nxt ? (G.xp - cur[0]) / (nxt[0] - cur[0]) : 1, left: nxt ? nxt[0] - G.xp : 0 };
+}
+// streak: consecutive days with the daily goal met; one missed day per week is bridged by a freeze
+function streakInfo(){
+  const t = today(), keys = Object.keys(G.days).map(Number), first = keys.length ? Math.min(...keys) : t + 1;
+  const frozen = new Set(), freezeDays = []; let s = 0, d = dayMet(t) ? t : t - 1, oldestMet = null;
+  while (d >= first) {
+    if (dayMet(d)) { s++; oldestMet = d; }
+    else if (!frozen.has(wk(d))) { frozen.add(wk(d)); freezeDays.push(d); }
+    else break;
+    d--;
+  }
+  const used = freezeDays.filter(x => oldestMet !== null && x > oldestMet);
+  return { s, todayMet: dayMet(t), freezeDays: used, freezeLeft: !used.some(x => wk(x) === wk(t)) };
+}
+
+/* ---------- achievements ---------- */
+const learnedN = () => WORDS.filter(w => isLearned(w.id)).length;
+const goalDaysN = () => Object.keys(G.days).filter(d => dayMet(+d)).length;
+const ACH = [
+  ['first',    '👣', 'first step',      () => Object.keys(P).length > 0],
+  ['l25',      '🌱', '25 learned',      () => learnedN() >= 25],
+  ['l100',     '🌿', '100 learned',     () => learnedN() >= 100],
+  ['l250',     '🌳', '250 learned',     () => learnedN() >= 250],
+  ['s3',       '🔥', '3-day streak',    () => streakInfo().s >= 3],
+  ['s7',       '🗓️', 'week, no gaps',   () => streakInfo().s >= 7],
+  ['s30',      '🏆', '30-day streak',   () => streakInfo().s >= 30],
+  ['g10',      '🎯', 'goal ×10 days',   () => goalDaysN() >= 10],
+  ['c10',      '⚡', 'combo ×10',       () => (G.best.combo || 0) >= 10],
+  ['c25',      '🌪️', 'combo ×25',       () => (G.best.combo || 0) >= 25],
+  ['sp15',     '⏱️', 'sprint 15+',      () => (G.best.sprint || 0) >= 15],
+  ['sp25',     '🚀', 'sprint 25+',      () => (G.best.sprint || 0) >= 25],
+  ['fix',      '🩹', 'mistakes fixed',  () => { const m = WORDS.filter(isMistake); return m.length > 0 && m.every(w => getP(w.id)[0] >= 2); }],
+  ['lesson',   LATEST.emoji || '📘', 'lesson closed', () => { const m = WORDS.filter(w => inTopic(w, LATEST.id)); return m.length > 0 && m.every(w => isLearned(w.id)); }],
+  ['owl',      '🦉', 'night owl',       () => ((G.days[today()] || {}).n || 0) > 0 && (new Date().getHours() >= 23 || new Date().getHours() < 4)],
+  ['early',    '🐓', 'early bird',      () => ((G.days[today()] || {}).n || 0) > 0 && new Date().getHours() < 8 && new Date().getHours() >= 4],
+];
+function checkAch(){
+  for (const [id, ic, name, test] of ACH) {
+    if (G.ach[id]) continue;
+    let ok = false; try { ok = test(); } catch(e){}
+    if (ok) { G.ach[id] = today(); addXp(30); toast(`${ic} achievement: ${name} · +30 xp`); confetti(); }
+  }
+}
+
+/* ---------- xp, combo, goal ---------- */
+let combo = 0;
+function addXp(n){
+  const before = levelInfo().n; G.xp += n; const after = levelInfo();
+  if (after.n > before) { setTimeout(() => { toast(`level ${after.n}: ${after.name} 🎉`); confetti(90); haptic('ok'); }, 700); }
+}
+function countAnswer(good, wasNew){
+  const t = today(), r = dayRec(t), metBefore = r.n >= G.goal;
+  r.n++; if (good) r.r++; if (wasNew) r.nw++;
+  if (good) {
+    combo++; G.best.combo = Math.max(G.best.combo || 0, combo);
+    addXp(10 + (combo >= 5 ? 5 : 0));
+    if (combo >= 5 && combo % 5 === 0) { toast(`combo ×${combo} 🔥`); confetti(combo >= 15 ? 80 : 45); haptic('heavy'); }
+  } else { combo = 0; addXp(2); }
+  if (!metBefore && r.n >= G.goal) { addXp(50); setTimeout(() => { const st = streakInfo(); toast(`daily goal done ✅ · streak ${st.s} 🔥 · +50 xp`); confetti(70); haptic('ok'); }, 350); }
+  checkAch(); saveSoon();
+}
 function mark(id, good) {
-  const p = getP(id).slice();
+  const p = getP(id).slice(), wasNew = p[2] === 0;
   p[2]++;
   if (good) { p[0] = Math.min(p[0] + 1, 5); } else { p[0] = 0; p[3]++; }
   p[1] = today() + INTERVALS[p[0]];
-  P[id] = p; saveSoon(); haptic(good ? 'ok' : 'bad');
+  P[id] = p; haptic(good ? 'ok' : 'bad');
+  countAnswer(good, wasNew);
 }
+function toggleStar(id){ if (G.star[id]) delete G.star[id]; else G.star[id] = 1; haptic(); saveSoon(); }
+
+/* ---------- toast + confetti ---------- */
+let toastT = null;
+function toast(msg){ const el = document.getElementById('toast'); el.textContent = msg; el.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => el.classList.remove('show'), 2300); }
+function confetti(n = 50){
+  const colors = ['#f2711c','#f5a623','#2fa36b','#2a7bd5','#d9534f','#9b59b6'];
+  for (let i = 0; i < n; i++) {
+    const el = document.createElement('i'); el.className = 'cf';
+    el.style.left = (Math.random() * 100) + 'vw'; el.style.background = colors[i % colors.length];
+    el.style.setProperty('--dx', ((Math.random() - .5) * 160) + 'px'); el.style.setProperty('--r', (Math.random() * 900 - 450) + 'deg');
+    el.style.animationDelay = (Math.random() * .25) + 's'; el.style.animationDuration = (1.2 + Math.random() * .8) + 's';
+    document.body.appendChild(el); setTimeout(() => el.remove(), 2400);
+  }
+}
+
+/* ---------- storage (Telegram CloudStorage, chunked; localStorage fallback) ---------- */
 const useCloud = !!(tg && tg.CloudStorage && tg.isVersionAtLeast && tg.isVersionAtLeast('6.9'));
-const LS = 'words_progress_v1';
-function localLoad(){ try { return JSON.parse(localStorage.getItem(LS) || '{}'); } catch(e){ return {}; } }
-function loadProgress(){
+const LS = { p: 'words_progress_v1', g: 'words_game_v1' };
+const chunkRe = pre => new RegExp('^' + pre + '\\d+$');
+function localLoad(pre){ try { return JSON.parse(localStorage.getItem(LS[pre]) || '{}'); } catch(e){ return {}; } }
+function loadChunks(pre){
   return new Promise(res => {
-    if (!useCloud) return res(localLoad());
+    if (!useCloud) return res(localLoad(pre));
     const done = v => res(v);
     try {
       tg.CloudStorage.getKeys((e, keys) => {
-        if (e || !keys) return done(localLoad());
-        const pk = keys.filter(k => /^p\d+$/.test(k)).sort((a,b) => +a.slice(1) - +b.slice(1));
-        if (!pk.length) return done(localLoad());
-        tg.CloudStorage.getItems(pk, (e2, items) => {
-          if (e2 || !items) return done(localLoad());
-          try { done(JSON.parse(pk.map(k => items[k] || '').join(''))); } catch(err){ done(localLoad()); }
+        if (e || !keys) return done(localLoad(pre));
+        const ks = keys.filter(k => chunkRe(pre).test(k)).sort((a,b) => +a.slice(1) - +b.slice(1));
+        if (!ks.length) return done(localLoad(pre));
+        tg.CloudStorage.getItems(ks, (e2, items) => {
+          if (e2 || !items) return done(localLoad(pre));
+          try { done(JSON.parse(ks.map(k => items[k] || '').join(''))); } catch(err){ done(localLoad(pre)); }
         });
       });
-    } catch(err){ done(localLoad()); }
+    } catch(err){ done(localLoad(pre)); }
   });
 }
-let saveTimer = null;
-function saveSoon(){ clearTimeout(saveTimer); saveTimer = setTimeout(saveNow, 600); }
-function saveNow(){
-  const s = JSON.stringify(P);
-  try { localStorage.setItem(LS, s); } catch(e){}
+function saveChunks(pre, obj){
+  const s = JSON.stringify(obj);
+  try { localStorage.setItem(LS[pre], s); } catch(e){}
   if (!useCloud) return;
   const chunks = []; for (let i = 0; i < s.length; i += 3800) chunks.push(s.slice(i, i + 3800));
   try {
-    chunks.forEach((c, i) => tg.CloudStorage.setItem('p' + i, c, () => {}));
-    tg.CloudStorage.getKeys((e, keys) => { if (e || !keys) return; const stale = keys.filter(k => /^p\d+$/.test(k) && +k.slice(1) >= chunks.length); if (stale.length) tg.CloudStorage.removeItems(stale, () => {}); });
+    chunks.forEach((c, i) => tg.CloudStorage.setItem(pre + i, c, () => {}));
+    tg.CloudStorage.getKeys((e, keys) => { if (e || !keys) return; const stale = keys.filter(k => chunkRe(pre).test(k) && +k.slice(1) >= chunks.length); if (stale.length) tg.CloudStorage.removeItems(stale, () => {}); });
   } catch(e){}
 }
+let saveTimer = null;
+function saveSoon(){ clearTimeout(saveTimer); saveTimer = setTimeout(saveNow, 600); }
+function saveNow(){ saveChunks('p', P); saveChunks('g', G); }
 
 /* ---------- scope ---------- */
-const S = { topic: 'latest', mode: 'cards', session: null, quiz: null, gaps: null, q: '' };
+const S = { topic: 'latest', mode: 'today', session: null, quiz: null, gaps: null, sprint: null, q: '' };
+function todayList(){
+  const due = WORDS.filter(w => isDue(w.id)).sort((a, b) => getP(a.id)[1] - getP(b.id)[1]).slice(0, 30);
+  const left = Math.max(0, NEW_PER_DAY - ((G.days[today()] || {}).nw || 0));
+  const fresh = shuffle(WORDS.filter(w => isNew(w.id))).sort((a, b) => recency(b) - recency(a)).slice(0, left);
+  return [...due, ...fresh];
+}
 function scopeWords(){
-  if (S.topic === 'due') return WORDS.filter(w => isDue(w.id));
-  const id = S.topic === 'latest' ? LATEST.id : S.topic;
-  if (S.topic === 'all') return WORDS;
-  return WORDS.filter(w => w.topic === id || (w.also || []).includes(id));
+  switch (S.topic) {
+    case 'today': return todayList();
+    case 'due': return WORDS.filter(w => isDue(w.id));
+    case 'all': return WORDS;
+    case 'star': return WORDS.filter(w => G.star[w.id]);
+    case 'mistakes': return WORDS.filter(isMistake);
+    case 'latest': return WORDS.filter(w => inTopic(w, LATEST.id));
+    default: return WORDS.filter(w => inTopic(w, S.topic));
+  }
+}
+function scopeName(){
+  const t = S.topic === 'latest' ? LATEST : topicOf(S.topic);
+  if (t && S.topic !== 'mistakes') return t.title + (t.tag ? ' · ' + t.tag : '');
+  return { today: 'today’s session', due: 'due for review', all: 'all topics', star: 'starred · hard', mistakes: 'my mistakes' }[S.topic] || S.topic;
 }
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pickOrder = ws => [...shuffle(ws.filter(w => isDue(w.id))), ...shuffle(ws.filter(w => isNew(w.id))), ...shuffle(ws.filter(w => !isDue(w.id) && !isNew(w.id)))];
+function setScope(id){ S.topic = id; S.session = S.quiz = S.gaps = null; if (S.mode === 'today') S.mode = 'cards'; haptic(); render(); }
 
 /* ---------- header ---------- */
 function renderChips(){
-  const dueN = WORDS.filter(w => isDue(w.id)).length;
+  const chipsEl = document.getElementById('chips'), statsEl = document.getElementById('stats');
+  const st = streakInfo();
+  document.getElementById('meta').textContent = `🔥 ${st.s} · ${G.xp} xp`;
+  const hide = S.mode === 'today';
+  chipsEl.style.display = statsEl.style.display = hide ? 'none' : '';
+  if (hide) return;
+  const dueN = WORDS.filter(w => isDue(w.id)).length, starN = Object.keys(G.star).filter(id => byId[id]).length;
+  const custom = topicOf(S.topic) && S.topic !== LATEST.id && S.topic !== 'mistakes' ? topicOf(S.topic) : null;
   const chips = [
-    { id: 'latest', label: `${LATEST.emoji} latest`, n: '' },
+    ...(S.topic === 'today' ? [{ id: 'today', label: '🏠 today', n: '' }] : []),
+    { id: 'latest', label: `${LATEST.emoji} ${LATEST.title}`, n: '' },
     { id: 'due', label: '⏰ due', n: dueN },
+    { id: 'mistakes', label: '🩹 mistakes', n: WORDS.filter(isMistake).length },
+    { id: 'star', label: '⭐ hard', n: starN },
     { id: 'all', label: 'all', n: WORDS.length },
-    ...TOPICS.map(t => ({ id: t.id, label: `${t.emoji} ${t.title}`, n: WORDS.filter(w => w.topic === t.id || (w.also || []).includes(t.id)).length }))
+    custom ? { id: custom.id, label: `${custom.emoji} ${custom.title} ✕`, n: '' } : { id: '__topics', label: '📂 topics ▾', n: '' },
   ];
-  document.getElementById('chips').innerHTML = chips.map(c => `<button class="chip ${S.topic === c.id ? 'on' : ''}" data-id="${c.id}">${esc(c.label)}${c.n !== '' ? `<span class="n">${c.n}</span>` : ''}</button>`).join('');
-  document.querySelectorAll('.chip').forEach(b => b.onclick = () => { S.topic = b.dataset.id; S.session = S.quiz = S.gaps = null; haptic(); render(); const el = document.querySelector('.chip.on'); try { el && el.scrollIntoView && el.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' }); } catch(e){} });
+  chipsEl.innerHTML = chips.map(c => `<button class="chip ${S.topic === c.id || (c.id === 'latest' && S.topic === LATEST.id) ? 'on' : ''}" data-id="${c.id}">${esc(c.label)}${c.n !== '' ? `<span class="n">${c.n}</span>` : ''}</button>`).join('');
+  chipsEl.querySelectorAll('.chip').forEach(b => b.onclick = () => {
+    const id = b.dataset.id;
+    if (id === '__topics') return openTopics();
+    if (custom && id === custom.id) return setScope('latest');
+    setScope(id);
+  });
   const ws = scopeWords();
   const learned = ws.filter(w => isLearned(w.id)).length, due = ws.filter(w => isDue(w.id)).length, fresh = ws.filter(w => isNew(w.id)).length;
-  const tname = S.topic === 'latest' ? `${LATEST.title}${LATEST.tag ? ' · ' + LATEST.tag : ''}` : S.topic === 'due' ? 'due for review' : S.topic === 'all' ? 'all topics' : (() => { const t = TOPICS.find(x => x.id === S.topic); return t.title + (t.tag ? ' · ' + t.tag : ''); })();
-  document.getElementById('stats').innerHTML = `<span><b>${tname}</b></span><span>·</span><span><b>${ws.length}</b> words</span><span><b>${fresh}</b> new</span><span><b>${due}</b> due</span><span><b>${learned}</b> learned</span>`;
-  document.getElementById('meta').textContent = `updated ${DATA.updated}`;
+  statsEl.innerHTML = `<span><b>${esc(scopeName())}</b></span><span>·</span><span><b>${ws.length}</b> words</span><span><b>${fresh}</b> new</span><span><b>${due}</b> due</span><span><b>${learned}</b> learned</span>`;
 }
-const MODES = [['cards','🃏','cards'],['quiz','✅','quiz'],['gaps','✍️','gaps'],['read','📖','read'],['list','📚','list']];
+function openTopics(){
+  haptic();
+  const sh = document.getElementById('sheet');
+  sh.innerHTML = `<div class="term">topics</div>` + TOPICS.map(t => { const ws = WORDS.filter(w => inTopic(w, t.id)); const l = ws.filter(w => isLearned(w.id)).length; return `<button class="topicrow" data-id="${t.id}"><b>${esc(t.emoji)} ${esc(t.title)}</b><span>${l}/${ws.length}</span></button>`; }).join('');
+  openSheetEl(sh);
+  sh.querySelectorAll('.topicrow').forEach(b => b.onclick = () => { closeSheet(); setScope(b.dataset.id); });
+}
+const MODES = [['today','🏠','today'],['cards','🃏','cards'],['quiz','✅','quiz'],['gaps','✍️','gaps'],['read','📖','read'],['list','📚','list']];
 function renderNav(){
-  document.getElementById('nav').innerHTML = MODES.map(m => `<button class="${S.mode === m[0] ? 'on' : ''}" data-m="${m[0]}"><span class="ic">${m[1]}</span>${m[2]}</button>`).join('');
-  document.querySelectorAll('.nav button').forEach(b => b.onclick = () => { S.mode = b.dataset.m; haptic(); render(); });
+  document.getElementById('nav').innerHTML = MODES.map(m => `<button class="${S.mode === m[0] || (S.mode === 'sprint' && m[0] === 'today') ? 'on' : ''}" data-m="${m[0]}"><span class="ic">${m[1]}</span>${m[2]}</button>`).join('');
+  document.querySelectorAll('.nav button').forEach(b => b.onclick = () => {
+    if (S.sprint && S.sprint.timer) { clearInterval(S.sprint.timer); S.sprint = null; }
+    S.mode = b.dataset.m; if (S.mode !== 'today' && S.topic === 'today' && S.mode !== 'cards') S.topic = 'latest'; haptic(); render();
+  });
 }
 
 /* ---------- speech (American English via the device's own voices) ---------- */
@@ -239,7 +450,7 @@ function pickVoice(){
   return us.find(v => pref.test(v.name) && !/compact/i.test(v.name)) || us.find(v => !/compact/i.test(v.name)) || us[0] || VOICES.find(v => /^en/i.test(v.lang)) || null;
 }
 function speakable(t){
-  return t.replace(/\(.*?\)/g, ' ').replace(/…/g, '').replace(/\bsb’s\b/gi, "somebody's").replace(/\bsb\b|\bsmb\b/gi, 'somebody').replace(/\bsmth\b|\bsth\b/gi, 'something')
+  return t.replace(/[❌✅]/g, ' ').replace(/\(.*?\)/g, ' ').replace(/…/g, '').replace(/\bsb’s\b/gi, "somebody's").replace(/\bsb\b|\bsmb\b/gi, 'somebody').replace(/\bsmth\b|\bsth\b/gi, 'something')
     .replace(/\bving\b/gi, '').replace(/\s*(?:\/|–|—|=)\s*/g, ', ').replace(/\s+/g, ' ').replace(/^,\s*|,\s*$/g, '').trim();
 }
 function speak(text){
@@ -253,12 +464,73 @@ function speak(text){
   } catch(e){}
 }
 const spkBtn = (text, cls = '') => `<button class="spk ${cls}" data-say="${esc(text)}" aria-label="pronounce">🔊</button>`;
-function bindSpeakers(root){ (root || document).querySelectorAll('.spk').forEach(b => { b.onclick = e => { e.stopPropagation(); speak(b.dataset.say); }; }); }
+const starBtn = id => `<button class="star ${G.star[id] ? 'on' : ''}" data-star="${id}" aria-label="mark as hard">${G.star[id] ? '★' : '☆'}</button>`;
+function bindSpeakers(root){
+  (root || document).querySelectorAll('.spk').forEach(b => { b.onclick = e => { e.stopPropagation(); speak(b.dataset.say); }; });
+  (root || document).querySelectorAll('.star').forEach(b => { b.onclick = e => { e.stopPropagation(); toggleStar(b.dataset.star); const on = !!G.star[b.dataset.star]; (root || document).querySelectorAll(`.star[data-star="${b.dataset.star}"]`).forEach(x => { x.classList.toggle('on', on); x.textContent = on ? '★' : '☆'; }); if (on) toast('⭐ added to hard words'); }; });
+}
+
+/* ---------- today ---------- */
+function ringSvg(pct){
+  const r = 31, c = 2 * Math.PI * r, v = Math.max(0, Math.min(1, pct));
+  return `<svg width="74" height="74"><circle cx="37" cy="37" r="${r}" fill="none" stroke="rgba(128,128,128,.18)" stroke-width="7"/><circle cx="37" cy="37" r="${r}" fill="none" stroke="${v >= 1 ? 'var(--ok)' : 'var(--btn)'}" stroke-width="7" stroke-linecap="round" stroke-dasharray="${c}" stroke-dashoffset="${c * (1 - v)}"/></svg>`;
+}
+function renderToday(main){
+  const t = today(), rec = G.days[t] || { n: 0 }, st = streakInfo(), lv = levelInfo();
+  const list = todayList(), dueN = list.filter(w => isDue(w.id)).length, newN = list.length - dueN;
+  const starN = Object.keys(G.star).filter(id => byId[id]).length;
+  const mistakesDue = WORDS.filter(w => isMistake(w) && (isDue(w.id) || isNew(w.id))).length;
+  const week = [6,5,4,3,2,1,0].map(k => t - k).map(d => {
+    const met = dayMet(d), frz = st.freezeDays.includes(d), now = d === t;
+    return `<div class="${met ? 'met' : ''} ${frz ? 'frz' : ''} ${now ? 'now' : ''}"><span>${met ? '🔥' : frz ? '❄️' : now ? '' : '·'}</span>${dayName(d)}</div>`;
+  }).join('');
+  const learned = learnedN(), inProg = WORDS.filter(w => !isNew(w.id) && !isLearned(w.id)).length;
+  main.innerHTML = `<div class="home">
+    <div class="panel">
+      <div class="hero">
+        <div class="ring">${ringSvg(rec.n / G.goal)}<div class="rv">${Math.min(rec.n, 999)}<small>of ${G.goal}</small></div></div>
+        <div class="info">
+          <div class="streak">🔥 ${st.s}<small>${st.s === 1 ? 'day' : 'days'} streak${st.todayMet ? ' · today ✅' : ''}</small></div>
+          <div class="lvl"><span>lvl ${lv.n} · <b>${esc(lv.name)}</b></span><span>${lv.next ? lv.left + ' xp → ' + esc(lv.next) : 'max'}</span></div>
+          <div class="xpbar"><i style="width:${Math.round(lv.pct * 100)}%"></i></div>
+        </div>
+      </div>
+      <div class="week">${week}</div>
+      <div style="font-size:12px;color:var(--hint);margin-top:10px;text-align:center">${st.freezeLeft ? '❄️ 1 freeze left this week — one missed day won’t break the streak' : '❄️ freeze used this week'}</div>
+    </div>
+    ${list.length ? `<button class="start" id="go">start · ${list.length} cards<small>${dueN} to review · ${newN} new from recent lessons</small></button>`
+      : `<div class="panel" style="text-align:center">all clear for today 🎉<br><small style="color:var(--hint)">try a sprint or a quiz to keep the streak warm</small></div>`}
+    <div class="tiles">
+      <button class="tile" id="tSprint"><b>⚡ sprint 60s</b><span>best ${G.best.sprint || 0}</span></button>
+      <button class="tile" id="tMist"><b>🩹 my mistakes</b><span>${mistakesDue} to drill</span></button>
+      <button class="tile" id="tStar"><b>⭐ hard words</b><span>${starN} starred</span></button>
+      <button class="tile" id="tQuiz"><b>✅ quick quiz</b><span>10 questions</span></button>
+    </div>
+    <div class="h2"><span>direction</span><span>daily goal</span></div>
+    <div style="display:flex;gap:8px">
+      <div class="seg" style="flex:1.6" id="dir">${[['en','EN → meaning'],['ru','RU → EN'],['mix','mix']].map(o => `<button data-v="${o[0]}" class="${G.dir === o[0] ? 'on' : ''}">${o[1]}</button>`).join('')}</div>
+      <div class="seg" style="flex:1" id="goal">${GOAL_OPTS.map(g => `<button data-v="${g}" class="${G.goal === g ? 'on' : ''}">${g}</button>`).join('')}</div>
+    </div>
+    <div class="panel kpis"><div><b>${learned}</b><span>learned</span></div><div><b>${inProg}</b><span>in progress</span></div><div><b>${WORDS.length - learned - inProg}</b><span>not started</span></div><div><b>${goalDaysN()}</b><span>goal days</span></div></div>
+    <div class="h2"><span>achievements</span><span>${Object.keys(G.ach).length}/${ACH.length}</span></div>
+    <div class="ach">${ACH.map(([id, ic, name]) => `<div class="${G.ach[id] ? 'on' : 'off'}"><i>${ic}</i>${esc(name)}</div>`).join('')}</div>
+    <div class="footer">${WORDS.length} words · ${TOPICS.length} topics · updated ${DATA.updated}</div>
+  </div>`;
+  const go = document.getElementById('go');
+  if (go) go.onclick = () => { S.topic = 'today'; S.session = null; S.mode = 'cards'; haptic(); render(); };
+  document.getElementById('tSprint').onclick = () => { S.mode = 'sprint'; S.sprint = null; haptic(); render(); };
+  document.getElementById('tMist').onclick = () => { S.mode = 'cards'; setScope('mistakes'); };
+  document.getElementById('tStar').onclick = () => { if (!starN) { toast('tap ☆ on any card to add it here'); return; } S.mode = 'cards'; setScope('star'); };
+  document.getElementById('tQuiz').onclick = () => { S.mode = 'quiz'; S.topic = 'latest'; S.quiz = null; haptic(); render(); };
+  document.querySelectorAll('#dir button').forEach(b => b.onclick = () => { G.dir = b.dataset.v; S.session = null; saveSoon(); haptic(); renderToday(main); });
+  document.querySelectorAll('#goal button').forEach(b => b.onclick = () => { G.goal = +b.dataset.v; saveSoon(); haptic(); renderToday(main); renderChips(); });
+}
 
 /* ---------- cards ---------- */
 function startSession(){
-  const ws = pickOrder(scopeWords()).slice(0, 20);
-  S.session = { queue: ws, i: 0, done: 0, total: ws.length, flipped: false, good: 0, ru: {} };
+  const ws = S.topic === 'today' ? todayList() : pickOrder(scopeWords()).slice(0, 20);
+  const dirs = {}; ws.forEach(w => { dirs[w.id] = isMistake(w) || !w.ru ? 'en' : G.dir === 'mix' ? (Math.random() < .5 ? 'en' : 'ru') : G.dir; });
+  S.session = { queue: ws, i: 0, done: 0, total: ws.length, flipped: false, good: 0, ru: {}, dirs };
 }
 function attachSwipe(wrap, { onLeft, onRight, onTap }){
   let x0 = 0, y0 = 0, dx = 0, dy = 0, active = false, moved = false, done = false;
@@ -290,25 +562,34 @@ function attachSwipe(wrap, { onLeft, onRight, onTap }){
 function renderCards(main){
   if (!S.session) startSession();
   const s = S.session;
-  if (!s.queue.length) { main.innerHTML = `<div class="empty">${S.topic === 'due' ? 'nothing due right now 🎉<br><small>come back tomorrow, or pick a topic</small>' : 'no words here yet'}</div>`; return; }
+  if (!s.queue.length) { main.innerHTML = `<div class="empty">${S.topic === 'due' || S.topic === 'today' ? 'nothing due right now 🎉<br><small>try a sprint, or pick a topic</small>' : S.topic === 'star' ? 'no hard words yet<br><small>tap ☆ on a card to add it</small>' : 'no words here yet'}</div>`; return; }
   if (s.i >= s.queue.length) {
-    main.innerHTML = `<div class="result"><div class="big">${s.good}/${s.total}</div><div style="color:var(--hint);margin:6px 0 16px">cards you knew on the first try</div><button class="btn primary" id="again">another round</button></div>`;
-    document.getElementById('again').onclick = () => { S.session = null; render(); };
+    const rec = G.days[today()] || { n: 0 };
+    main.innerHTML = `<div class="result"><div class="big">${s.good}/${s.total}</div><div style="color:var(--hint);margin:6px 0 4px">cards you knew on the first try</div><div style="color:var(--hint);margin:0 0 16px;font-size:14px">today ${rec.n}/${G.goal} · 🔥 ${streakInfo().s} · ${G.xp} xp</div><div class="row"><button class="btn" id="home">🏠 today</button><button class="btn primary" id="again">another round</button></div></div>`;
+    if (s.good === s.total && s.total >= 5) confetti(60);
+    document.getElementById('again').onclick = () => { if (S.topic === 'today' && !todayList().length) S.topic = 'latest'; S.session = null; render(); };
+    document.getElementById('home').onclick = () => { S.mode = 'today'; S.session = null; render(); };
     return;
   }
-  const w = s.queue[s.i], p = getP(w.id), showRu = !!s.ru[w.id];
+  const w = s.queue[s.i], p = getP(w.id), showRu = !!s.ru[w.id], rev = s.dirs[w.id] === 'ru';
+  const front = rev
+    ? `<div class="tag"><span>${isNew(w.id) ? 'new · ' : isDue(w.id) ? 'review · ' : ''}say it in English</span><span class="tagr">${starBtn(w.id)}</span></div><div class="term ruq">${esc(w.ru)}</div><div class="hintline">${esc(w.def.length > 90 ? w.def.slice(0, 88) + '…' : w.def)}</div>`
+    : `<div class="tag"><span>${isNew(w.id) ? 'new' : isDue(w.id) ? 'review' : ''}</span><span class="tagr">${starBtn(w.id)}${spkBtn(w.term)}</span></div><div class="term">${esc(w.term)}</div>`;
+  const back = rev
+    ? `<div class="tag"><span>${w.by === 'claude' ? '' : 'tutor’s note'}</span><span class="tagr">${starBtn(w.id)}${spkBtn(w.term)}</span></div><div class="term" style="margin:0;padding:6px 0 8px;font-size:26px">${esc(w.term)}</div><div class="def" style="font-size:16px;font-weight:500">${esc(w.def)}</div>${(w.ex || []).map(e => `<div class="ex">${esc(e)}</div>`).join('')}${w.note ? `<div class="note">→ ${esc(w.note)}</div>` : ''}`
+    : `<div class="tag"><span>${esc(w.term)}${w.by === 'claude' ? '' : ' · tutor’s note'}</span><span class="tagr">${starBtn(w.id)}${spkBtn(w.term)}</span></div><div class="def">${esc(w.def)}</div>${w.ru ? `<button class="rubtn" id="rubtn">${showRu ? 'скрыть перевод' : 'перевод'}</button><div class="ru ${showRu ? 'show' : ''}">${esc(w.ru)}</div>` : ''}${(w.ex || []).map(e => `<div class="ex">${esc(e)}</div>`).join('')}${w.note ? `<div class="note">→ ${esc(w.note)}</div>` : ''}`;
   main.innerHTML = `
     <div class="prog"><i style="width:${(s.done / s.total) * 100}%"></i></div>
-    <div class="sub"><span>${s.done + 1} / ${s.total}</span><span>${esc(topicTitle(w.topic))} · box ${p[0]}</span></div>
+    <div class="sub"><span>${s.done + 1} / ${s.total}${combo >= 3 ? ` · 🔥×${combo}` : ''}</span><span>${esc(topicTitle(w.topic))} · box ${p[0]}</span></div>
     <div class="scene"><div class="swipe" id="swipe"><div class="badge l">again</div><div class="badge r">got it</div><div class="card ${s.flipped ? 'flip' : ''}" id="card">
-      <div class="face front"><div class="tag"><span>${isNew(w.id) ? 'new' : isDue(w.id) ? 'review' : ''}</span>${spkBtn(w.term)}</div><div class="term">${esc(w.term)}</div></div>
-      <div class="face back"><div class="tag"><span>${esc(w.term)}${w.by === 'claude' ? '' : ' · tutor’s note'}</span>${spkBtn(w.term)}</div><div class="def">${esc(w.def)}</div>${w.ru ? `<button class="rubtn" id="rubtn">${showRu ? 'скрыть перевод' : 'перевод'}</button><div class="ru ${showRu ? 'show' : ''}">${esc(w.ru)}</div>` : ''}${(w.ex || []).map(e => `<div class="ex">${esc(e)}</div>`).join('')}${w.note ? `<div class="note">→ ${esc(w.note)}</div>` : ''}</div>
+      <div class="face front">${front}</div>
+      <div class="face back">${back}</div>
     </div></div></div>
     <div class="swipehint"><span>← swipe left: again</span><span>swipe right: got it →</span></div>
     <div class="row"><button class="btn bad" id="bAgain">again</button><button class="btn ok" id="bGood">got it</button></div>`;
   const good = () => { mark(w.id, true); if (!s._missed || !s._missed[w.id]) s.good++; s.i++; s.done++; s.flipped = false; renderCards(main); renderChips(); };
   const again = () => { mark(w.id, false); s._missed = s._missed || {}; s._missed[w.id] = 1; s.queue.splice(Math.min(s.i + 3, s.queue.length), 0, w); s.i++; s.done++; s.total++; s.flipped = false; renderCards(main); renderChips(); };
-  attachSwipe(document.getElementById('swipe'), { onRight: good, onLeft: again, onTap: () => { s.flipped = !s.flipped; haptic(); document.getElementById('card').classList.toggle('flip', s.flipped); } });
+  attachSwipe(document.getElementById('swipe'), { onRight: good, onLeft: again, onTap: () => { s.flipped = !s.flipped; haptic(); document.getElementById('card').classList.toggle('flip', s.flipped); if (s.flipped && rev) speak(w.term); } });
   document.getElementById('bGood').onclick = good;
   document.getElementById('bAgain').onclick = again;
   const rb = document.getElementById('rubtn');
@@ -317,12 +598,18 @@ function renderCards(main){
 }
 
 /* ---------- quiz ---------- */
+// distractors that look like the answer: same kind (mistake vs word), same topic first, similar length
+function distractors(w, pool, n = 3){
+  const cand = pool.filter(x => x.id !== w.id && isMistake(x) === isMistake(w));
+  const base = cand.length >= n ? cand : WORDS.filter(x => x.id !== w.id && isMistake(x) === isMistake(w));
+  const score = x => (inTopic(x, w.topic) ? 2 : 0) + (Math.abs(x.term.length - w.term.length) <= 4 ? 1 : 0) + Math.random() * 1.5;
+  return base.map(x => [x, score(x)]).sort((a, b) => b[1] - a[1]).slice(0, n).map(x => x[0]);
+}
 function makeQuiz(){
   const ws = scopeWords(); const pool = ws.length >= 4 ? ws : WORDS;
   const qs = pickOrder(ws).slice(0, 10).map(w => {
-    const distract = shuffle(pool.filter(x => x.id !== w.id)).slice(0, 3);
-    const termToDef = w.topic === 'mistakes' ? true : Math.random() < 0.5;
-    return { w, termToDef, opts: shuffle([w, ...distract]) };
+    const termToDef = isMistake(w) ? true : Math.random() < 0.5;
+    return { w, termToDef, opts: shuffle([w, ...distractors(w, pool)]) };
   });
   S.quiz = { qs, i: 0, score: 0, answered: null, missed: [] };
 }
@@ -331,6 +618,7 @@ function renderQuiz(main){
   const q = S.quiz;
   if (!q.qs.length) { main.innerHTML = `<div class="empty">no words to quiz here</div>`; return; }
   if (q.i >= q.qs.length) {
+    if (q.score === q.qs.length) confetti(70);
     main.innerHTML = `<div class="result"><div class="big">${q.score}/${q.qs.length}</div><div style="color:var(--hint);margin:6px 0 12px">${q.score === q.qs.length ? 'flawless 🔥' : q.score >= q.qs.length * 0.7 ? 'solid' : 'these need another look'}</div>${q.missed.length ? `<ul>${q.missed.map(w => `<li><b>${esc(w.term)}</b> — ${esc(w.def)}</li>`).join('')}</ul>` : ''}<button class="btn primary" id="again">new quiz</button></div>`;
     document.getElementById('again').onclick = () => { S.quiz = null; render(); };
     return;
@@ -339,7 +627,7 @@ function renderQuiz(main){
   const prompt = cur.termToDef ? esc(w.term) : esc(w.def);
   main.innerHTML = `
     <div class="prog"><i style="width:${(q.i / q.qs.length) * 100}%"></i></div>
-    <div class="sub"><span>${q.i + 1} / ${q.qs.length}</span><span>score ${q.score}</span></div>
+    <div class="sub"><span>${q.i + 1} / ${q.qs.length}${combo >= 3 ? ` · 🔥×${combo}` : ''}</span><span>score ${q.score}</span></div>
     <div class="q"><div class="kind">${cur.termToDef ? 'what does it mean?' : 'which word is it?'}</div><div class="prompt ${cur.termToDef ? '' : 'small'}">${prompt}</div></div>
     <div class="opts">${cur.opts.map((o, k) => `<button class="opt" data-k="${k}">${cur.termToDef ? esc(o.def) : esc(o.term)}</button>`).join('')}</div>
     <div style="height:12px"></div><button class="btn primary" id="next" style="display:${q.answered === null ? 'none' : 'block'}">next</button>`;
@@ -353,12 +641,13 @@ function renderQuiz(main){
     const k = +b.dataset.k, good = cur.opts[k].id === w.id;
     q.answered = k; if (good) q.score++; else q.missed.push(w);
     mark(w.id, good); reveal(k); renderChips();
+    if (good) setTimeout(() => { if (q.answered === k && q.qs[q.i] === cur) { q.i++; q.answered = null; renderQuiz(main); } }, 650);
   });
   if (q.answered !== null) reveal(q.answered);
   document.getElementById('next').onclick = () => { q.i++; q.answered = null; renderQuiz(main); };
 }
 
-/* ---------- gaps (fill in the blank) ---------- */
+/* ---------- gaps (fill in the blank: type it, or pick from options) ---------- */
 const STOP = new Set(['to','the','a','an','sb','smb','smth','sth','someone','something','somebody','of','on','with','for','it','your','be','in','at','vs','from','as','up','out','down','off','into','is','are','one','you','i','me','my','and','or','that','do','doing','did','ving','v','adj','n','not','no','own','get','go','make','have','has','take','like','by','about','over','under','back','its','their','them','he','she','his','her','if','so','than','very']);
 const PLACE = new Set(['sb','smb','smth','sth','someone','something','somebody','x','y','ving','ones','one’s','sb’s','adj','n','v']);
 function inflect(tok){
@@ -387,10 +676,13 @@ function findGap(w){
   for (const e of (w.ex || [])) for (const r of res) { const m = e.match(r.re); if (m && m[0].length) return { sentence: e, match: m[0], index: m.index }; }
   return null;
 }
+const norm = s => String(s).toLowerCase().replace(/[’`]/g, "'").replace(/[^a-z' -]/g, ' ').replace(/\s+/g, ' ').trim();
+function lev(a, b){ const d = Array.from({ length: a.length + 1 }, (_, i) => [i]); for (let j = 1; j <= b.length; j++) d[0][j] = j; for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i-1][j] + 1, d[i][j-1] + 1, d[i-1][j-1] + (a[i-1] === b[j-1] ? 0 : 1)); return d[a.length][b.length]; }
+function checkTyped(input, match){ const a = norm(input), b = norm(match); if (!a) return 0; if (a === b) return 2; return b.length > 5 && lev(a, b) <= 1 ? 1 : 0; }   // 2 exact, 1 typo, 0 wrong
 function makeGaps(){
   const ws = scopeWords(); const pool = ws.length >= 4 ? ws : WORDS;
-  const items = pickOrder(ws.filter(w => w.topic !== 'mistakes')).map(w => ({ w, gap: findGap(w) })).filter(x => x.gap).slice(0, 10)
-    .map(x => ({ ...x, opts: shuffle([x.w, ...shuffle(pool.filter(o => o.id !== x.w.id)).slice(0, 3)]) }));
+  const items = pickOrder(ws.filter(w => !isMistake(w))).map(w => ({ w, gap: findGap(w) })).filter(x => x.gap).slice(0, 10)
+    .map(x => ({ ...x, opts: shuffle([x.w, ...distractors(x.w, pool)]), typed: null, choice: false }));
   S.gaps = { items, i: 0, score: 0, answered: null, missed: [] };
 }
 function renderGaps(main){
@@ -398,6 +690,7 @@ function renderGaps(main){
   const g = S.gaps;
   if (!g.items.length) { main.innerHTML = `<div class="empty">no example sentences to blank out here yet</div>`; return; }
   if (g.i >= g.items.length) {
+    if (g.score === g.items.length) confetti(70);
     main.innerHTML = `<div class="result"><div class="big">${g.score}/${g.items.length}</div><div style="color:var(--hint);margin:6px 0 12px">gaps filled</div>${g.missed.length ? `<ul>${g.missed.map(w => `<li><b>${esc(w.term)}</b> — ${esc(w.def)}</li>`).join('')}</ul>` : ''}<button class="btn primary" id="again">more gaps</button></div>`;
     document.getElementById('again').onclick = () => { S.gaps = null; render(); };
     return;
@@ -405,27 +698,86 @@ function renderGaps(main){
   const it = g.items[g.i], w = it.w, s = it.gap.sentence;
   const before = s.slice(0, it.gap.index), after = s.slice(it.gap.index + it.gap.match.length);
   const blank = g.answered === null ? '______' : esc(it.gap.match);
+  const first = it.gap.match.trim()[0] || '';
+  const typedRes = it.typed;
   main.innerHTML = `
     <div class="prog"><i style="width:${(g.i / g.items.length) * 100}%"></i></div>
-    <div class="sub"><span>${g.i + 1} / ${g.items.length}</span><span>score ${g.score}</span></div>
-    <div class="q"><div class="kind">fill the gap</div><div class="gapline">${esc(before)}<span class="blank">${blank}</span>${esc(after)}</div>${g.answered !== null ? `<div style="margin-top:10px;color:var(--hint);font-size:14px">${esc(w.term)} — ${esc(w.def)}</div>` : ''}</div>
-    <div class="opts">${it.opts.map((o, k) => `<button class="opt" data-k="${k}">${esc(o.term)}</button>`).join('')}</div>
+    <div class="sub"><span>${g.i + 1} / ${g.items.length}${combo >= 3 ? ` · 🔥×${combo}` : ''}</span><span>score ${g.score}</span></div>
+    <div class="q"><div class="kind">fill the gap${it.choice || g.answered !== null ? '' : ` · starts with “${esc(first)}”`}</div><div class="gapline">${esc(before)}<span class="blank">${blank}</span>${esc(after)}</div>${g.answered !== null ? `<div style="margin-top:10px;color:var(--hint);font-size:14px">${typedRes === 1 ? 'almost — mind the spelling · ' : ''}${esc(w.term)} — ${esc(w.def)}${w.ru ? ' · ' + esc(w.ru) : ''}</div>` : ''}</div>
+    ${it.choice ? `<div class="opts">${it.opts.map((o, k) => `<button class="opt" data-k="${k}">${esc(o.term)}</button>`).join('')}</div>`
+      : `<input class="typ ${g.answered === null ? '' : typedRes ? 'right' : 'wrong'}" id="typ" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="type the missing words…" ${g.answered !== null ? 'disabled' : ''} value="${esc(it.typedText || '')}">
+         <div class="row" style="margin-top:10px">${g.answered === null ? `<button class="btn" id="opts">show options</button><button class="btn primary" id="check">check</button>` : ''}</div>`}
     <div style="height:12px"></div><button class="btn primary" id="next" style="display:${g.answered === null ? 'none' : 'block'}">next</button>`;
-  const opts = [...document.querySelectorAll('.opt')];
-  const reveal = k => { opts.forEach((b, j) => { b.disabled = true; if (it.opts[j].id === w.id) b.classList.add('right'); else if (j === k) b.classList.add('wrong'); }); };
-  opts.forEach(b => b.onclick = () => {
-    if (g.answered !== null) return;
-    const k = +b.dataset.k, good = it.opts[k].id === w.id;
-    g.answered = k; if (good) g.score++; else g.missed.push(w);
-    mark(w.id, good); renderGaps(main); renderChips();
-  });
-  if (g.answered !== null) reveal(g.answered);
+  const finish = (good) => { g.answered = 1; if (good) g.score++; else g.missed.push(w); mark(w.id, good); renderGaps(main); renderChips(); };
+  if (it.choice) {
+    const opts = [...document.querySelectorAll('.opt')];
+    const reveal = k => { opts.forEach((b, j) => { b.disabled = true; if (it.opts[j].id === w.id) b.classList.add('right'); else if (j === k) b.classList.add('wrong'); }); };
+    opts.forEach(b => b.onclick = () => { if (g.answered !== null) return; const k = +b.dataset.k; it.picked = k; finish(it.opts[k].id === w.id); });
+    if (g.answered !== null) reveal(it.picked);
+  } else if (g.answered === null) {
+    const inp = document.getElementById('typ');
+    setTimeout(() => { try { inp.focus(); } catch(e){} }, 50);
+    const check = () => { it.typedText = inp.value; it.typed = checkTyped(inp.value, it.gap.match); finish(it.typed > 0); };
+    inp.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); check(); } };
+    document.getElementById('check').onclick = check;
+    document.getElementById('opts').onclick = () => { it.choice = true; haptic(); renderGaps(main); };
+  }
   document.getElementById('next').onclick = () => { g.i++; g.answered = null; renderGaps(main); };
+}
+
+/* ---------- sprint: 60 seconds, word → translation ---------- */
+function sprintPool(){
+  const seen = WORDS.filter(w => !isMistake(w) && w.ru && !isNew(w.id));
+  const fresh = WORDS.filter(w => !isMistake(w) && w.ru).sort((a, b) => recency(b) - recency(a)).slice(0, 80);
+  const pool = [...new Map([...seen, ...fresh].map(w => [w.id, w])).values()];
+  return shuffle(pool);
+}
+function renderSprint(main){
+  const sp = S.sprint;
+  if (!sp) {
+    main.innerHTML = `<div class="result"><div style="font-size:44px">⚡</div><div style="font-size:20px;font-weight:700;margin:6px 0">sprint · 60 seconds</div><div style="color:var(--hint);margin-bottom:18px">pick the right translation as fast as you can.<br>best: <b style="color:var(--fg)">${G.best.sprint || 0}</b></div><button class="btn primary" id="spGo" style="width:100%">go</button></div>`;
+    document.getElementById('spGo').onclick = () => { S.sprint = { pool: sprintPool(), i: 0, score: 0, wrong: [], end: Date.now() + 60000, lock: false, timer: null }; haptic('heavy'); renderSprint(main); S.sprint.timer = setInterval(tickSprint, 250); };
+    return;
+  }
+  if (sp.done) {
+    const rec = sp.score > (sp.prevBest || 0);
+    main.innerHTML = `<div class="result"><div class="big">${sp.score}</div><div style="color:var(--hint);margin:6px 0 12px">${rec ? 'new record! 🏆' : `best ${G.best.sprint || 0}`}</div>${sp.wrong.length ? `<ul>${sp.wrong.slice(0, 8).map(w => `<li><b>${esc(w.term)}</b> — ${esc(w.ru)}</li>`).join('')}</ul>` : ''}<div class="row"><button class="btn" id="home">🏠 today</button><button class="btn primary" id="again">again</button></div></div>`;
+    document.getElementById('again').onclick = () => { S.sprint = null; render(); };
+    document.getElementById('home').onclick = () => { S.sprint = null; S.mode = 'today'; render(); };
+    return;
+  }
+  if (sp.i >= sp.pool.length) { sp.pool = sp.pool.concat(sprintPool()); }
+  const w = sp.pool[sp.i];
+  if (!sp.opts || sp.optsFor !== sp.i) { sp.opts = shuffle([w, ...shuffle(WORDS.filter(x => x.id !== w.id && !isMistake(x) && x.ru && x.ru !== w.ru)).slice(0, 3)]); sp.optsFor = sp.i; }
+  const left = Math.max(0, sp.end - Date.now());
+  main.innerHTML = `<div class="timer"><i id="tbar" style="width:${left / 600}%"></i></div>
+    <div class="sub"><span id="tsec">${Math.ceil(left / 1000)}s</span><span>score <b>${sp.score}</b>${combo >= 3 ? ` · 🔥×${combo}` : ''}</span></div>
+    <div class="q"><div class="sbig">${esc(w.term)}</div></div>
+    <div class="opts">${sp.opts.map((o, k) => `<button class="opt" data-k="${k}">${esc(o.ru)}</button>`).join('')}</div>`;
+  const opts = [...document.querySelectorAll('.opt')];
+  opts.forEach(b => b.onclick = () => {
+    if (sp.lock || sp.done) return; sp.lock = true;
+    const k = +b.dataset.k, good = sp.opts[k].id === w.id;
+    opts.forEach((x, j) => { if (sp.opts[j].id === w.id) x.classList.add('right'); else if (j === k) x.classList.add('wrong'); });
+    if (good) sp.score++; else sp.wrong.push(w);
+    haptic(good ? 'ok' : 'bad'); countAnswer(good, false);
+    setTimeout(() => { sp.lock = false; sp.i++; if (!sp.done) renderSprint(main); }, good ? 180 : 650);
+  });
+}
+function tickSprint(){
+  const sp = S.sprint; if (!sp || sp.done) return;
+  const left = Math.max(0, sp.end - Date.now());
+  const bar = document.getElementById('tbar'), sec = document.getElementById('tsec');
+  if (bar) bar.style.width = (left / 600) + '%'; if (sec) sec.textContent = Math.ceil(left / 1000) + 's';
+  if (left <= 0) {
+    clearInterval(sp.timer); sp.done = true; sp.prevBest = G.best.sprint || 0;
+    if (sp.score > sp.prevBest) { G.best.sprint = sp.score; if (sp.prevBest > 0) { confetti(90); haptic('ok'); } }
+    checkAch(); saveSoon(); renderSprint(document.getElementById('main')); renderChips();
+  }
 }
 
 /* ---------- read ---------- */
 function highlight(body, ws){
-  // find first occurrence of each word's token; mark non-overlapping spans
   const spans = [];
   for (const w of ws) for (const r of termRegexes(w.term)) { const re = new RegExp(r.re.source, 'gi'); let m; while ((m = re.exec(body))) { if (!m[0].length) { re.lastIndex++; continue; } spans.push({ a: m.index, b: m.index + m[0].length, id: w.id }); } }
   spans.sort((x, y) => x.a - y.a || (y.b - y.a) - (x.b - x.a));
@@ -435,24 +787,24 @@ function highlight(body, ws){
 }
 function renderRead(main){
   const ws = scopeWords();
-  const topicIds = S.topic === 'latest' ? [LATEST.id] : S.topic === 'all' || S.topic === 'due' ? TOPICS.map(t => t.id) : [S.topic];
-  let texts = TEXTS.filter(t => topicIds.includes(t.topic));
+  const single = S.topic === 'latest' ? LATEST.id : topicOf(S.topic) ? S.topic : null;
+  let texts = single ? TEXTS.filter(t => t.topic === single) : TEXTS;
   if (!texts.length) {
     const sample = shuffle(ws.filter(w => (w.ex || []).length)).slice(0, 12);
-    texts = [{ title: 'examples digest · ' + (S.topic === 'due' ? 'due words' : topicTitle(topicIds[0])), body: sample.map(w => w.ex[0]).join(' ') }];
+    texts = [{ title: 'examples digest · ' + scopeName(), body: sample.map(w => w.ex[0]).join(' ') }];
   }
-  main.innerHTML = `<div class="sub"><span>tap a highlighted word</span><span>${ws.length} words in scope</span></div>` + texts.map(t => `<div class="text"><h3>${esc(t.title)}</h3><p>${highlight(t.body, S.topic === 'all' || S.topic === 'due' ? WORDS : ws)}</p></div>`).join('');
-  document.querySelectorAll('.hl').forEach(el => el.onclick = () => openSheet(byId[el.dataset.id]));
+  main.innerHTML = `<div class="sub"><span>tap a highlighted word</span><span>${ws.length} words in scope</span></div>` + texts.map(t => `<div class="text"><h3>${esc(t.title)}</h3><p>${highlight(t.body, single ? ws : WORDS)}</p></div>`).join('');
+  document.querySelectorAll('.hl').forEach(el => el.onclick = () => openWord(byId[el.dataset.id]));
 }
-function openSheet(w){
+function openSheetEl(sh){ sh.classList.add('open'); const bd = document.getElementById('backdrop'); bd.classList.add('open'); bd.onclick = closeSheet; }
+function closeSheet(){ document.getElementById('sheet').classList.remove('open'); document.getElementById('backdrop').classList.remove('open'); }
+function openWord(w){
   if (!w) return; haptic();
   const sh = document.getElementById('sheet');
-  sh.innerHTML = `<div class="term" style="display:flex;justify-content:space-between;align-items:center;gap:10px"><span>${esc(w.term)}</span>${spkBtn(w.term)}</div><div class="def">${esc(w.def)}</div>${w.ru ? `<div class="ex">${esc(w.ru)}</div>` : ''}${(w.ex || []).map(e => `<div class="ex">· ${esc(e)}</div>`).join('')}${w.note ? `<div class="ex">→ ${esc(w.note)}</div>` : ''}<div class="row" style="margin-top:14px"><button class="btn bad" id="shBad">still shaky</button><button class="btn ok" id="shOk">i know it</button></div>`;
-  sh.classList.add('open'); document.getElementById('backdrop').classList.add('open'); bindSpeakers(sh);
-  const close = () => { sh.classList.remove('open'); document.getElementById('backdrop').classList.remove('open'); };
-  document.getElementById('shOk').onclick = () => { mark(w.id, true); close(); render(); };
-  document.getElementById('shBad').onclick = () => { mark(w.id, false); close(); render(); };
-  document.getElementById('backdrop').onclick = close;
+  sh.innerHTML = `<div class="term" style="display:flex;justify-content:space-between;align-items:center;gap:10px"><span>${esc(w.term)}</span><span class="tagr">${starBtn(w.id)}${spkBtn(w.term)}</span></div><div class="def">${esc(w.def)}</div>${w.ru ? `<div class="ex">${esc(w.ru)}</div>` : ''}${(w.ex || []).map(e => `<div class="ex">· ${esc(e)}</div>`).join('')}${w.note ? `<div class="ex">→ ${esc(w.note)}</div>` : ''}<div class="row" style="margin-top:14px"><button class="btn bad" id="shBad">still shaky</button><button class="btn ok" id="shOk">i know it</button></div>`;
+  openSheetEl(sh); bindSpeakers(sh);
+  document.getElementById('shOk').onclick = () => { mark(w.id, true); closeSheet(); render(); };
+  document.getElementById('shBad').onclick = () => { mark(w.id, false); closeSheet(); render(); };
 }
 
 /* ---------- list ---------- */
@@ -461,8 +813,8 @@ function renderList(main){
   const q = S.q.trim().toLowerCase();
   const rows = ws.filter(w => !q || w.term.toLowerCase().includes(q) || w.def.toLowerCase().includes(q) || (w.ru || '').toLowerCase().includes(q));
   main.innerHTML = `<input class="search" id="search" placeholder="search ${ws.length} words…" value="${esc(S.q)}">` +
-    (rows.length ? rows.map(w => { const p = getP(w.id); return `<div class="item" data-id="${w.id}"><div class="t"><b>${esc(w.term)}${w.by === 'claude' ? '' : '<span class="pill">tutor</span>'}</b><span style="display:inline-flex;align-items:center;gap:10px"><span class="dots">${[1,2,3,4,5].map(i => `<i class="${p[0] >= i ? 'on' : ''}"></i>`).join('')}</span>${spkBtn(w.term)}</span></div><div class="d">${esc(w.def)}</div><div class="more">${w.ru ? `<div style="color:var(--hint)">${esc(w.ru)}</div>` : ''}${(w.ex || []).map(e => `<div class="ex">${esc(e)}</div>`).join('')}${w.note ? `<div style="color:var(--hint);margin-top:4px">→ ${esc(w.note)}</div>` : ''}<div style="color:var(--hint);margin-top:6px;font-size:12px">${esc(topicTitle(w.topic))}${(w.also || []).length ? ' · also in ' + w.also.map(topicTitle).map(esc).join(', ') : ''}${p[2] ? ` · seen ${p[2]}× · box ${p[0]}` : ' · not practised yet'}</div></div></div>`; }).join('') : `<div class="empty">nothing matches</div>`) +
-    `<div class="footer">${WORDS.length} words · ${TOPICS.length} topics · sources: notion + miro · updated ${DATA.updated}</div>`;
+    (rows.length ? rows.map(w => { const p = getP(w.id); return `<div class="item" data-id="${w.id}"><div class="t"><b>${esc(w.term)}${w.by === 'claude' ? '' : '<span class="pill">tutor</span>'}</b><span style="display:inline-flex;align-items:center;gap:8px"><span class="dots">${[1,2,3,4,5].map(i => `<i class="${p[0] >= i ? 'on' : ''}"></i>`).join('')}</span>${starBtn(w.id)}${spkBtn(w.term)}</span></div><div class="d">${esc(w.def)}</div><div class="more">${w.ru ? `<div style="color:var(--hint)">${esc(w.ru)}</div>` : ''}${(w.ex || []).map(e => `<div class="ex">${esc(e)}</div>`).join('')}${w.note ? `<div style="color:var(--hint);margin-top:4px">→ ${esc(w.note)}</div>` : ''}<div style="color:var(--hint);margin-top:6px;font-size:12px">${esc(topicTitle(w.topic))}${(w.also || []).length ? ' · also in ' + w.also.map(topicTitle).map(esc).join(', ') : ''}${p[2] ? ` · seen ${p[2]}× · box ${p[0]}` : ' · not practised yet'}</div></div></div>`; }).join('') : `<div class="empty">nothing matches</div>`) +
+    `<div class="footer">${WORDS.length} words · ${TOPICS.length} topics · sources: notion + miro + lessons · updated ${DATA.updated}</div>`;
   const inp = document.getElementById('search');
   inp.oninput = () => { S.q = inp.value; const pos = inp.selectionStart; renderList(main); const el = document.getElementById('search'); el.focus(); el.setSelectionRange(pos, pos); };
   document.querySelectorAll('.item').forEach(el => el.onclick = () => el.classList.toggle('open'));
@@ -473,11 +825,21 @@ function renderList(main){
 function render(){
   renderChips(); renderNav();
   const main = document.getElementById('main');
-  ({ cards: renderCards, quiz: renderQuiz, gaps: renderGaps, read: renderRead, list: renderList })[S.mode](main);
+  ({ today: renderToday, cards: renderCards, quiz: renderQuiz, gaps: renderGaps, sprint: renderSprint, read: renderRead, list: renderList })[S.mode](main);
   main.scrollTop = 0;
 }
-document.addEventListener('keydown', e => { if (S.mode !== 'cards' || !S.session) return; if (e.key === ' ' || e.key === 'ArrowUp') { document.getElementById('card') && document.getElementById('card').click(); e.preventDefault(); } if (e.key === 'ArrowRight') document.getElementById('bGood') && document.getElementById('bGood').click(); if (e.key === 'ArrowLeft') document.getElementById('bAgain') && document.getElementById('bAgain').click(); });
-loadProgress().then(p => { P = p && typeof p === 'object' ? p : {}; render(); });
+document.addEventListener('keydown', e => { if (S.mode !== 'cards' || !S.session || e.target.tagName === 'INPUT') return; if (e.key === ' ' || e.key === 'ArrowUp') { document.getElementById('card') && document.getElementById('card').click(); e.preventDefault(); } if (e.key === 'ArrowRight') document.getElementById('bGood') && document.getElementById('bGood').click(); if (e.key === 'ArrowLeft') document.getElementById('bAgain') && document.getElementById('bAgain').click(); });
+// deep links: t.me/<bot>/<app>?startapp=sprint | today | due | quiz | mistakes ; or #sprint in a browser
+const START = ((tg && tg.initDataUnsafe && tg.initDataUnsafe.start_param) || location.hash.slice(1) || '').toLowerCase();
+Promise.all([loadChunks('p'), loadChunks('g')]).then(([p, g]) => {
+  P = p && typeof p === 'object' ? p : {}; G = normG(g);
+  if (START === 'sprint') S.mode = 'sprint';
+  else if (START === 'quiz') S.mode = 'quiz';
+  else if (START === 'due' || START === 'mistakes') { S.mode = 'cards'; S.topic = START; }
+  else if (START === 'cards') { S.mode = 'cards'; S.topic = 'today'; }
+  render();
+  checkAch();
+});
 </script>
 </body>
 </html>
