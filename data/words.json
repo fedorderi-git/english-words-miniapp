@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-18",
  "sources": {
   "notion": "https://anyawanders.notion.site/Fedor-1fcbe99be403808b88c9f067e03a22e6",
   "miro": "https://miro.com/app/board/uXjVI9q3arM=/"
@@ -206,6 +206,16 @@
    "sources": [
     "miro"
    ]
+  },
+  {
+   "id": "closing-the-books",
+   "title": "closing the books",
+   "emoji": "📒",
+   "tag": "year in review · feedback",
+   "order": 17,
+   "sources": [
+    "miro"
+   ]
   }
  ],
  "texts": [
@@ -263,6 +273,11 @@
    "topic": "party-of-one",
    "title": "lonely hearts fm · 2 a.m. call",
    "body": "caller: i moved here for work about three months ago. people at work are lovely — they say hi, they ask how my weekend was — but nobody ever actually invites me anywhere. i keep thinking maybe i should just reach out first, text someone, ‘hey, want to grab a coffee?’ but i’m really reluctant, because what if i come across as desperate? the new guy who’s trying way too hard.\n\nhost: i can relate to that. get rid of your modesty — people are open, they already project friendly behaviour, so don’t be reluctant: reach out first. you’ll meet some arrogant people too, that’s inevitable, but don’t let them destroy your belief. it’s fine to come across as humble, just don’t be shy. people love genuine people — no hidden intentions. be yourself."
+  },
+  {
+   "topic": "closing-the-books",
+   "title": "year-end self-reviews · four forms",
+   "body": "dana · performance marketing lead: honestly? q2 was rough. i pushed a campaign live before the tracking was ready, and i should have owned up to it sooner instead of hoping nobody would notice. in hindsight, i was trying too hard to come across as someone who never needs help. what i’ve taken on board: ask early. the second half of the year paid off — we doubled the results for our two biggest clients.\n\nleo · account manager: i won’t sugarcoat it: i lost two clients this year. one was inevitable — they cut their whole marketing budget. the other one is on me. i said yes to every request and never pushed back, even when the timelines were crazy. i’m still reluctant to say no to clients, but i’m working on it. on the bright side, all three new clients i brought in are still with us.\n\nmira · data analyst: i don’t really like talking about myself, so i’ll keep this short. i built the reporting dashboard the whole team now uses every day, but honestly, it was a group effort. all those late evenings in spring paid off. i know some of you feel i withdraw in meetings. i’ve taken that on board and i’m trying to speak up more. i’d love to lead a project next year, if that’s okay.\n\nivan · creative lead: this was my best year. our campaigns won two awards, and let’s be honest, that was mostly me. people say i deflect feedback. i don’t, i just know what works. when the client pushed back on the new concept, i held my ground, and it paid off. if i have to own up to one thing, it’s that i’m too patient with people who can’t keep up."
   }
  ],
  "words": [
@@ -313,7 +328,10 @@
     "i tend to dwell on what to write until the moment has passed.",
     "something i dwell on way longer than i should is…"
    ],
-   "by": "claude"
+   "by": "claude",
+   "also": [
+    "closing-the-books"
+   ]
   },
   {
    "id": "reluctant",
@@ -2533,7 +2551,10 @@
     "thanks for the feedback, i’ll take it on board."
    ],
    "by": "claude",
-   "ru": "принять к сведению"
+   "ru": "принять к сведению",
+   "also": [
+    "closing-the-books"
+   ]
   },
   {
    "id": "embellish",
@@ -3009,10 +3030,15 @@
    "term": "sugarcoat",
    "def": "to make something bad sound nicer than it is",
    "ex": [
-    "don’t sugarcoat it — tell me what went wrong."
+    "don’t sugarcoat it — tell me what went wrong.",
+    "i won’t sugarcoat it: we lost two clients this year."
    ],
    "by": "claude",
-   "ru": "подслащивать, смягчать"
+   "ru": "подслащивать, смягчать",
+   "note": "sugarcoat sth — no preposition (❌ sugarcoat over); “i won’t sugarcoat it: …” softens bad news",
+   "also": [
+    "closing-the-books"
+   ]
   },
   {
    "id": "blunt",
@@ -4695,6 +4721,94 @@
     "brunch and padel — so stereotypical.",
     "introverted people need a pause to recover their energy."
    ],
+   "by": "claude"
+  },
+  {
+   "id": "own-up-to",
+   "topic": "closing-the-books",
+   "term": "own up to sth",
+   "def": "to admit you did something wrong, without excuses",
+   "ru": "признать (свою ошибку), не увиливая",
+   "ex": [
+    "i should have owned up to the tracking issue sooner instead of hoping nobody would notice.",
+    "if i have to own up to one thing, it’s that i’m too patient with people who can’t keep up."
+   ],
+   "note": "own up TO sth (❌ own up for); “i have to own up to…” is a good opener for bad news"
+  },
+  {
+   "id": "in-hindsight",
+   "topic": "closing-the-books",
+   "term": "in hindsight",
+   "def": "when you look back at something after it has happened",
+   "ru": "оглядываясь назад, задним числом",
+   "ex": [
+    "in hindsight, i was trying too hard to come across as someone who never needs help.",
+    "in hindsight, we should have pushed the launch back a week."
+   ],
+   "note": "no article: ❌ in the hindsight → ✅ in hindsight; also “with the benefit of hindsight”, “hindsight is 20/20”"
+  },
+  {
+   "id": "take-sth-on-board",
+   "topic": "closing-the-books",
+   "term": "take sth on board",
+   "def": "to listen to advice or criticism and actually use it",
+   "ru": "принять к сведению, учесть",
+   "ex": [
+    "what i’ve taken on board this year: ask early.",
+    "i know some of you feel i withdraw in meetings — i’ve taken that on board and i’m trying to speak up more."
+   ],
+   "note": "❌ take in board → ✅ take ON board; see also “take it on board” (corporate speak)",
+   "also": [
+    "corporate-speak"
+   ]
+  },
+  {
+   "id": "pay-off",
+   "topic": "closing-the-books",
+   "term": "pay off",
+   "def": "to bring good results after a lot of effort or risk",
+   "ru": "окупиться, принести плоды",
+   "ex": [
+    "all those late evenings in spring paid off — we doubled the results for our two biggest clients.",
+    "i held my ground on the new concept, and it paid off."
+   ],
+   "note": "❌ paid out (= выплатить деньги) → ✅ paid off; “this one really paid off, so…”"
+  },
+  {
+   "id": "push-back-on",
+   "topic": "closing-the-books",
+   "term": "push back (on sth)",
+   "def": "to disagree with a plan, request or idea, politely but firmly",
+   "ru": "возразить, не согласиться, дать отпор",
+   "ex": [
+    "i said yes to every request and never pushed back, even when the timelines were crazy.",
+    "when the client pushed back on the new concept, we held our ground."
+   ],
+   "note": "push back ON a request / a deadline / an idea; noun: pushback (“we got some pushback from the client”)"
+  },
+  {
+   "id": "hold-your-ground",
+   "topic": "closing-the-books",
+   "term": "hold your ground",
+   "def": "to refuse to change your position when someone pushes back on it",
+   "ru": "стоять на своём, не уступать",
+   "ex": [
+    "the client pushed back on the concept, but we held our ground and it paid off.",
+    "hold your ground on the timeline — two weeks is simply not enough for a proper test."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "on-probation",
+   "topic": "closing-the-books",
+   "term": "put sth on probation",
+   "def": "to keep something for a limited time to see if it proves itself; for people — a trial period at a new job",
+   "ru": "дать испытательный срок; оставить на пробу",
+   "ex": [
+    "that habit isn’t a yes yet — i’m putting it on probation: it has 90 days to prove itself.",
+    "new hires are on probation for the first three months."
+   ],
+   "note": "from the ‘2026: promote or let go’ task: promote it · give it a raise · put it on probation · let it go",
    "by": "claude"
   }
  ]

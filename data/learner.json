@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-18",
  "sources": {
   "wispr_title_patterns": [
    "Describing Personalities in English",
@@ -86,6 +86,11 @@
    "id": "59946b3f-ba28-45ff-9cf0-5d1d929cf9d4",
    "date": "2026-12-15",
    "note": "calendar stub «Федор English Class», no transcript (the real recording is c2f4b039 'English Vocabulary Practice'); drop if still empty after 7 days"
+  },
+  {
+   "id": "calendar:d7gedp7psp7snkgs090q1g7m25_20261218T121500Z",
+   "date": "2026-12-18",
+   "note": "friday lesson 18.12 (miro frame «closing the books» already imported) — no Wispr note/recording 40 min after the lesson; re-check on the weekend run, drop if nothing appears by 25.12"
   }
  ],
  "error_patterns": [
@@ -435,5 +440,16 @@
   "third-person -s (he comes, it helps)",
   "adjective → noun forms (modesty, loneliness)"
  ],
- "inbox_processed": []
+ "inbox_processed": [
+  {
+   "message_id": "18",
+   "status": "ignored",
+   "reason": "other chat"
+  },
+  {
+   "message_id": "19",
+   "status": "ignored",
+   "reason": "other chat"
+  }
+ ]
 }
