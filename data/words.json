@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-22",
  "sources": {
   "notion": "https://anyawanders.notion.site/Fedor-1fcbe99be403808b88c9f067e03a22e6",
   "miro": "https://miro.com/app/board/uXjVI9q3arM=/"
@@ -214,7 +214,8 @@
    "tag": "year in review · feedback",
    "order": 17,
    "sources": [
-    "miro"
+    "miro",
+    "wispr"
    ]
   }
  ],
@@ -3035,7 +3036,7 @@
    ],
    "by": "claude",
    "ru": "подслащивать, смягчать",
-   "note": "sugarcoat sth — no preposition (❌ sugarcoat over); “i won’t sugarcoat it: …” softens bad news",
+   "note": "sugarcoat sth — no preposition (❌ sugarcoat over); “i won’t sugarcoat it: …” softens bad news · anya: to coat something in sugar — instead of ‘the work is bad’ you say ‘so many interesting ideas… however, one little thing’",
    "also": [
     "closing-the-books"
    ]
@@ -4809,6 +4810,242 @@
     "new hires are on probation for the first three months."
    ],
    "note": "from the ‘2026: promote or let go’ task: promote it · give it a raise · put it on probation · let it go",
+   "by": "claude"
+  },
+  {
+   "id": "stubborn",
+   "topic": "closing-the-books",
+   "term": "stubborn",
+   "def": "unwilling to change course or listen — ‘i’m the only right person; whatever you tell me, i’m going to do my thing’ (a typical dad)",
+   "ru": "упрямый, упёртый",
+   "ex": [
+    "when someone is that stubborn and deflects feedback, it may pay off once — next time it might not.",
+    "he’s too stubborn to take any feedback on board, and that can spoil the relationship with the client."
+   ],
+   "note": "the ‘ivan’ cluster: stubborn · deflect feedback · hold your ground · it paid off"
+  },
+  {
+   "id": "suspicious",
+   "topic": "closing-the-books",
+   "term": "suspicious",
+   "def": "making you feel that something is wrong or hidden; also: not trusting someone (suspicious of sb)",
+   "ru": "подозрительный; подозрительно",
+   "ex": [
+    "it would be more suspicious if a creative lead wasn’t a bit arrogant.",
+    "the client got suspicious when the numbers changed overnight."
+   ],
+   "note": "from the lesson: «подозрительно» → it would be more suspicious if he wasn’t arrogant (second conditional)",
+   "by": "claude"
+  },
+  {
+   "id": "promote-vs-raise",
+   "topic": "closing-the-books",
+   "term": "promote sb (a promotion) vs give sb a raise",
+   "def": "promote = move someone to a higher role; a raise = more money, same role",
+   "ru": "повысить в должности vs повысить зарплату",
+   "ex": [
+    "we can promote her, let her lead the project and see how she handles it.",
+    "she made a big mistake in q2, but the second half was so profitable that i’d give her a raise."
+   ],
+   "note": "the four stamps: promote · give a raise · put on probation · let go"
+  },
+  {
+   "id": "let-sb-go",
+   "topic": "closing-the-books",
+   "term": "let sb go",
+   "def": "to dismiss someone from their job — the soft way to say ‘fire’",
+   "ru": "уволить (мягко: «отпустить»)",
+   "ex": [
+    "if i don’t see any changes, i’ll let him go.",
+    "nobody was let go this year — everyone got another chance."
+   ],
+   "note": "let HER go, let HIM go — object pronoun (❌ let she go)",
+   "by": "claude"
+  },
+  {
+   "id": "praise-vs-appraisal",
+   "topic": "closing-the-books",
+   "term": "praise sb ≠ appraisal",
+   "def": "praise = tell someone they did well; appraisal = a formal evaluation of someone’s work (performance appraisal) — not encouragement",
+   "ru": "похвалить ≠ оценка работы, аттестация",
+   "ex": [
+    "she’s so modest — a bit of praise in front of the team would mean a lot to her.",
+    "the yearly performance appraisal is in january."
+   ],
+   "note": "from the lesson: «подбадривание, поглаживание» → praise her / cheer her up / motivate her — not ‘appraisal’",
+   "by": "claude"
+  },
+  {
+   "id": "cheer-sb-up",
+   "topic": "closing-the-books",
+   "term": "cheer sb up / motivate sb",
+   "def": "to make someone feel more positive and confident — the natural english for «подбодрить»",
+   "ru": "подбодрить, поддержать",
+   "ex": [
+    "a quick message after a tough call can really cheer someone up.",
+    "we should motivate her a bit more — she never talks about her own results."
+   ],
+   "note": "anya: ‘praising’ sounds like ‘you’re a good girl’; for подбодрить say cheer her up / motivate her",
+   "by": "claude"
+  },
+  {
+   "id": "race",
+   "topic": "live-lessons",
+   "term": "a race (the phrase race)",
+   "def": "a competition to be the fastest — cars, runners, or a word game",
+   "ru": "гонка",
+   "ex": [
+    "anya calls the game a phrase race: every correct answer moves your car forward.",
+    "it’s not a race — take your time with the question."
+   ],
+   "note": "from the lesson: «гонка» → race",
+   "by": "claude"
+  },
+  {
+   "id": "visuals",
+   "topic": "live-lessons",
+   "term": "the visuals",
+   "def": "the visual side of something — the pictures, design and overall look",
+   "ru": "визуал, картинка, оформление",
+   "ex": [
+    "telegram bots work, but the visuals suck.",
+    "the deck is fine on content; the visuals need work."
+   ],
+   "note": "pronunciation: /ˈvɪʒuəlz/ — VI-zhu-als",
+   "by": "claude"
+  },
+  {
+   "id": "overthink",
+   "topic": "live-lessons",
+   "term": "overthink / an overthinker",
+   "def": "to think about something for too long and too hard instead of just deciding",
+   "ru": "слишком долго обдумывать, накручивать; overthinker — тот, кто вечно всё обдумывает",
+   "ex": [
+    "don’t overthink the subject line — just send the email.",
+    "he’s an overthinker: every small decision takes him a day."
+   ],
+   "note": "from the phrase race: 23 seconds on one question = the overthinker badge",
+   "by": "claude"
+  },
+  {
+   "id": "m-stop-ing",
+   "topic": "mistakes",
+   "term": "❌ stop dwell on the bad review; I’m considering to change my plans",
+   "def": "✅ stop dwellING on it; i’m considering changING my plans — after stop, keep, consider, avoid, suggest: -ing",
+   "ru": "после stop / keep / consider / avoid — только -ing",
+   "ex": [
+    "stop dwelling on the bad review and fix the tracking.",
+    "we’re considering moving the deadline to january."
+   ],
+   "note": "anya: ‘with stop we have the -ing form’",
+   "by": "claude"
+  },
+  {
+   "id": "m-drift-apart",
+   "topic": "mistakes",
+   "term": "❌ we withdrew apart",
+   "def": "✅ we DRIFTED apart — slowly went in different directions; withdraw = pull back into yourself (withdraw in meetings)",
+   "ru": "drift apart — отдалиться друг от друга; withdraw — замыкаться, уходить в себя",
+   "ex": [
+    "we never fought — we just slowly drifted apart.",
+    "some of you feel i withdraw in meetings, so i’m trying to speak up more."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-modest-reluctant",
+   "topic": "mistakes",
+   "term": "❌ I was modest to ask her",
+   "def": "✅ I was RELUCTANT to ask her — reluctant = didn’t really want to; modest describes a person’s character, not a moment",
+   "ru": "reluctant — неохотно, не хотелось; modest — скромный (черта характера)",
+   "ex": [
+    "i was reluctant to push back on the client’s timeline.",
+    "she’s modest — she never talks about her own results."
+   ],
+   "note": "anya: «я был скромным спрашивателем» makes no sense; ‘i was shy to ask her’ works",
+   "by": "claude"
+  },
+  {
+   "id": "m-if-had-would-be",
+   "topic": "mistakes",
+   "term": "❌ if you have an access to our Granola, you would were able / would have been able to…",
+   "def": "✅ if you HAD access to our granola, you WOULD BE able to… — hypothetical: past form in the if-part, bare infinitive after would (not ‘were’, not ‘have been’); access without ‘an’",
+   "ru": "гипотетически: if + past simple, would + инфинитив",
+   "ex": [
+    "if you had access to our meeting notes, you would be able to build the tasks on real situations.",
+    "if he wasn’t arrogant, it would be more suspicious."
+   ],
+   "note": "anya: ‘after would — only infinitive. always.’",
+   "by": "claude"
+  },
+  {
+   "id": "m-if-will",
+   "topic": "mistakes",
+   "term": "❌ if I won’t see any change, I let him go",
+   "def": "✅ if I DON’T see any changes, I’LL let him go — real future: no will / won’t in the if-part, will in the result",
+   "ru": "реальное будущее: if + present simple, will — в главной части",
+   "ex": [
+    "if the tracking isn’t ready by friday, we’ll move the launch.",
+    "if i don’t see any changes in q1, i’ll let him go."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-they-delay",
+   "topic": "mistakes",
+   "term": "❌ they delay our delivery",
+   "def": "✅ they ARE DELAYING our delivery (right now) — something happening at the moment = present continuous",
+   "ru": "происходит сейчас → present continuous",
+   "ex": [
+    "the supplier is delaying the shipment again — it was supposed to be here last week.",
+    "the client is delaying the sign-off, so we’re waiting for the final numbers."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-how-useful-they-are",
+   "topic": "mistakes",
+   "term": "❌ I can see how they useful for business",
+   "def": "✅ I can see HOW USEFUL THEY ARE for the business — in a how / what-clause: how + adjective + subject + verb; ‘be’ never drops",
+   "ru": "порядок слов в придаточном: how useful they ARE",
+   "ex": [
+    "i can see how useful they are for the company, but i can’t say i rely on them.",
+    "you’ll see how fast the dashboard is once the data is in."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-related-relatable",
+   "topic": "mistakes",
+   "term": "❌ a really related situation; a talent employee",
+   "def": "✅ a RELATABLE situation; a TALENTED employee — relatable = you can relate to it; talented / gifted = with talent",
+   "ru": "relatable — знакомая, узнаваемая ситуация; talented — талантливый",
+   "ex": [
+    "i had a relatable situation in my career — a gifted but difficult specialist.",
+    "hiring a supervisor for him helped us keep a talented employee."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-owned-up-to-it",
+   "topic": "mistakes",
+   "term": "❌ she has owned up it",
+   "def": "✅ she owned up TO it — own up always takes TO",
+   "ru": "own up TO sth — признать (ошибку)",
+   "ex": [
+    "she owned up to the tracking mistake instead of hoping nobody would notice."
+   ],
+   "by": "claude"
+  },
+  {
+   "id": "m-appraisal",
+   "topic": "mistakes",
+   "term": "❌ we should give her some appraisal (= подбадривание)",
+   "def": "✅ praise her / cheer her up / motivate her — appraisal = оценка работы (performance appraisal), not encouragement",
+   "ru": "appraisal — аттестация, оценка; подбодрить — cheer sb up / motivate sb",
+   "ex": [
+    "a bit of praise would motivate her more than another formal appraisal."
+   ],
    "by": "claude"
   }
  ]

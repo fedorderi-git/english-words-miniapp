@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-22",
  "sources": {
   "wispr_title_patterns": [
    "Describing Personalities in English",
@@ -7,12 +7,19 @@
    "auto-titled lessons: discover by Tue/Fri time slot, not by title",
    "untitled lessons with Anya Wanders",
    "Федор English Class",
-   "Федор English class"
+   "Федор English class",
+   "New Year Language Game"
   ],
   "notion": "https://anyawanders.notion.site/Fedor-1fcbe99be403808b88c9f067e03a22e6",
   "miro": "https://miro.com/app/board/uXjVI9q3arM=/?share_link_id=106882252416"
  },
  "processed_meetings": [
+  {
+   "id": "f8a5ba5b-d4fe-49f7-9fe0-35430e0020c1",
+   "date": "2026-12-22",
+   "topic": "closing the books · lesson 1 (phrase race revision; four year-end self-reviews: promote / raise / probation / let go)",
+   "title": "New Year Language Game"
+  },
   {
    "id": "c2f4b039-e692-46b2-8bb9-dd10d847a0e2",
    "date": "2026-12-15",
@@ -81,18 +88,7 @@
    "topic": "honking norms, dilemmas"
   }
  ],
- "pending_meetings": [
-  {
-   "id": "59946b3f-ba28-45ff-9cf0-5d1d929cf9d4",
-   "date": "2026-12-15",
-   "note": "calendar stub «Федор English Class», no transcript (the real recording is c2f4b039 'English Vocabulary Practice'); drop if still empty after 7 days"
-  },
-  {
-   "id": "calendar:d7gedp7psp7snkgs090q1g7m25_20261218T121500Z",
-   "date": "2026-12-18",
-   "note": "friday lesson 18.12 (miro frame «closing the books» already imported) — no Wispr note/recording 40 min after the lesson; re-check on the weekend run, drop if nothing appears by 25.12"
-  }
- ],
+ "pending_meetings": [],
  "error_patterns": [
   {
    "tag": "prep-after-verb",
@@ -109,7 +105,8 @@
     "reached me out → reached out to me",
     "relate it → relate to",
     "handle with → handle",
-    "jealous to myself → jealous (of)"
+    "jealous to myself → jealous (of)",
+    "owned up it → owned up to it"
    ],
    "card_ids": [
     "m-depends-on",
@@ -120,7 +117,8 @@
     "m-yell-at",
     "m-interfere-in",
     "m-relate-to",
-    "m-handle"
+    "m-handle",
+    "m-owned-up-to-it"
    ]
   },
   {
@@ -184,12 +182,14 @@
     "I don't hear from her for five years",
     "whole day we fought",
     "I haven't been feeling better",
-    "it is a hard week"
+    "it is a hard week",
+    "they delay our delivery → they are delaying"
    ],
    "card_ids": [
     "m-present-perfect",
     "m-past-continuous",
-    "m-get"
+    "m-get",
+    "m-they-delay"
    ]
   },
   {
@@ -203,11 +203,16 @@
     "instead of to be",
     "before to send",
     "I jealous to myself",
-    "I'm just have to turn on the AC"
+    "I'm just have to turn on the AC",
+    "how they useful → how useful they are",
+    "stop dwell on → stop dwelling on",
+    "considering to change → considering changing"
    ],
    "card_ids": [
     "m-be-missing",
-    "m-ving-after-prep"
+    "m-ving-after-prep",
+    "m-how-useful-they-are",
+    "m-stop-ing"
    ]
   },
   {
@@ -248,12 +253,14 @@
     "conception",
     "rational",
     "suggested (= supposed / assumed)",
-    "attend a doctor (= see)"
+    "attend a doctor (= see)",
+    "appraisal (= подбадривание) → praise / cheer up"
    ],
    "card_ids": [
     "m-false-friends",
     "m-vital",
-    "m-suppose-suggest"
+    "m-suppose-suggest",
+    "m-appraisal"
    ]
   },
   {
@@ -279,23 +286,32 @@
     "they told on the call",
     "I answered her message",
     "say him → tell him",
-    "advice him → advise him"
+    "advice him → advise him",
+    "I was modest to ask her → reluctant",
+    "withdrew apart → drifted apart"
    ],
    "card_ids": [
     "m-confident-sure",
     "m-tell-say",
-    "m-say-him"
+    "m-say-him",
+    "m-modest-reluctant",
+    "m-drift-apart"
    ]
   },
   {
    "tag": "second-conditional",
-   "label": "would for hypotheticals",
-   "frequency": "sometimes",
+   "label": "conditionals: would + infinitive for hypotheticals; no will in the if-part",
+   "frequency": "often",
    "examples": [
-    "I will make my choice (imagined)"
+    "I will make my choice (imagined)",
+    "if you have an access…, you would were able → if you had access, you would be able to",
+    "if he has not arrogant → if he wasn't arrogant",
+    "if I won't see any change → if I don't see any changes, I'll let him go"
    ],
    "card_ids": [
-    "m-would"
+    "m-would",
+    "m-if-had-would-be",
+    "m-if-will"
    ]
   },
   {
@@ -307,13 +323,16 @@
     "more lonely / longless (lonelier)",
     "stereotypic",
     "intro people",
-    "cheaper four times"
+    "cheaper four times",
+    "a related situation → relatable",
+    "a talent employee → talented"
    ],
    "card_ids": [
     "m-modesty",
     "m-lonelier",
     "m-word-forms",
-    "m-times-cheaper"
+    "m-times-cheaper",
+    "m-related-relatable"
    ]
   }
  ],
@@ -352,6 +371,13 @@
     "behaviour",
     "introverted"
    ]
+  },
+  {
+   "issue": "-s / -ed endings after clusters",
+   "words": [
+    "visuals",
+    "parsed"
+   ]
   }
  ],
  "words_to_review": [
@@ -380,7 +406,13 @@
   "get-used-to",
   "lonelier",
   "acknowledge",
-  "modesty"
+  "modesty",
+  "drift-apart",
+  "dwell-on",
+  "pay-off",
+  "sugarcoat",
+  "praise-vs-appraisal",
+  "stubborn"
  ],
  "known_but_unused": [
   "properly",
@@ -429,7 +461,11 @@
   "get rid of",
   "come across as",
   "genuine",
-  "arrogant"
+  "arrogant",
+  "own up to",
+  "hold my ground",
+  "it paid off",
+  "deflect feedback"
  ],
  "focus_next": [
   "listening: fast multi-accent group talk",
@@ -438,7 +474,9 @@
   "irregular past forms under pressure",
   "pause instead of 'to, to, to' repetition",
   "third-person -s (he comes, it helps)",
-  "adjective → noun forms (modesty, loneliness)"
+  "adjective → noun forms (modesty, loneliness)",
+  "verb + -ing (stop dwelling, consider changing)",
+  "conditionals: would + bare infinitive; no will in the if-part"
  ],
  "inbox_processed": [
   {
