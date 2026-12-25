@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-25",
  "sources": {
   "wispr_title_patterns": [
    "Describing Personalities in English",
@@ -488,6 +488,15 @@
    "message_id": "19",
    "status": "ignored",
    "reason": "other chat"
+  }
+ ],
+ "runs_log": [
+  {
+   "date": "2026-12-25",
+   "lesson": "none (no recording Tue 22.12 → Fri 25.12 after 22.12)",
+   "notion": "no new modules/pages",
+   "miro": "no new frames; 5 loose board stickies carded into vocab-lab",
+   "inbox": "0 new rows"
   }
  ]
 }

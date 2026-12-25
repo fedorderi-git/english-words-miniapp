@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-25",
  "sources": {
   "notion": "https://anyawanders.notion.site/Fedor-1fcbe99be403808b88c9f067e03a22e6",
   "miro": "https://miro.com/app/board/uXjVI9q3arM=/"
@@ -5046,6 +5046,71 @@
    "ex": [
     "a bit of praise would motivate her more than another formal appraisal."
    ],
+   "by": "claude"
+  },
+  {
+   "id": "tend-to",
+   "topic": "vocab-lab",
+   "term": "tend to (do smth)",
+   "def": "to usually do something, or to usually be a certain way; a soft way to describe a habit or a pattern",
+   "ru": "иметь склонность, обычно (делать что-то)",
+   "ex": [
+    "clients tend to go quiet right before a renewal.",
+    "i tend to over-prepare for the first call and under-prepare for the follow-up."
+   ],
+   "note": "tend to + verb; for yourself: ‘i tend to…’ sounds softer than ‘i always…’",
+   "by": "claude"
+  },
+  {
+   "id": "put-pressure-on",
+   "topic": "vocab-lab",
+   "term": "put pressure on (sb)",
+   "def": "to try to make someone do something by making them feel they have to, often by pushing hard or setting tight deadlines",
+   "ru": "давить на кого-то, оказывать давление",
+   "ex": [
+    "the platform is putting pressure on us to close the year above target.",
+    "don’t put too much pressure on the new manager in her first month."
+   ],
+   "note": "put pressure ON sb; also: be under pressure",
+   "by": "claude"
+  },
+  {
+   "id": "head-out",
+   "topic": "vocab-lab",
+   "term": "head out",
+   "def": "to leave a place, usually to go somewhere else; casual",
+   "ru": "выдвигаться, уходить (куда-то)",
+   "ex": [
+    "i’m heading out to the client’s office in ten minutes.",
+    "let’s wrap up — a few people need to head out."
+   ],
+   "note": "head out / head home / head to the office — ‘head’ = go in that direction",
+   "by": "claude"
+  },
+  {
+   "id": "step-away",
+   "topic": "vocab-lab",
+   "term": "step away (from)",
+   "def": "to leave for a short time, or to stop doing something for a while to get some distance from it",
+   "ru": "отойти (ненадолго); отстраниться, сделать паузу",
+   "ex": [
+    "sorry, i had to step away from my desk for a call.",
+    "after the launch i stepped away from the project for a week to reset."
+   ],
+   "note": "step away from the screen / the project; different from ‘step down’ (= resign)",
+   "by": "claude"
+  },
+  {
+   "id": "arrangements",
+   "topic": "vocab-lab",
+   "term": "arrangements",
+   "def": "plans and preparations that you make so that something can happen (travel, a meeting, payments)",
+   "ru": "договорённости, приготовления, организация",
+   "ex": [
+    "we’ve made all the arrangements for the offsite — flights, hotel, agenda.",
+    "who’s handling the arrangements for the client visit?"
+   ],
+   "note": "make arrangements for smth; travel arrangements; usually plural",
    "by": "claude"
   }
  ]
