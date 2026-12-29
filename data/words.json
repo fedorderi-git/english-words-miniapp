@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-29",
  "sources": {
   "notion": "https://anyawanders.notion.site/Fedor-1fcbe99be403808b88c9f067e03a22e6",
   "miro": "https://miro.com/app/board/uXjVI9q3arM=/"
@@ -5111,6 +5111,357 @@
     "who’s handling the arrangements for the client visit?"
    ],
    "note": "make arrangements for smth; travel arrangements; usually plural",
+   "by": "claude"
+  },
+  {
+   "id": "look-forward-to-vs-expect",
+   "topic": "vocab-lab",
+   "term": "look forward to (smth) vs expect (smth)",
+   "def": "look forward to = feel happy about something that is going to happen; expect = think something will happen, no emotion in it",
+   "ru": "ждать с нетерпением vs ожидать (предполагать)",
+   "ex": [
+    "i'm looking forward to the offsite — it's always fun.",
+    "we expect the platform to confirm the budget by friday."
+   ],
+   "note": "look forward to + noun / -ing: looking forward to meeting you (not ‘to meet’)",
+   "by": "claude"
+  },
+  {
+   "id": "fund-vs-invest",
+   "topic": "vocab-lab",
+   "term": "fund (v) / invest in",
+   "def": "fund = give the money that pays for something; invest in = put money into something hoping to get more back later",
+   "ru": "финансировать / инвестировать (во что-то)",
+   "ex": [
+    "the client funds the whole campaign upfront.",
+    "we're investing in a dedicated mobile team next year."
+   ],
+   "note": "fund smth (no preposition); invest IN smth",
+   "by": "claude"
+  },
+  {
+   "id": "upfront-payment",
+   "topic": "vocab-lab",
+   "term": "upfront payment",
+   "def": "money paid before the work or service starts; ‘upfront’ also = open and direct from the very beginning",
+   "ru": "предоплата; upfront — заранее, открыто",
+   "ex": [
+    "the vendor asks for a 30% upfront payment.",
+    "let's be upfront about the timeline from day one."
+   ],
+   "note": "pay upfront; be upfront with sb about smth",
+   "by": "claude"
+  },
+  {
+   "id": "serendipity",
+   "topic": "vocab-lab",
+   "term": "serendipity",
+   "def": "a lucky accident — finding something good when you weren't looking for it",
+   "ru": "счастливая случайность, удачное стечение обстоятельств",
+   "ex": [
+    "meeting that client at the conference was pure serendipity.",
+    "half of our best hires came through serendipity, not job ads."
+   ],
+   "note": "adj: serendipitous",
+   "by": "claude"
+  },
+  {
+   "id": "from-scratch",
+   "topic": "vocab-lab",
+   "term": "from scratch",
+   "def": "from the very beginning, without using anything that already exists",
+   "ru": "с нуля",
+   "ex": [
+    "we built the reporting dashboard from scratch.",
+    "it's easier to start the deck from scratch than to fix the old one."
+   ],
+   "note": "start / build / do smth from scratch",
+   "by": "claude"
+  },
+  {
+   "id": "overlook",
+   "topic": "vocab-lab",
+   "term": "overlook",
+   "def": "to fail to notice or consider something; also: to have a view over something (the office overlooks the marina)",
+   "ru": "упустить из виду, не заметить; выходить окнами на",
+   "ex": [
+    "we overlooked one line in the contract and it cost us a week.",
+    "it's easy to overlook small clients when the big ones are loud."
+   ],
+   "note": "don't mix with ‘look over’ (= check quickly)",
+   "by": "claude"
+  },
+  {
+   "id": "deserted",
+   "topic": "vocab-lab",
+   "term": "deserted (area / street / office)",
+   "def": "empty of people; a place that nobody is in or that everyone has left",
+   "ru": "безлюдный, пустынный, заброшенный",
+   "ex": [
+    "the office was deserted by 6 pm on the last working day.",
+    "the mall is a deserted area on weekday mornings."
+   ],
+   "note": "deserted ≠ desert (пустыня); stress: deSERted",
+   "by": "claude"
+  },
+  {
+   "id": "live-life-to-the-fullest",
+   "topic": "vocab-lab",
+   "term": "live (your) life to the fullest",
+   "def": "to enjoy life as much as possible and not miss opportunities",
+   "ru": "жить на полную катушку",
+   "ex": [
+    "after a tough year she decided to live life to the fullest.",
+    "a career break helped him live life to the fullest."
+   ],
+   "note": "also: make the most of smth",
+   "by": "claude"
+  },
+  {
+   "id": "fulfil",
+   "topic": "vocab-lab",
+   "term": "fulfil (plans / a promise / requirements)",
+   "def": "to do what you planned or promised; to meet what is required",
+   "ru": "выполнить, осуществить; соответствовать (требованиям)",
+   "ex": [
+    "we fulfilled all the plans for q4 except the app launch.",
+    "the candidate doesn't fulfil the requirements for the senior role."
+   ],
+   "note": "british: fulfil, american: fulfill; fulfilling (adj) = приносящий удовлетворение",
+   "by": "claude"
+  },
+  {
+   "id": "make-better-use-of",
+   "topic": "vocab-lab",
+   "term": "make better use of (smth)",
+   "def": "to use something in a more useful or productive way than you do now",
+   "ru": "эффективнее использовать, лучше задействовать",
+   "ex": [
+    "we should make better use of the data we already collect.",
+    "let's make better use of the friday slot — fewer updates, more decisions."
+   ],
+   "note": "make use of smth; make the most of smth",
+   "by": "claude"
+  },
+  {
+   "id": "as-intended",
+   "topic": "vocab-lab",
+   "term": "as intended",
+   "def": "in the way it was planned or designed to work",
+   "ru": "как задумано, по назначению",
+   "ex": [
+    "the new workflow is working as intended.",
+    "this tool should be used as intended, not as a chat."
+   ],
+   "note": "work / function / be used as intended",
+   "by": "claude"
+  },
+  {
+   "id": "adapt-on-the-fly",
+   "topic": "vocab-lab",
+   "term": "adapt on the fly",
+   "def": "to change your plan while you are already doing something, without stopping to prepare",
+   "ru": "подстраиваться на ходу",
+   "ex": [
+    "the agenda fell apart, so we adapted on the fly.",
+    "good facilitators adapt on the fly when the room goes quiet."
+   ],
+   "note": "on the fly = на ходу: decide / fix / change smth on the fly",
+   "by": "claude"
+  },
+  {
+   "id": "figure-it-out-as-we-go",
+   "topic": "vocab-lab",
+   "term": "figure it out as we go",
+   "def": "to solve problems while doing the work, step by step, instead of planning everything first",
+   "ru": "разберёмся по ходу дела",
+   "ex": [
+    "we don't have a full plan yet — we'll figure it out as we go.",
+    "with a new platform you often figure it out as you go."
+   ],
+   "note": "close in meaning: play it by ear",
+   "by": "claude"
+  },
+  {
+   "id": "get-your-life-together",
+   "topic": "vocab-lab",
+   "term": "get (your) life together / sort smth out",
+   "def": "get your life together = start organising your life and dealing with problems properly; sort smth out = fix or organise something",
+   "ru": "взяться за ум, навести порядок в жизни; разобраться с чем-то",
+   "ex": [
+    "january is when everyone promises to get their life together.",
+    "give me a day to sort out the access issue."
+   ],
+   "note": "sort smth out / sort out smth; informal: get it together",
+   "by": "claude"
+  },
+  {
+   "id": "narrative",
+   "topic": "vocab-lab",
+   "term": "narrative",
+   "def": "the story you tell about events — the way the facts are connected and framed",
+   "ru": "нарратив, подача, история",
+   "ex": [
+    "the narrative of the pitch is simple: three pillars, one team.",
+    "we need to control the narrative before the client hears it from the platform."
+   ],
+   "note": "build / shape / control the narrative",
+   "by": "claude"
+  },
+  {
+   "id": "exaggerate",
+   "topic": "vocab-lab",
+   "term": "exaggerate",
+   "def": "to make something seem bigger, better or worse than it really is",
+   "ru": "преувеличивать",
+   "ex": [
+    "the report exaggerates the impact of one campaign.",
+    "i'm not exaggerating — the call lasted three hours."
+   ],
+   "note": "stress: exAGgerate; noun: exaggeration",
+   "by": "claude"
+  },
+  {
+   "id": "carry-out",
+   "topic": "vocab-lab",
+   "term": "carry out (a plan / a task / research)",
+   "def": "to do and complete something that was planned or agreed",
+   "ru": "выполнять, проводить, осуществлять",
+   "ex": [
+    "the audit was carried out by an external team.",
+    "we carried out the plan exactly as agreed."
+   ],
+   "note": "slightly formal; carry out ≈ conduct ≈ perform",
+   "by": "claude"
+  },
+  {
+   "id": "drop-out-of",
+   "topic": "vocab-lab",
+   "term": "drop out (of smth)",
+   "def": "to leave a course, a programme or an activity before it is finished",
+   "ru": "бросить (учёбу, программу), выбыть",
+   "ex": [
+    "two participants dropped out of the training after week one.",
+    "he dropped out of university to start a company."
+   ],
+   "note": "drop out OF (not ‘from’); noun: a dropout",
+   "by": "claude"
+  },
+  {
+   "id": "sublet",
+   "topic": "vocab-lab",
+   "term": "sublet",
+   "def": "to rent out a place (or part of it) that you are renting yourself",
+   "ru": "сдавать в субаренду",
+   "ex": [
+    "our lease doesn't allow us to sublet the office.",
+    "they sublet two desks to a smaller agency."
+   ],
+   "note": "sublet – sublet – sublet (irregular); subletting",
+   "by": "claude"
+  },
+  {
+   "id": "cognitive-distortion",
+   "topic": "vocab-lab",
+   "term": "cognitive distortion",
+   "def": "a habitual way of thinking that twists reality — e.g. all-or-nothing thinking, catastrophising",
+   "ru": "когнитивное искажение",
+   "ex": [
+    "‘one bad call means the whole deal is lost’ is a classic cognitive distortion.",
+    "naming the cognitive distortion helps you step back from it."
+   ],
+   "note": "distort = искажать; distortions / biases",
+   "by": "claude"
+  },
+  {
+   "id": "fragile",
+   "topic": "vocab-lab",
+   "term": "fragile (self-esteem / ego / deal)",
+   "def": "easily broken or damaged; about a person — easily hurt by criticism",
+   "ru": "хрупкий, уязвимый",
+   "ex": [
+    "his self-esteem is fragile, so feedback needs care.",
+    "the deal is still fragile — one bad meeting could kill it."
+   ],
+   "note": "fragile ego / fragile truce; opposite: robust, resilient",
+   "by": "claude"
+  },
+  {
+   "id": "expose-vs-reveal",
+   "topic": "vocab-lab",
+   "term": "expose vs reveal",
+   "def": "reveal = show or make known something that was hidden; expose = reveal something bad that someone wanted to keep secret, or leave something unprotected",
+   "ru": "раскрыть, показать vs разоблачить, выставить напоказ",
+   "ex": [
+    "the report revealed a gap in the funnel.",
+    "the audit exposed how much manual work was hidden in the process."
+   ],
+   "note": "be exposed to smth = be in contact with / at risk of",
+   "by": "claude"
+  },
+  {
+   "id": "precisely",
+   "topic": "vocab-lab",
+   "term": "precisely",
+   "def": "exactly; also used to strongly agree: ‘precisely!’",
+   "ru": "именно, точно; вот именно",
+   "ex": [
+    "that's precisely the problem we're trying to solve.",
+    "— so the issue is the handover? — precisely."
+   ],
+   "note": "precisely / exactly / that's it",
+   "by": "claude"
+  },
+  {
+   "id": "for-the-sake-of-it",
+   "topic": "vocab-lab",
+   "term": "for the sake of it",
+   "def": "doing something only because you can or because it's expected, not for a real reason or result",
+   "ru": "просто так, для галочки, «в стол»",
+   "ex": [
+    "half of those reports are written for the sake of it — nobody reads them.",
+    "don't add slides for the sake of it."
+   ],
+   "note": "for the sake of smth = ради чего-то; for sb's sake = ради кого-то",
+   "by": "claude"
+  },
+  {
+   "id": "acceptance",
+   "topic": "vocab-lab",
+   "term": "acceptance",
+   "def": "agreeing to take or approve something; also the state of accepting a situation as it is",
+   "ru": "принятие; согласие, одобрение",
+   "ex": [
+    "the proposal got quick acceptance from the client side.",
+    "acceptance doesn't mean you like the outcome — it means you stop fighting it."
+   ],
+   "note": "accept (v) → acceptance (n) → acceptable (adj)",
+   "by": "claude"
+  },
+  {
+   "id": "implement",
+   "topic": "vocab-lab",
+   "term": "implement (a plan / a tool / a change)",
+   "def": "to put a plan or decision into action",
+   "ru": "внедрять, реализовывать",
+   "ex": [
+    "we implemented the new tracking in two weeks.",
+    "a plan is only as good as how you implement it."
+   ],
+   "note": "noun: implementation; roll out ≈ implement step by step",
+   "by": "claude"
+  },
+  {
+   "id": "enable",
+   "topic": "vocab-lab",
+   "term": "enable (sb to do smth)",
+   "def": "to make it possible for someone to do something; also to switch a feature on",
+   "ru": "позволять, давать возможность; включать (функцию)",
+   "ex": [
+    "the new dashboard enables managers to check budgets themselves.",
+    "enable two-factor authentication on the account."
+   ],
+   "note": "enable sb TO do smth; opposite: disable",
    "by": "claude"
   }
  ]
